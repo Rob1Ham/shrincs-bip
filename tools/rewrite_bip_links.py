@@ -17,7 +17,9 @@ SPEC_PATH = Path('bips') / f'{BIP_DIR}.md'
 
 # Match a whole code span first so that link syntax inside it stays literal.
 regex_link = re.compile(
-  r'(?P<code>(?<!`)(?P<ticks>`+)(?!`).*?(?<!`)(?P=ticks)(?!`))'
+  r'(?P<literal>\\[\\`]'              # Escaped backslash or backtick
+  r'|(?P<ticks>`+)(?!`).*?(?<!`)(?P=ticks)(?!`)'  # Complete code span
+  r'|`+)'                             # Unmatched delimiter run
   r'|(?P<open>'
   r']\([ \t]*<?'                      # Inline destination
   r'|^ {0,3}\[[^\]\n]+\]:[ \t]*<?'    # Reference definition
@@ -28,7 +30,7 @@ regex_link = re.compile(
 
 
 def rewrite_link(match: re.Match[str]) -> str:
-  if match["code"]:
+  if match["literal"]:
     return match[0]
   return f'{match["open"]}{match["dot"] or ""}{BIP_DIR}/{match["dir"]}/'
 

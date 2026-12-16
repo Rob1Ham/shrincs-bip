@@ -35,3 +35,16 @@ class PackageLinksTest(unittest.TestCase):
       rewire(example + '[code](impl/file.py)'),
       example + f'[code]({BIP_DIR}/impl/file.py)',
     )
+
+  def test_escaped_and_unmatched_backticks(self):
+    link = '[guide](docs/state.md)'
+    packaged = f'[guide]({BIP_DIR}/docs/state.md)'
+    for prefix in (r'\` ', '`` ', r'\`'):
+      with self.subTest(prefix=prefix):
+        self.assertEqual(
+          rewire(f'{prefix}{link} `{link}`'),
+          f'{prefix}{packaged} `{link}`',
+        )
+    # An escaped backslash leaves the next backtick free to open a span.
+    self.assertEqual(rewire(rf'\\`{link}` {link}'), rf'\\`{link}` {packaged}')
+    self.assertEqual(rewire(rf'\``{link}` {link}'), rf'\``{link}` {packaged}')
