@@ -367,17 +367,19 @@ However, this is impractical because FXMSS is a single-tree design XMSS-variant.
 A single-tree design puts a fundamental limit on the signer: *The signature budget is limited to the number of WOTS+C keys that can be constructed **up-front,*** during key-generation.
 This is because all WOTS+C keys in FXMSS must be arranged into a single merkle tree, whose root must be known before the SHRINCS public key can be fully computed.
 
-Assuming an extremely well-optimized and highly-parallel GPU implementation of WOTS+C key-generation which can execute one SHA-256 compression per nanosecond on average, the most WOTS+C keys this signer could generate per second would be about 2<sup>21</sup>, or about 2<sup>33</sup> WOTS+C keys per hour.
-Only after generating a suitable number of these WOTS+C keys can SHRINCS key-generation be completed.
+Suppose a GPU implementation performs one SHA-256 compression per nanosecond and reuses the midstate for the padded `pk_seed`.
+Generating one WOTS+C public key takes 521 compressions (16 for each of 32 chains, plus 9 to combine the chain tips).
+Before accounting for the Merkle tree's internal nodes, this gives about 1.92 million WOTS+C keys per second, 115 million per minute, or 6.91 billion per hour.
 
-Let's be optimistic and assume this high-speed signer allocates one minute for stateful key generation.
-It would produce about 115 million WOTS+C keys and spend an extra tenth of a second computing the Merkle root over those leaves, yielding an FXMSS signature budget of about 115 million.
+With one minute for stateful key generation, the largest BXMSS tree this signer could build has depth 26.
+A tree with `N` leaves needs `N - 1` additional compressions for its internal nodes, so depth 26 takes about 35 seconds and depth 27 takes about 70 seconds.
+The depth-26 tree provides 2<sup>26</sup> stateful signatures.
 
 For the average consumer Bitcoin wallet, this is far more signatures than would ever be needed.
 
 For off-chain protocols, though, the FXMSS signature budget can be exhausted surprisingly fast.
-Consider a busy lightning channel which signs 5 new commitment transactions per second on average.
-**A signature budget of 115 million would only last 266 days** before the signer would run out of fresh WOTS+C keys, and would need to switch to the stateless path.
+Consider a busy Lightning channel that uses five stateful signatures per second on average.
+At that rate, **the depth-26 tree would last about 155 days** before the signer would need to switch to the stateless path.
 
 Single-tree XMSS could be generalized to *multi-tree XMSS,* written XMSS<sup>MT</sup>, which is specified alongside standard XMSS in RFC-8391[^xmss] as a stateful many-time hash-based signature scheme.
 XMSS<sup>MT</sup> allows signers to use SPHINCS-style hypertrees to keep key-generation performance bounded while supporting very large signature budgets.
