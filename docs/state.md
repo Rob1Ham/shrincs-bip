@@ -35,7 +35,13 @@ It is possible to combine multiple unsafe state storage media into a cohesive re
 
 ### Store-then-Sign
 
+The SHRINCS specification prohibits concurrent signing (see *On Managing State*).
+For example, if two requests arrive for the same key, the wallet finishes processing the first before reading the counter for the second.
+
 Wallets must update state and ensure the change is committed into durable storage *before* invoking SHRINCS' cryptographic signing code.
+If the wallet cannot commit the update, it must abort signing or switch to the stateless path.
+Once the update is committed, the slot is spent even if the wallet crashes before returning a signature.
+If this was the last usable slot, subsequent signatures use the stateless path.
 
 If the signer creates the signature *before* committing the state update, even if the signer doesn't release the signature outright the signature could still be leaked locally through side-channels or shared memory access.
 
