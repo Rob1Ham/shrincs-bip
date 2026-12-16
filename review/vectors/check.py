@@ -12,7 +12,8 @@ REFERENCE = "c52077fb67f1df92efee6bdbacecb6b286caf2c7f777543a455d9efe2d5010f4"
 FIXTURES = "f79a67488a57adddf0859154ea7a5ab687a3fe6a0f0ee1084552338f01e4036c"
 CTX = bytes.fromhex("0080ff")
 # State counter, message, context and optional randomness.
-CASES = {
+Case = tuple[int, bytes, bytes, bytes | None]
+CASES: dict[str, tuple[bytes, list[Case]]] = {
     "BXMSS-8": (b"\x01\x08", [
         (0, bytes(range(44)), b"", None),
         (255, bytes(range(45)), b"", None),
@@ -129,7 +130,7 @@ def fixtures(ref, saved):
         sl, sf = pk[16:32], pk[32:]
         require(len(pk) == 48 and pk[:16] == seed[32:], f"{label} public key")
         require(sk == seed + sl + structure + sf, f"{label} secret key")
-        rows = {}
+        rows: dict[str, dict[str, object]] = {}
         records[label] = dict(seed=seed.hex(), structure=structure.hex(),
                               seckey=sk.hex(), pubkey=pk.hex(), signatures=rows)
         for ctr, msg, ctx, opt in cases:
@@ -162,8 +163,9 @@ def main():
     impl = Path.cwd() / "impl"
     require(sha256((impl / "shrincs.py").read_bytes()).hexdigest() == REFERENCE,
             "Run from the pinned fork root")
-    sys.path.insert(0, str(impl))
-    import shrincs
+    require((impl / "__init__.py").read_bytes() == b"", "Expected empty initializer")
+    sys.path.insert(0, str(impl.parent))
+    from impl import shrincs
 
     raw = None if args.regenerate else Path(__file__).with_name("fixtures.json").read_bytes()
     if raw is not None:

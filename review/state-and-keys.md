@@ -1,6 +1,6 @@
 # State management and key handling
 
-[Overview](README.md)
+[Overview](README.md) · [Decisions](decisions.md) · [Cited changes](changes.md) · [Evidence](evidence.md)
 
 Start with the storage arithmetic in S1. The recovery question in K1 can proceed independently. For the other decisions, distinguish what the signing algorithm accepts from what a wallet must remember.
 

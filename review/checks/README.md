@@ -1,6 +1,6 @@
 # Reproducing the proposed examples
 
-[Review overview](../README.md) · [Evidence index](../evidence.md)
+[Review overview](../README.md) · [Evidence index](../evidence.md) · [CSV history](lineage.md) · [All checks](../validation.md)
 
 Run the following from the report branch. These two scripts use only the Python standard library. Neither calls the reference functions under review, accesses the network or writes files. They use synthetic inputs. All estimates refer to [the reviewed fork](https://github.com/Rob1Ham/shrincs-bip/tree/c0cccc61c02ab0973f7e33aa88db2a12091b5439).
 

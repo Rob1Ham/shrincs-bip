@@ -1,6 +1,6 @@
 # Tests, vectors and contributor tools
 
-[Overview](README.md)
+[Overview](README.md) · [Decisions](decisions.md) · [Cited changes](changes.md) · [Evidence](evidence.md)
 
 Start with the public interface in T1. T2 and T3 need expected values derived independently of the functions under test. Before expanding the shared vectors, define coverage in V1, protect the reference fingerprints in V2 and establish which keys the examples use in V3.
 

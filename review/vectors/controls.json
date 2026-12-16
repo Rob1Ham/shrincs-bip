@@ -1,0 +1,31 @@
+{
+  "fixtures_sha256": "f79a67488a57adddf0859154ea7a5ab687a3fe6a0f0ee1084552338f01e4036c",
+  "groups": [
+    {
+      "key": "BXMSS-9",
+      "counter": 511,
+      "cases": [
+        {"pubkey_bytes": 48, "signature_bytes": 677, "ctx_bytes": 0, "expected": true},
+        {"pubkey_bytes": 47, "signature_bytes": 677, "ctx_bytes": 0, "expected": false},
+        {"pubkey_bytes": 49, "signature_bytes": 677, "ctx_bytes": 0, "expected": false},
+        {"pubkey_bytes": 48, "signature_bytes": 676, "ctx_bytes": 0, "expected": false},
+        {"pubkey_bytes": 48, "signature_bytes": 678, "ctx_bytes": 0, "expected": false},
+        {"pubkey_bytes": 48, "signature_bytes": 0, "ctx_bytes": 0, "expected": false},
+        {"pubkey_bytes": 48, "signature_bytes": 677, "ctx_bytes": 256, "expected": false}
+      ]
+    },
+    {
+      "key": "UXMSS-17",
+      "counter": 18,
+      "cases": [
+        {"pubkey_bytes": 48, "signature_bytes": 5777, "ctx_bytes": 3, "expected": true},
+        {"pubkey_bytes": 47, "signature_bytes": 5777, "ctx_bytes": 3, "expected": false},
+        {"pubkey_bytes": 49, "signature_bytes": 5777, "ctx_bytes": 3, "expected": false},
+        {"pubkey_bytes": 48, "signature_bytes": 5776, "ctx_bytes": 3, "expected": false},
+        {"pubkey_bytes": 48, "signature_bytes": 5778, "ctx_bytes": 3, "expected": false},
+        {"pubkey_bytes": 48, "signature_bytes": 0, "ctx_bytes": 3, "expected": false},
+        {"pubkey_bytes": 48, "signature_bytes": 5777, "ctx_bytes": 256, "expected": false}
+      ]
+    }
+  ]
+}

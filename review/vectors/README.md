@@ -1,6 +1,6 @@
 # Supplemental positive vectors for V4 and V5
 
-[Overview](../README.md) · [Evidence index](../evidence.md)
+[Overview](../README.md) · [Evidence index](../evidence.md) · [Public root reconstruction](roots.md) · [Rejection controls](controls.md)
 
 [fixtures.json](fixtures.json) contains three public test keys and seven complete signatures. These examples supplement the [six inputs in the fork](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tools/gen_test_vectors.py#L71-L167). They leave the CSV generator and its fingerprints unchanged while V1 considers reproducibility. Use these keys only for testing.
 
@@ -41,4 +41,4 @@ Counter 18 uses binary context `0080ff`, message `stateless case 0058` and the 1
 - **Masking.** Standard-library hashing gives tree bytes `fdebfff341` and leaf bytes `4ff3`. Keeping 36 and nine bits respectively gives tree `0xdebfff341` and leaf 499. Bits 36–38 of the raw tree and bit eight of the leaf are all set [FND-031212](https://shrincs.review/findings/FND-031212/).
 - **Checksum.** Reconstructing the ten FORS paths gives `d23b43a6772497ad8f85f76efe8b82ca`. The checksum is `0x0d3`. Bit five is zero and bit seven is one. The checker derives all 35 first-layer WOTS-TW chain values from the test seed and compares the signature bytes [FND-004647](https://shrincs.review/findings/FND-004647/). This goes beyond a standalone digit check. Exhaustive contribution coverage in [FND-006014](https://shrincs.review/findings/FND-006014/) remains separate.
 
-The fork supplies complete signatures and verifies both paths. The separate byte checks cover the fields above. Full key generation, stateful authentication paths and upper hypertree layers still rely on the same reference.
+The fork supplies complete signatures and verifies both paths. The separate byte checks cover the fields above. A [second calculation](roots.md) reconstructs the selected public root from each of the seven signatures, including the authentication paths and all five stateless layers. It never imports the reference implementation. Full key generation and signing still rely on the reference. The [V6 length controls](controls.md) reuse two positive rows and change one field at a time.

@@ -1,0 +1,2491 @@
+finding	state	severity	edition	match
+FND-000004	accepted	low	R0	pin
+FND-000005	accepted	medium	R0	pin
+FND-000006	accepted	medium	R0	pin
+FND-000009	accepted	medium	R0	pin
+FND-000010	accepted	medium	R0	pin
+FND-000014	accepted	informational	R0	pin
+FND-000018	accepted	medium	R0	pin
+FND-000020	accepted	medium	R0	pin
+FND-000021	accepted	medium	R0	pin
+FND-000030	accepted	medium	R0	pin
+FND-000116	accepted	informational	R0	pin
+FND-000126	accepted	informational	R0	pin
+FND-000132	accepted	medium	R0	pin
+FND-000148	accepted	informational	R1	other
+FND-000153	accepted	low	R1	other
+FND-000154	accepted	informational	R1	pin
+FND-000160	accepted	medium	R1	target
+FND-000178	accepted	medium	R1	other
+FND-000182	accepted	informational	R1	other
+FND-000186	in-review		R1	pin
+FND-000187	in-review		R1	pin
+FND-000205	refuted		R1	pin
+FND-000221	accepted	informational	R1	pin
+FND-000224	accepted	informational	R1	pin
+FND-000231	accepted	informational	R1	pin
+FND-000238	accepted	informational	R1	pin
+FND-000245	accepted	informational	R1	pin
+FND-000249	accepted	informational	R1	pin
+FND-000250	accepted	medium	R1	other
+FND-000252	accepted	low	R1	pin
+FND-000256	accepted	low	R1	pin
+FND-000264	accepted	medium	R1	pin
+FND-000268	accepted	informational	R1	pin
+FND-000271	accepted	medium	R1	other
+FND-000272	accepted	informational	R1	pin
+FND-000287	accepted	informational	R1	other
+FND-000289	accepted	low	R1	pin
+FND-000299	accepted	informational	R1	pin
+FND-000301	accepted	informational	R1	pin
+FND-000325	accepted	informational	R1	pin
+FND-000331	in-review		R1	pin
+FND-000347	accepted	low	R1	pin
+FND-000363	accepted	medium	R1	other
+FND-000407	accepted	low	R1	pin
+FND-000408	accepted	medium	R1	other
+FND-000412	accepted	informational	R1	pin
+FND-000422	accepted	informational	R1	pin
+FND-000443	duplicate		R1	pin
+FND-000452	accepted	informational	R1	target
+FND-000457	accepted	informational	R1	pin
+FND-000505	accepted	low	R1	pin
+FND-000539	accepted	medium	R1	other
+FND-000542	accepted	medium	R1	other
+FND-000553	accepted	medium	R1	other
+FND-000561	accepted	low	R1	pin
+FND-000598	accepted	medium	R1	other
+FND-000599	accepted	medium	R1	other
+FND-000620	in-review		R1	pin
+FND-000621	accepted	medium	R1	other
+FND-000669	accepted	informational	R1	other
+FND-000676	accepted	informational	R1	pin
+FND-000687	accepted	low	R1	other
+FND-000712	accepted	low	R1	other
+FND-000745	in-review		R1	pin
+FND-000766	in-review		R1	other
+FND-000783	accepted	medium	R1	other
+FND-000785	accepted	low	R1	other
+FND-000788	accepted	informational	R1	pin
+FND-000801	accepted	medium	R1	pin
+FND-000825	accepted	medium	R1	pin
+FND-000841	accepted	low	R1	pin
+FND-000842	accepted	medium	R1	pin
+FND-000851	accepted	low	R1	pin
+FND-000853	in-review		R1	pin
+FND-000964	accepted	medium	R1	pin
+FND-000969	accepted	low	R1	other
+FND-000982	accepted	low	R1	other
+FND-000991	withdrawn			other
+FND-001018	accepted	low	R1	other
+FND-001019	accepted	low	R1	other
+FND-001022	accepted	informational	R1	other
+FND-001023	accepted	informational	R1	other
+FND-001047	accepted	low	R1	pin
+FND-001080	accepted	low	R1	other
+FND-001105	accepted	medium	R1	pin
+FND-001133	accepted	low	R1	other
+FND-001138	accepted	low	R1	other
+FND-001143	in-review		R1	other
+FND-001208	duplicate		R1	pin
+FND-001235	accepted	informational	R1	other
+FND-001248	in-review		R1	other
+FND-001258	accepted	low	R1	pin
+FND-001271	duplicate		R1	other
+FND-001305	accepted	low	R1	other
+FND-001306	duplicate		R1	other
+FND-001315	accepted	medium	R1	pin
+FND-001341	accepted	low	R1	other
+FND-001343	accepted	low	R1	other
+FND-001349	accepted	informational	R1	pin
+FND-001371	accepted	informational	R1	other
+FND-001385	accepted	medium	R1	other
+FND-001400	accepted	low	R1	other
+FND-001413	accepted	informational	R1	other
+FND-001415	duplicate		R1	other
+FND-001418	withdrawn			other
+FND-001426	in-review		R1	protocol
+FND-001472	duplicate		R1	pin
+FND-001476	accepted	informational	R1	other
+FND-001506	in-review		R1	protocol
+FND-001517	withdrawn			other
+FND-001523	withdrawn			other
+FND-001527	withdrawn			other
+FND-001562	accepted	medium	R1	pin
+FND-001570	accepted	informational	R1	other
+FND-001587	accepted	low	R1	other
+FND-001608	accepted	low	R1	other
+FND-001619	accepted	medium	R1	pin
+FND-001621	accepted	informational	R1	other
+FND-001623	in-review		R1	other
+FND-001676	accepted	medium	R1	other
+FND-001691	withdrawn			other
+FND-001701	in-review		R1	protocol
+FND-001719	accepted	low	R1	other
+FND-001739	accepted	low	R1	pin
+FND-001757	refuted		R1	pin
+FND-001841	accepted	informational	R1	protocol
+FND-001844	in-review		R1	other
+FND-001848	accepted	low	R1	other
+FND-001916	maintainer-decision		R1	other
+FND-001959	accepted	medium	R1	other
+FND-001971	accepted	informational	R1	pin
+FND-001990	accepted	low	R1	pin
+FND-001996	accepted	medium	R1	other
+FND-002005	accepted	low	R1	other
+FND-002057	accepted	low	R1	other
+FND-002076	in-review		R1	other
+FND-002081	withdrawn			other
+FND-002162	accepted	low	R1	other
+FND-002164	accepted	informational	R1	pin
+FND-002179	accepted	low	R1	other
+FND-002184	accepted	low	R1	pin
+FND-002190	accepted	informational	R1	other
+FND-002198	accepted	informational	R1	other
+FND-002200	accepted	low	R1	other
+FND-002215	accepted	medium	R1	pin
+FND-002230	accepted	informational	R1	other
+FND-002239	accepted	medium	R1	pin
+FND-002250	accepted	low	R1	other
+FND-002256	accepted	informational	R1	other
+FND-002261	accepted	low	R1	other
+FND-002266	accepted	informational	R1	other
+FND-002273	accepted	informational	R1	other
+FND-002281	accepted	low	R1	other
+FND-002294	accepted	low	R1	pin
+FND-002323	accepted	informational	R1	other
+FND-002356	accepted	medium	R1	other
+FND-002368	accepted	low	R1	other
+FND-002453	accepted	informational	R1	other
+FND-002461	accepted	informational	R1	pin
+FND-002462	accepted	informational	R1	other
+FND-002500	accepted	informational	R1	other
+FND-002506	accepted	informational	R1	other
+FND-002517	accepted	informational	R1	pin
+FND-002525	duplicate		R1	other
+FND-002530	accepted	informational	R1	other
+FND-002574	accepted	low	R1	other
+FND-002612	duplicate		R1	other
+FND-002674	accepted	informational	R1	other
+FND-002675	accepted	low	R1	other
+FND-002703	accepted	medium	R1	other
+FND-002753	duplicate		R1	other
+FND-002758	accepted	informational	R1	other
+FND-002778	accepted	informational	R1	other
+FND-002786	in-review		R1	pin
+FND-002790	accepted	informational	R1	pin
+FND-002794	accepted	low	R1	other
+FND-002799	accepted	low	R1	other
+FND-002809	accepted	medium	R1	pin
+FND-002860	accepted	medium	R1	pin
+FND-002862	accepted	informational	R1	other
+FND-002877	in-review		R1	pin
+FND-002880	refuted		R1	other
+FND-002948	in-review		R1	protocol
+FND-002973	duplicate		R1	other
+FND-003030	accepted	low	R1	other
+FND-003121	accepted	informational	R1	pin
+FND-003141	accepted	low	R1	other
+FND-003222	accepted	medium	R1	other
+FND-003228	accepted	informational	R1	pin
+FND-003237	accepted	low	R1	other
+FND-003246	duplicate		R1	other
+FND-003256	accepted	informational	R1	other
+FND-003257	accepted	low	R1	pin
+FND-003328	accepted	informational	R1	other
+FND-003329	accepted	low	R1	pin
+FND-003369	accepted	informational	R1	other
+FND-003386	accepted	low	R1	other
+FND-003430	maintainer-decision		R1	other
+FND-003437	accepted	medium	R1	other
+FND-003585	in-review		R1	other
+FND-003620	accepted	low	R1	other
+FND-003646	accepted	medium	R1	other
+FND-003651	maintainer-decision		R1	other
+FND-003652	in-review		R1	other
+FND-003661	accepted	high	R1	other
+FND-003662	accepted	medium	R1	other
+FND-003665	accepted	informational	R1	other
+FND-003720	maintainer-decision		R1	other
+FND-003785	accepted	low	R1	other
+FND-003808	accepted	low	R1	other
+FND-003820	in-review		R1	pin
+FND-003861	accepted	low	R1	other
+FND-003880	withdrawn			other
+FND-003908	accepted	low	R1	other
+FND-003909	accepted	low	R1	other
+FND-003910	accepted	low	R1	other
+FND-003911	accepted	low	R1	other
+FND-003912	accepted	low	R1	other
+FND-003913	accepted	low	R1	other
+FND-003947	accepted	medium	R1	other
+FND-003948	accepted	low	R1	other
+FND-003949	accepted	low	R1	other
+FND-003951	accepted	low	R1	other
+FND-003953	accepted	low	R1	other
+FND-003955	in-review		R1	protocol
+FND-003964	in-review		R1	pin
+FND-003978	accepted	low	R1	other
+FND-003985	accepted	low	R1	pin
+FND-003987	accepted	medium	R1	other
+FND-003993	accepted	low	R1	pin
+FND-004002	accepted	low	R1	pin
+FND-004003	accepted	informational	R1	other
+FND-004006	accepted	low	R1	pin
+FND-004035	accepted	medium	R1	other
+FND-004045	accepted	low	R1	other
+FND-004082	in-review		R1	protocol
+FND-004104	accepted	medium	R1	target
+FND-004105	accepted	low	R1	target
+FND-004107	accepted	low	R1	target
+FND-004108	accepted	medium	R1	other
+FND-004110	in-review		R1	protocol
+FND-004111	accepted	low	R1	target
+FND-004112	accepted	low	R1	other
+FND-004121	in-review		R1	protocol
+FND-004139	accepted	informational	R1	pin
+FND-004145	refuted		R1	other
+FND-004150	accepted	informational	R1	pin
+FND-004163	in-review		R1	pin
+FND-004192	accepted	informational	R1	other
+FND-004209	accepted	low	R1	pin
+FND-004223	accepted	low	R1	pin
+FND-004229	accepted	informational	R1	other
+FND-004236	accepted	low	R1	other
+FND-004238	accepted	low	R1	other
+FND-004239	accepted	low	R1	target
+FND-004240	accepted	low	R1	other
+FND-004245	accepted	low	R1	other
+FND-004254	accepted	low	R1	other
+FND-004260	accepted	low	R1	other
+FND-004265	accepted	informational	R1	other
+FND-004271	maintainer-decision		R1	protocol
+FND-004272	accepted	low	R1	pin
+FND-004290	accepted	low	R1	other
+FND-004294	accepted	low	R1	other
+FND-004351	in-review		R1	protocol
+FND-004356	accepted	low	R1	other
+FND-004363	accepted	low	R1	other
+FND-004367	duplicate		R1	other
+FND-004370	accepted	informational	R1	other
+FND-004383	accepted	low	R1	pin
+FND-004400	accepted	medium	R1	other
+FND-004402	accepted	informational	R1	pin
+FND-004436	accepted	low	R1	other
+FND-004438	accepted	low	R1	other
+FND-004446	maintainer-decision		R1	protocol
+FND-004473	accepted	informational	R1	pin
+FND-004480	accepted	informational	R1	other
+FND-004483	accepted	medium	R1	pin
+FND-004499	accepted	informational	R1	pin
+FND-004567	accepted	informational	R1	other
+FND-004595	accepted	informational	R1	other
+FND-004596	accepted	low	R1	other
+FND-004599	accepted	low	R1	other
+FND-004647	accepted	informational	R1	pin
+FND-004652	accepted	informational	R1	other
+FND-004658	refuted		R1	target
+FND-004661	in-review		R1	target
+FND-004665	accepted	low	R1	pin
+FND-004666	accepted	low	R1	other
+FND-004667	accepted	low	R1	pin
+FND-004669	accepted	low	R1	other
+FND-004671	accepted	informational	R1	other
+FND-004672	accepted	low	R1	other
+FND-004677	refuted		R1	other
+FND-004681	maintainer-decision		R1	other
+FND-004694	in-review		R1	pin
+FND-004739	accepted	informational	R1	other
+FND-004769	accepted	informational	R1	other
+FND-004776	accepted	informational	R1	pin
+FND-004788	accepted	low	R1	other
+FND-004789	accepted	low	R1	other
+FND-004816	accepted	low	R1	other
+FND-004817	duplicate		R1	other
+FND-004818	accepted	low	R1	other
+FND-004834	accepted	informational	R1	other
+FND-004844	accepted	informational	R1	other
+FND-004855	accepted	low	R1	protocol
+FND-004859	in-review		R1	protocol
+FND-004860	accepted	informational	R1	pin
+FND-004872	accepted	low	R1	other
+FND-004878	accepted	low	R1	target
+FND-004882	accepted	low	R1	other
+FND-004884	accepted	low	R1	other
+FND-004887	accepted	low	R1	other
+FND-004889	accepted	low	R1	other
+FND-004890	accepted	informational	R1	other
+FND-004916	accepted	low	R1	pin
+FND-004926	accepted	informational	R1	other
+FND-004935	accepted	low	R1	other
+FND-004957	accepted	low	R1	other
+FND-004958	accepted	low	R1	other
+FND-004959	duplicate		R1	other
+FND-004960	accepted	low	R1	other
+FND-004982	accepted	informational	R1	pin
+FND-004995	accepted	informational	R1	other
+FND-005003	in-review		R1	protocol
+FND-005004	accepted	informational	R1	other
+FND-005007	accepted	informational	R1	other
+FND-005030	in-review		R1	other
+FND-005032	accepted	medium	R1	other
+FND-005033	refuted		R1	other
+FND-005042	accepted	medium	R1	other
+FND-005051	accepted	low	R1	other
+FND-005054	accepted	low	R1	other
+FND-005055	accepted	low	R1	other
+FND-005059	accepted	low	R1	other
+FND-005061	accepted	low	R1	other
+FND-005089	accepted	informational	R1	other
+FND-005096	accepted	low	R1	target
+FND-005106	accepted	low	R1	target
+FND-005109	accepted	informational	R1	pin
+FND-005110	accepted	low	R1	target
+FND-005118	in-review		R1	protocol
+FND-005123	in-review		R1	protocol
+FND-005134	accepted	medium	R1	other
+FND-005136	accepted	low	R1	other
+FND-005144	accepted	medium	R1	other
+FND-005145	accepted	low	R1	other
+FND-005149	accepted	low	R1	other
+FND-005153	accepted	low	R1	other
+FND-005188	accepted	low	R1	target
+FND-005190	refuted		R1	other
+FND-005198	accepted	informational	R1	other
+FND-005199	accepted	informational	R1	other
+FND-005200	accepted	medium	R1	other
+FND-005203	accepted	informational	R1	other
+FND-005207	accepted	medium	R1	other
+FND-005211	accepted	low	R1	other
+FND-005212	accepted	informational	R1	pin
+FND-005217	accepted	low	R1	other
+FND-005219	accepted	informational	R1	other
+FND-005228	accepted	informational	R1	other
+FND-005311	accepted	medium	R1	other
+FND-005315	accepted	medium	R1	other
+FND-005320	accepted	medium	R1	other
+FND-005326	accepted	low	R1	other
+FND-005405	accepted	low	R1	other
+FND-005409	accepted	low	R1	other
+FND-005411	accepted	medium	R1	other
+FND-005412	accepted	low	R1	other
+FND-005417	accepted	low	R1	other
+FND-005421	accepted	informational	R1	pin
+FND-005427	accepted	low	R1	other
+FND-005435	accepted	low	R1	other
+FND-005444	accepted	informational	R1	other
+FND-005481	accepted	informational	R1	other
+FND-005501	in-review		R1	other
+FND-005534	in-review		R1	protocol
+FND-005540	accepted	informational	R1	other
+FND-005581	accepted	medium	R1	other
+FND-005590	in-review		R1	other
+FND-005597	accepted	low	R1	other
+FND-005602	accepted	low	R1	other
+FND-005727	accepted	medium	R1	other
+FND-005729	accepted	low	R1	other
+FND-005734	accepted	low	R1	other
+FND-005739	accepted	low	R1	other
+FND-005759	accepted	low	R1	other
+FND-005764	accepted	informational	R1	pin
+FND-005765	accepted	low	R1	other
+FND-005768	accepted	informational	R1	other
+FND-005771	accepted	informational	R1	other
+FND-005778	accepted	informational	R1	other
+FND-005790	duplicate		R1	other
+FND-005792	duplicate		R1	other
+FND-005799	duplicate		R1	other
+FND-005804	accepted	low	R1	other
+FND-005868	accepted	informational	R1	other
+FND-005871	accepted	informational	R1	pin
+FND-005874	accepted	informational	R1	other
+FND-005883	accepted	low	R1	other
+FND-005884	accepted	low	R1	other
+FND-005886	accepted	low	R1	other
+FND-005887	accepted	low	R1	other
+FND-005890	accepted	informational	R1	other
+FND-005902	accepted	informational	R1	other
+FND-005911	duplicate		R1	other
+FND-005912	duplicate		R1	other
+FND-005913	accepted	medium	R1	pin
+FND-005915	duplicate		R1	other
+FND-005935	accepted	informational	R1	pin
+FND-005936	accepted	informational	R1	pin
+FND-005942	accepted	medium	R1	pin
+FND-005943	accepted	medium	R1	other
+FND-005944	accepted	informational	R1	other
+FND-005945	accepted	medium	R1	other
+FND-005947	accepted	informational	R1	other
+FND-005950	duplicate		R1	other
+FND-005951	in-review		R1	protocol
+FND-005952	in-review		R1	protocol
+FND-005953	accepted	low	R1	pin
+FND-005955	accepted	medium	R1	pin
+FND-005956	accepted	medium	R1	pin
+FND-005958	accepted	low	R1	other
+FND-005959	accepted	low	R1	other
+FND-005961	accepted	informational	R1	other
+FND-005962	in-review		R1	protocol
+FND-005963	accepted	low	R1	other
+FND-005964	refuted		R1	other
+FND-005965	accepted	low	R1	other
+FND-005966	accepted	low	R1	other
+FND-005967	accepted	informational	R1	other
+FND-005972	accepted	informational	R1	pin
+FND-005973	duplicate		R1	other
+FND-005974	accepted	low	R1	other
+FND-005975	accepted	low	R1	other
+FND-005976	accepted	informational	R1	other
+FND-005983	accepted	medium	R1	other
+FND-005984	accepted	low	R1	other
+FND-005985	accepted	low	R1	other
+FND-005986	accepted	low	R1	other
+FND-005987	accepted	informational	R1	pin
+FND-005988	accepted	informational	R1	pin
+FND-005990	accepted	informational	R1	other
+FND-005991	accepted	informational	R1	other
+FND-005992	in-review		R1	protocol
+FND-005993	accepted	low	R1	protocol
+FND-005994	in-review		R1	protocol
+FND-005995	in-review		R1	protocol
+FND-005996	refuted		R1	other
+FND-005997	accepted	informational	R1	pin
+FND-005999	accepted	informational	R1	other
+FND-006000	accepted	informational	R1	other
+FND-006001	accepted	informational	R1	other
+FND-006002	in-review		R1	protocol
+FND-006003	in-review		R1	protocol
+FND-006004	accepted	informational	R1	pin
+FND-006005	accepted	low	R1	other
+FND-006006	accepted	informational	R1	other
+FND-006007	accepted	low	R1	other
+FND-006008	accepted	informational	R1	other
+FND-006009	accepted	informational	R1	pin
+FND-006010	accepted	informational	R1	other
+FND-006011	accepted	informational	R1	other
+FND-006014	accepted	informational	R1	pin
+FND-006015	accepted	low	R1	other
+FND-006016	accepted	informational	R1	other
+FND-006017	accepted	informational	R1	other
+FND-006019	maintainer-decision		R1	other
+FND-006020	accepted	informational	R1	other
+FND-006021	accepted	informational	R1	other
+FND-006022	accepted	informational	R1	other
+FND-006023	accepted	informational	R1	other
+FND-006024	accepted	informational	R1	pin
+FND-006025	refuted		R1	pin
+FND-006026	accepted	low	R1	other
+FND-006027	accepted	low	R1	other
+FND-006028	accepted	informational	R1	pin
+FND-006075	accepted	informational	R1	other
+FND-006079	accepted	informational	R1	other
+FND-006083	accepted	informational	R1	other
+FND-006089	accepted	low	R1	mention
+FND-006092	accepted	low	R1	other
+FND-006097	refuted		R1	other
+FND-006098	in-review		R1	protocol
+FND-006102	accepted	informational	R1	other
+FND-006104	accepted	informational	R1	pin
+FND-006120	accepted	informational	R1	pin
+FND-006137	accepted	informational	R1	pin
+FND-006175	accepted	informational	R1	other
+FND-006198	withdrawn			other
+FND-006246	refuted		R1	other
+FND-006247	maintainer-decision		R1	pin
+FND-006249	in-review		R1	protocol
+FND-006374	accepted	informational	R1	other
+FND-006453	accepted	low	R1	other
+FND-006463	in-review		R1	protocol
+FND-006477	in-review		R1	pin
+FND-006487	accepted	low	R1	other
+FND-006491	in-review		R1	protocol
+FND-006492	accepted	informational	R1	other
+FND-006502	in-review		R1	protocol
+FND-006507	accepted	informational	R1	pin
+FND-006514	accepted	low	R1	other
+FND-006523	accepted	low	R1	other
+FND-006528	accepted	informational	R1	other
+FND-006529	accepted	informational	R1	pin
+FND-006531	accepted	informational	R1	other
+FND-006537	accepted	low	R1	other
+FND-006553	accepted	low	R1	other
+FND-006558	accepted	low	R1	other
+FND-006565	accepted	informational	R1	other
+FND-006589	accepted	low	R1	other
+FND-006675	refuted		R1	other
+FND-006688	accepted	low	R1	other
+FND-006715	accepted	low	R1	pin
+FND-006719	withdrawn			other
+FND-006720	in-review		R1	protocol
+FND-006741	refuted		R1	pin
+FND-006749	accepted	low	R1	other
+FND-006773	accepted	informational	R1	other
+FND-006798	accepted	informational	R1	other
+FND-006809	accepted	informational	R1	other
+FND-006819	refuted		R1	other
+FND-006831	accepted	informational	R1	other
+FND-006837	accepted	informational	R1	other
+FND-006846	accepted	informational	R1	other
+FND-006847	accepted	low	R1	other
+FND-006852	accepted	informational	R1	other
+FND-006862	accepted	low	R1	other
+FND-006863	refuted		R1	other
+FND-006868	accepted	informational	R1	other
+FND-006873	accepted	informational	R1	other
+FND-006882	accepted	low	R1	other
+FND-006886	accepted	low	R1	other
+FND-006890	accepted	low	R1	other
+FND-006899	in-review		R1	protocol
+FND-006941	in-review		R1	other
+FND-006970	accepted	low	R1	other
+FND-006973	accepted	informational	R1	pin
+FND-006975	duplicate		R1	pin
+FND-006977	in-review		R1	protocol
+FND-006983	accepted	informational	R1	other
+FND-006998	accepted	informational	R1	other
+FND-007003	accepted	informational	R1	other
+FND-007052	accepted	low	R1	other
+FND-007054	in-review		R1	protocol
+FND-007055	in-review		R1	protocol
+FND-007057	accepted	low	R1	other
+FND-007077	accepted	low	R1	other
+FND-007078	accepted	low	R1	other
+FND-007090	accepted	informational	R1	other
+FND-007109	accepted	informational	R1	pin
+FND-007111	accepted	low	R1	other
+FND-007123	accepted	informational	R1	pin
+FND-007132	accepted	low	R1	other
+FND-007149	accepted	informational	R1	pin
+FND-007150	accepted	informational	R1	other
+FND-007159	accepted	low	R1	other
+FND-007160	accepted	informational	R1	other
+FND-007174	accepted	informational	R1	other
+FND-007179	accepted	medium	R1	other
+FND-007208	accepted	informational	R1	pin
+FND-007217	accepted	low	R1	other
+FND-007218	accepted	low	R1	other
+FND-007259	accepted	informational	R1	pin
+FND-007269	accepted	low	R1	other
+FND-007276	accepted	informational	R1	other
+FND-007290	accepted	informational	R1	other
+FND-007310	refuted		R1	other
+FND-007336	refuted		R1	mention
+FND-007343	accepted	informational	R1	other
+FND-007360	accepted	low	R1	other
+FND-007383	accepted	informational	R1	other
+FND-007386	in-review		R1	protocol
+FND-007389	refuted		R1	other
+FND-007406	accepted	informational	R1	pin
+FND-007413	accepted	informational	R1	other
+FND-007437	accepted	informational	R1	other
+FND-007449	accepted	informational	R1	other
+FND-007463	duplicate		R1	other
+FND-007465	accepted	low	R1	other
+FND-007499	duplicate		R1	other
+FND-007561	accepted	medium	R1	other
+FND-007566	accepted	low	R1	other
+FND-007577	accepted	informational	R1	protocol
+FND-007578	accepted	informational	R1	pin
+FND-007590	in-review		R1	protocol
+FND-007593	accepted	informational	R1	other
+FND-007604	accepted	low	R1	other
+FND-007605	accepted	low	R1	other
+FND-007608	accepted	informational	R1	other
+FND-007622	accepted	informational	R1	pin
+FND-007625	accepted	informational	R1	other
+FND-007677	accepted	informational	R1	pin
+FND-007680	accepted	low	R1	other
+FND-007684	accepted	low	R1	other
+FND-007685	in-review		R1	protocol
+FND-007687	accepted	low	R1	other
+FND-007696	accepted	informational	R1	other
+FND-007710	accepted	informational	R1	other
+FND-007712	duplicate		R1	other
+FND-007717	withdrawn			other
+FND-007724	in-review		R1	target
+FND-007726	accepted	low	R1	other
+FND-007762	accepted	low	R1	pin
+FND-007806	accepted	low	R1	other
+FND-007809	accepted	low	R1	other
+FND-007837	in-review		R1	other
+FND-007844	accepted	low	R1	other
+FND-007897	accepted	low	R1	other
+FND-007906	in-review		R1	protocol
+FND-007916	accepted	medium	R1	other
+FND-007918	accepted	informational	R1	other
+FND-007928	accepted	informational	R1	mention
+FND-007941	accepted	informational	R1	pin
+FND-007951	in-review		R1	other
+FND-007955	accepted	low	R1	other
+FND-007959	accepted	low	R1	other
+FND-007977	accepted	informational	R1	pin
+FND-007981	in-review		R1	other
+FND-008043	accepted	low	R1	other
+FND-008044	accepted	informational	R1	target
+FND-008049	accepted	low	R1	other
+FND-008126	accepted	low	R1	other
+FND-008139	accepted	low	R1	other
+FND-008143	accepted	informational	R1	other
+FND-008145	withdrawn			other
+FND-008150	accepted	informational	R1	other
+FND-008157	accepted	informational	R1	other
+FND-008175	refuted		R1	pin
+FND-008180	accepted	medium	R1	other
+FND-008225	in-review		R1	other
+FND-008244	accepted	informational	R1	other
+FND-008302	in-review		R1	protocol
+FND-008304	in-review		R1	protocol
+FND-008317	accepted	low	R1	other
+FND-008342	refuted		R1	mention
+FND-008366	accepted	informational	R1	other
+FND-008391	accepted	medium	R1	pin
+FND-008409	accepted	informational	R1	other
+FND-008471	accepted	low	R1	other
+FND-008475	in-review		R1	protocol
+FND-008492	duplicate		R1	other
+FND-008627	accepted	low	R1	other
+FND-008646	accepted	informational	R1	other
+FND-008668	withdrawn			other
+FND-008671	in-review		R1	protocol
+FND-008719	accepted	low	R1	pin
+FND-008751	in-review		R1	protocol
+FND-008807	accepted	low	R1	other
+FND-008823	accepted	informational	R1	other
+FND-008837	accepted	informational	R1	mention
+FND-008858	withdrawn			other
+FND-008968	accepted	low	R1	other
+FND-008992	accepted	low	R1	other
+FND-009007	withdrawn			other
+FND-009136	accepted	low	R1	other
+FND-009140	accepted	low	R1	other
+FND-009184	accepted	informational	R1	pin
+FND-009189	duplicate		R1	other
+FND-009208	withdrawn			other
+FND-009247	accepted	informational	R1	other
+FND-009256	accepted	informational	R1	other
+FND-009287	in-review		R1	protocol
+FND-009288	maintainer-decision		R1	protocol
+FND-009379	accepted	medium	R1	other
+FND-009401	accepted	informational	R1	other
+FND-009408	in-review		R1	other
+FND-009416	accepted	informational	R1	other
+FND-009436	accepted	low	R1	other
+FND-009448	accepted	low	R1	other
+FND-009456	accepted	informational	R1	other
+FND-009468	accepted	low	R1	other
+FND-009477	accepted	low	R1	other
+FND-009478	accepted	low	R1	target
+FND-009479	withdrawn			other
+FND-009500	accepted	low	R1	pin
+FND-009505	accepted	low	R1	pin
+FND-009566	accepted	low	R1	other
+FND-009643	accepted	medium	R1	other
+FND-009726	accepted	informational	R1	pin
+FND-009747	accepted	informational	R1	other
+FND-009752	accepted	informational	R1	other
+FND-009770	accepted	low	R1	other
+FND-009785	accepted	informational	R1	other
+FND-009796	accepted	low	R1	other
+FND-009812	accepted	low	R1	other
+FND-009823	accepted	medium	R1	other
+FND-009840	duplicate		R1	other
+FND-009899	accepted	informational	R1	other
+FND-009934	accepted	informational	R1	other
+FND-009960	withdrawn			other
+FND-009987	withdrawn			other
+FND-010010	withdrawn			other
+FND-010043	withdrawn			other
+FND-010096	duplicate		R1	pin
+FND-010098	accepted	informational	R1	other
+FND-010148	accepted	medium	R1	pin
+FND-010152	accepted	informational	R1	pin
+FND-010170	accepted	low	R1	pin
+FND-010270	accepted	informational	R1	other
+FND-010272	withdrawn			other
+FND-010299	accepted	informational	R1	pin
+FND-010319	withdrawn			other
+FND-010351	withdrawn			other
+FND-010383	duplicate		R1	other
+FND-010387	accepted	informational	R1	other
+FND-010410	withdrawn			other
+FND-010449	withdrawn			other
+FND-010457	accepted	informational	R1	pin
+FND-010510	accepted	medium	R1	target
+FND-010513	accepted	low	R1	pin
+FND-010552	in-review		R1	other
+FND-010567	duplicate		R1	pin
+FND-010600	accepted	informational	R1	other
+FND-010604	accepted	medium	R1	other
+FND-010720	accepted	informational	R1	pin
+FND-010732	refuted		R1	other
+FND-010759	accepted	informational	R1	other
+FND-010762	accepted	medium	R1	other
+FND-010771	withdrawn			other
+FND-010786	withdrawn			mention
+FND-010797	withdrawn			other
+FND-010812	withdrawn			other
+FND-010829	withdrawn			other
+FND-010836	accepted	medium	R1	pin
+FND-010854	duplicate		R1	pin
+FND-010855	withdrawn			other
+FND-010856	duplicate		R1	pin
+FND-010878	accepted	informational	R1	pin
+FND-010914	accepted	informational	R1	other
+FND-010960	accepted	informational	R1	other
+FND-010970	accepted	informational	R1	other
+FND-010978	accepted	informational	R1	pin
+FND-010989	accepted	low	R1	other
+FND-011019	refuted		R1	other
+FND-011020	in-review		R1	protocol
+FND-011049	accepted	informational	R1	other
+FND-011082	accepted	informational	R1	other
+FND-011088	accepted	informational	R1	pin
+FND-011194	accepted	low	R1	other
+FND-011228	accepted	low	R1	pin
+FND-011293	accepted	low	R1	target
+FND-011357	accepted	low	R1	other
+FND-011481	accepted	informational	R1	pin
+FND-011486	accepted	informational	R1	pin
+FND-011492	accepted	low	R1	target
+FND-011494	accepted	informational	R1	other
+FND-011499	accepted	low	R1	other
+FND-011503	duplicate		R1	other
+FND-011518	accepted	low	R1	other
+FND-011529	accepted	low	R1	other
+FND-011532	accepted	low	R1	other
+FND-011534	accepted	informational	R1	other
+FND-011537	accepted	informational	R1	other
+FND-011556	withdrawn			other
+FND-011730	accepted	informational	R1	other
+FND-011732	accepted	informational	R1	pin
+FND-011770	accepted	low	R1	pin
+FND-011813	accepted	informational	R1	other
+FND-011887	accepted	low	R1	pin
+FND-011920	accepted	low	R1	other
+FND-011926	accepted	informational	R1	pin
+FND-011981	accepted	informational	R1	pin
+FND-011986	accepted	informational	R1	other
+FND-012016	accepted	low	R1	other
+FND-012024	accepted	informational	R1	other
+FND-012079	in-review		R1	protocol
+FND-012083	accepted	low	R1	other
+FND-012122	accepted	informational	R1	other
+FND-012144	accepted	medium	R1	other
+FND-012167	accepted	informational	R1	other
+FND-012191	accepted	informational	R1	pin
+FND-012193	in-review		R1	protocol
+FND-012301	in-review		R1	protocol
+FND-012353	in-review		R1	protocol
+FND-012355	in-review		R1	protocol
+FND-012374	accepted	low	R1	other
+FND-012424	accepted	informational	R1	other
+FND-012448	accepted	low	R1	other
+FND-012457	maintainer-decision		R1	protocol
+FND-012499	in-review		R1	pin
+FND-012662	accepted	informational	R1	pin
+FND-012698	in-review		R1	pin
+FND-012931	in-review		R1	pin
+FND-012970	duplicate		R1	other
+FND-012988	accepted	low	R1	other
+FND-012992	accepted	low	R1	pin
+FND-012995	in-review		R1	protocol
+FND-013014	accepted	low	R1	other
+FND-013062	accepted	low	R1	pin
+FND-013088	accepted	informational	R1	pin
+FND-013190	accepted	low	R1	other
+FND-013195	accepted	informational	R1	target
+FND-013230	accepted	informational	R1	pin
+FND-013263	accepted	low	R1	pin
+FND-013308	accepted	informational	R1	pin
+FND-013359	accepted	informational	R1	other
+FND-013364	accepted	low	R1	other
+FND-013376	withdrawn			other
+FND-013443	accepted	low	R1	pin
+FND-013490	in-review		R1	pin
+FND-013525	accepted	low	R1	other
+FND-013526	accepted	low	R1	other
+FND-013592	accepted	informational	R1	other
+FND-013659	accepted	informational	R1	other
+FND-013679	in-review		R1	pin
+FND-013714	accepted	informational	R1	other
+FND-013718	accepted	informational	R1	pin
+FND-013743	accepted	informational	R1	other
+FND-013818	accepted	medium	R1	other
+FND-013819	accepted	low	R1	other
+FND-013823	accepted	medium	R1	other
+FND-013867	accepted	low	R1	other
+FND-013888	accepted	informational	R1	pin
+FND-013940	refuted		R1	pin
+FND-013948	accepted	low	R1	other
+FND-013962	accepted	informational	R1	other
+FND-014130	accepted	informational	R1	pin
+FND-014161	accepted	low	R1	pin
+FND-014162	accepted	low	R1	other
+FND-014163	accepted	informational	R1	pin
+FND-014268	accepted	informational	R1	pin
+FND-014289	accepted	low	R1	other
+FND-014305	accepted	low	R1	pin
+FND-014307	accepted	informational	R1	protocol
+FND-014402	accepted	low	R1	other
+FND-014403	accepted	informational	R1	other
+FND-014431	accepted	informational	R1	pin
+FND-014608	accepted	informational	R1	pin
+FND-014617	maintainer-decision		R1	other
+FND-014622	accepted	informational	R1	other
+FND-014628	accepted	medium	R1	other
+FND-014629	accepted	medium	R1	other
+FND-014630	accepted	low	R1	other
+FND-014656	in-review		R1	protocol
+FND-014660	accepted	low	R1	other
+FND-014662	accepted	low	R1	other
+FND-014717	refuted		R1	other
+FND-014718	accepted	low	R1	other
+FND-014739	accepted	informational	R1	other
+FND-014754	accepted	informational	R1	pin
+FND-014768	accepted	informational	R1	pin
+FND-014817	accepted	informational	R1	other
+FND-014840	accepted	informational	R1	pin
+FND-014841	accepted	low	R1	other
+FND-014842	refuted		R1	other
+FND-014844	accepted	low	R1	other
+FND-014884	accepted	informational	R1	other
+FND-014919	accepted	informational	R1	pin
+FND-014945	duplicate		R1	other
+FND-014965	accepted	low	R1	other
+FND-014966	duplicate		R1	other
+FND-014967	accepted	low	R1	other
+FND-015020	accepted	informational	R1	pin
+FND-015026	accepted	informational	R1	pin
+FND-015028	accepted	informational	R1	pin
+FND-015036	duplicate		R1	other
+FND-015040	refuted		R1	mention
+FND-015045	accepted	low	R1	other
+FND-015075	in-review		R1	protocol
+FND-015085	accepted	informational	R1	other
+FND-015090	accepted	low	R1	other
+FND-015092	accepted	informational	R1	pin
+FND-015119	accepted	informational	R1	other
+FND-015120	accepted	informational	R1	pin
+FND-015132	in-review		R1	other
+FND-015137	accepted	informational	R1	other
+FND-015154	accepted	informational	R1	pin
+FND-015155	duplicate		R1	pin
+FND-015217	accepted	informational	R1	pin
+FND-015223	accepted	informational	R1	other
+FND-015224	accepted	informational	R1	pin
+FND-015227	accepted	low	R1	other
+FND-015244	accepted	informational	R1	pin
+FND-015335	accepted	informational	R1	pin
+FND-015368	in-review		R1	other
+FND-015410	accepted	informational	R1	other
+FND-015442	accepted	informational	R1	other
+FND-015445	accepted	informational	R1	other
+FND-015447	accepted	low	R1	other
+FND-015534	in-review		R1	other
+FND-015544	accepted	informational	R1	protocol
+FND-015613	refuted		R1	mention
+FND-015628	accepted	informational	R1	other
+FND-015662	accepted	informational	R1	pin
+FND-015733	accepted	informational	R1	pin
+FND-015819	refuted		R1	other
+FND-015832	accepted	informational	R1	pin
+FND-015848	duplicate		R1	pin
+FND-015854	accepted	informational	R1	other
+FND-015904	accepted	informational	R1	pin
+FND-015941	accepted	informational	R1	other
+FND-015942	accepted	informational	R1	other
+FND-015968	accepted	informational	R1	other
+FND-016009	accepted	low	R1	other
+FND-016012	accepted	low	R1	other
+FND-016018	accepted	informational	R1	other
+FND-016058	accepted	medium	R1	other
+FND-016059	accepted	medium	R1	other
+FND-016060	accepted	low	R1	other
+FND-016061	accepted	low	R1	other
+FND-016068	accepted	informational	R1	pin
+FND-016113	accepted	low	R1	other
+FND-016118	accepted	low	R1	other
+FND-016176	accepted	informational	R1	other
+FND-016266	accepted	informational	R1	pin
+FND-016271	accepted	informational	R1	other
+FND-016364	accepted	low	R1	other
+FND-016446	accepted	informational	R1	pin
+FND-016476	accepted	low	R1	other
+FND-016477	accepted	low	R1	other
+FND-016478	accepted	low	R1	other
+FND-016479	accepted	low	R1	other
+FND-016486	in-review		R1	protocol
+FND-016493	accepted	informational	R1	other
+FND-016502	accepted	low	R1	other
+FND-016505	accepted	low	R1	other
+FND-016507	refuted		R1	other
+FND-016509	accepted	low	R1	other
+FND-016536	accepted	informational	R1	other
+FND-016537	accepted	low	R1	pin
+FND-016565	accepted	low	R1	other
+FND-016567	accepted	low	R1	other
+FND-016578	in-review		R1	protocol
+FND-016589	accepted	informational	R1	other
+FND-016615	accepted	informational	R1	pin
+FND-016624	accepted	low	R1	other
+FND-016659	accepted	informational	R1	other
+FND-016737	withdrawn			other
+FND-016739	accepted	informational	R1	other
+FND-016741	accepted	low	R1	other
+FND-016743	accepted	low	R1	other
+FND-016744	accepted	low	R1	other
+FND-016747	accepted	informational	R1	other
+FND-016760	accepted	informational	R1	other
+FND-016771	accepted	low	R1	other
+FND-016772	accepted	low	R1	other
+FND-016773	accepted	low	R1	other
+FND-016774	refuted		R1	other
+FND-016781	accepted	low	R1	other
+FND-016782	refuted		R1	other
+FND-016811	accepted	informational	R1	other
+FND-016824	accepted	informational	R1	other
+FND-016829	accepted	low	R1	other
+FND-016854	accepted	informational	R1	other
+FND-016856	refuted		R1	other
+FND-016861	accepted	informational	R1	other
+FND-016877	maintainer-decision		R1	other
+FND-016878	accepted	informational	R1	other
+FND-016879	refuted		R1	other
+FND-016882	accepted	low	R1	other
+FND-016884	accepted	low	R1	other
+FND-016885	accepted	low	R1	other
+FND-016917	accepted	informational	R1	pin
+FND-016924	accepted	informational	R1	other
+FND-016933	accepted	informational	R1	other
+FND-016962	accepted	informational	R1	other
+FND-016988	accepted	informational	R1	other
+FND-016993	accepted	informational	R1	other
+FND-017049	accepted	informational	R1	other
+FND-017075	accepted	informational	R1	other
+FND-017094	duplicate		R1	other
+FND-017098	accepted	low	R1	other
+FND-017100	accepted	low	R1	other
+FND-017110	accepted	informational	R1	other
+FND-017130	accepted	low	R1	other
+FND-017140	withdrawn			other
+FND-017146	accepted	informational	R1	other
+FND-017177	accepted	informational	R1	pin
+FND-017193	duplicate		R1	other
+FND-017224	accepted	low	R1	other
+FND-017252	accepted	informational	R1	other
+FND-017271	accepted	medium	R1	other
+FND-017273	accepted	low	R1	other
+FND-017275	accepted	medium	R1	mention
+FND-017315	withdrawn			other
+FND-017316	withdrawn			other
+FND-017317	accepted	informational	R1	other
+FND-017318	accepted	low	R1	other
+FND-017358	accepted	informational	R1	pin
+FND-017380	accepted	informational	R1	other
+FND-017382	withdrawn			other
+FND-017383	refuted		R1	other
+FND-017384	accepted	low	R1	other
+FND-017385	accepted	low	R1	other
+FND-017393	accepted	informational	R1	pin
+FND-017395	accepted	informational	R1	other
+FND-017435	accepted	low	R1	other
+FND-017436	duplicate		R1	other
+FND-017437	accepted	informational	R1	other
+FND-017438	accepted	low	R1	other
+FND-017455	accepted	informational	R1	pin
+FND-017458	accepted	informational	R1	other
+FND-017459	duplicate		R1	other
+FND-017467	accepted	informational	R1	other
+FND-017489	in-review		R1	protocol
+FND-017502	accepted	low	R1	other
+FND-017504	withdrawn			other
+FND-017506	withdrawn			other
+FND-017507	withdrawn			other
+FND-017511	accepted	informational	R1	pin
+FND-017514	accepted	informational	R1	other
+FND-017518	withdrawn			other
+FND-017519	withdrawn			other
+FND-017520	withdrawn			other
+FND-017541	accepted	low	R1	other
+FND-017542	accepted	low	R1	other
+FND-017563	accepted	informational	R1	other
+FND-017566	duplicate		R1	other
+FND-017575	duplicate		R1	other
+FND-017577	in-review		R1	other
+FND-017603	accepted	informational	R1	protocol
+FND-017604	withdrawn			other
+FND-017617	accepted	informational	R1	other
+FND-017663	withdrawn			other
+FND-017665	accepted	low	R1	other
+FND-017667	accepted	low	R1	other
+FND-017668	accepted	medium	R1	mention
+FND-017671	accepted	low	R1	other
+FND-017673	accepted	low	R1	other
+FND-017674	in-review		R1	pin
+FND-017696	accepted	informational	R1	other
+FND-017703	accepted	informational	R1	other
+FND-017722	accepted	low	R1	other
+FND-017724	in-review		R1	protocol
+FND-017725	accepted	low	R1	other
+FND-017727	accepted	informational	R1	other
+FND-017729	accepted	low	R1	other
+FND-017732	accepted	low	R1	other
+FND-017735	in-review		R1	target
+FND-017742	in-review		R1	target
+FND-017743	accepted	low	R1	target
+FND-017745	in-review		R1	pin
+FND-017771	accepted	informational	R1	other
+FND-017820	accepted	informational	R1	other
+FND-017837	accepted	informational	R1	other
+FND-017838	in-review		R1	pin
+FND-017867	accepted	informational	R1	other
+FND-017876	duplicate		R1	other
+FND-017907	accepted	low	R1	other
+FND-017917	accepted	informational	R1	other
+FND-017922	accepted	low	R1	other
+FND-017936	accepted	informational	R1	other
+FND-017958	accepted	informational	R1	other
+FND-017981	in-review		R1	pin
+FND-017992	accepted	informational	R1	other
+FND-018005	accepted	low	R1	other
+FND-018011	accepted	low	R1	other
+FND-018014	accepted	informational	R1	other
+FND-018020	accepted	informational	R1	other
+FND-018036	in-review		R1	protocol
+FND-018056	accepted	informational	R1	other
+FND-018094	accepted	informational	R1	other
+FND-018101	accepted	informational	R1	other
+FND-018138	accepted	informational	R1	other
+FND-018143	accepted	informational	R1	pin
+FND-018146	accepted	low	R1	other
+FND-018225	accepted	low	R1	other
+FND-018226	accepted	low	R1	other
+FND-018227	refuted		R1	other
+FND-018244	in-review		R1	protocol
+FND-018274	accepted	low	R1	other
+FND-018300	accepted	informational	R1	other
+FND-018307	accepted	informational	R1	other
+FND-018320	accepted	informational	R1	other
+FND-018339	accepted	informational	R1	other
+FND-018340	accepted	low	R1	other
+FND-018341	accepted	informational	R1	other
+FND-018344	accepted	low	R1	other
+FND-018349	accepted	informational	R1	other
+FND-018384	accepted	low	R1	other
+FND-018387	accepted	low	R1	other
+FND-018389	accepted	informational	R1	other
+FND-018394	accepted	informational	R1	other
+FND-018423	accepted	medium	R1	other
+FND-018425	accepted	informational	R1	other
+FND-018456	in-review		R1	pin
+FND-018539	accepted	informational	R1	other
+FND-018548	accepted	informational	R1	other
+FND-018576	accepted	informational	R1	other
+FND-018635	accepted	informational	R1	other
+FND-018652	withdrawn			other
+FND-018655	accepted	informational	R1	pin
+FND-018696	accepted	low	R1	other
+FND-018731	accepted	informational	R1	other
+FND-018737	accepted	informational	R1	other
+FND-018761	in-review		R1	pin
+FND-018787	accepted	informational	R1	other
+FND-018788	accepted	low	R1	other
+FND-018798	in-review		R1	pin
+FND-018818	accepted	informational	R1	other
+FND-018834	accepted	low	R1	pin
+FND-018888	accepted	informational	R1	other
+FND-018890	refuted		R1	other
+FND-018896	in-review		R1	pin
+FND-018901	accepted	low	R1	other
+FND-018903	accepted	low	R1	other
+FND-018926	accepted	informational	R1	other
+FND-018930	accepted	low	R1	other
+FND-018962	accepted	low	R1	other
+FND-018976	in-review		R1	other
+FND-019045	accepted	informational	R1	other
+FND-019055	accepted	low	R1	other
+FND-019059	accepted	low	R1	other
+FND-019156	in-review		R1	pin
+FND-019171	duplicate		R1	target
+FND-019309	accepted	low	R1	other
+FND-019320	accepted	low	R1	other
+FND-019321	accepted	low	R1	other
+FND-019368	accepted	informational	R1	other
+FND-019369	refuted		R1	other
+FND-019371	accepted	informational	R1	mention
+FND-019372	accepted	informational	R1	pin
+FND-019373	accepted	informational	R1	other
+FND-019375	in-review		R1	protocol
+FND-019397	accepted	informational	R1	other
+FND-019411	in-review		R1	pin
+FND-019424	accepted	low	R1	other
+FND-019425	accepted	low	R1	other
+FND-019426	withdrawn			other
+FND-019481	accepted	low	R1	mention
+FND-019556	accepted	low	R1	other
+FND-019558	accepted	low	R1	other
+FND-019559	accepted	low	R1	other
+FND-019577	accepted	low	R1	other
+FND-019587	accepted	informational	R1	other
+FND-019593	accepted	low	R1	other
+FND-019650	withdrawn			other
+FND-019652	accepted	low	R1	other
+FND-019695	accepted	low	R1	other
+FND-019696	accepted	low	R1	other
+FND-019697	accepted	low	R1	other
+FND-019702	accepted	low	R1	other
+FND-019703	accepted	low	R1	other
+FND-019721	accepted	informational	R1	other
+FND-019736	in-review		R1	other
+FND-019759	in-review		R1	other
+FND-019766	accepted	low	R1	other
+FND-019767	accepted	low	R1	other
+FND-019769	accepted	low	R1	other
+FND-019771	accepted	low	R1	other
+FND-019777	accepted	informational	R1	pin
+FND-019831	accepted	informational	R1	pin
+FND-019844	accepted	informational	R1	other
+FND-019863	accepted	low	R1	other
+FND-019924	accepted	informational	R1	other
+FND-019927	accepted	informational	R1	other
+FND-019985	in-review		R1	protocol
+FND-019988	accepted	informational	R1	other
+FND-020047	accepted	informational	R1	other
+FND-020081	refuted		R1	other
+FND-020082	accepted	informational	R1	other
+FND-020083	refuted		R1	other
+FND-020089	accepted	informational	R1	other
+FND-020103	in-review		R1	target
+FND-020105	in-review		R1	pin
+FND-020106	accepted	informational	R1	pin
+FND-020161	accepted	low	R1	other
+FND-020176	accepted	low	R1	pin
+FND-020212	in-review		R1	other
+FND-020239	in-review		R1	other
+FND-020240	accepted	medium	R1	other
+FND-020246	in-review		R1	pin
+FND-020255	accepted	medium	R1	other
+FND-020256	accepted	low	R1	other
+FND-020257	withdrawn			other
+FND-020259	accepted	low	R1	other
+FND-020262	accepted	low	R1	other
+FND-020264	accepted	informational	R1	other
+FND-020265	accepted	informational	R1	other
+FND-020267	accepted	informational	R1	other
+FND-020268	accepted	informational	R1	other
+FND-020296	accepted	low	R1	other
+FND-020309	accepted	informational	R1	other
+FND-020338	accepted	informational	R1	other
+FND-020361	accepted	low	R1	other
+FND-020363	accepted	low	R1	other
+FND-020366	withdrawn			other
+FND-020367	accepted	low	R1	other
+FND-020375	duplicate		R1	other
+FND-020376	accepted	low	R1	other
+FND-020377	in-review		R1	protocol
+FND-020380	accepted	informational	R1	pin
+FND-020409	accepted	informational	R1	other
+FND-020411	accepted	informational	R1	other
+FND-020413	accepted	informational	R1	other
+FND-020416	maintainer-decision		R1	protocol
+FND-020438	accepted	low	R1	other
+FND-020440	accepted	low	R1	other
+FND-020441	accepted	low	R1	other
+FND-020483	accepted	low	R1	pin
+FND-020489	accepted	low	R1	other
+FND-020493	accepted	informational	R1	mention
+FND-020506	accepted	informational	R1	other
+FND-020583	refuted		R1	pin
+FND-020594	accepted	informational	R1	pin
+FND-020644	accepted	informational	R1	pin
+FND-020653	accepted	low	R1	other
+FND-020657	refuted		R1	other
+FND-020688	accepted	informational	R1	other
+FND-020689	accepted	low	R1	other
+FND-020745	accepted	informational	R1	protocol
+FND-020754	accepted	informational	R1	other
+FND-020779	accepted	informational	R1	other
+FND-020785	accepted	low	R1	other
+FND-020816	accepted	medium	R1	other
+FND-020820	accepted	low	R1	other
+FND-020861	accepted	informational	R1	other
+FND-020865	accepted	informational	R1	other
+FND-020866	accepted	informational	R1	other
+FND-020870	accepted	informational	R1	other
+FND-020871	accepted	informational	R1	other
+FND-020876	accepted	low	R1	other
+FND-020880	duplicate		R1	other
+FND-020881	accepted	low	R1	other
+FND-020893	accepted	low	R1	other
+FND-020902	accepted	informational	R1	other
+FND-020904	accepted	low	R1	pin
+FND-020912	accepted	informational	R1	other
+FND-020916	accepted	low	R1	other
+FND-020917	accepted	low	R1	other
+FND-020919	accepted	low	R1	pin
+FND-020925	accepted	informational	R1	other
+FND-020936	duplicate		R1	pin
+FND-020938	refuted		R1	other
+FND-020958	in-review		R1	pin
+FND-020995	accepted	low	R1	other
+FND-020996	accepted	informational	R1	other
+FND-021002	accepted	informational	R1	other
+FND-021005	accepted	low	R1	other
+FND-021007	accepted	low	R1	other
+FND-021008	accepted	low	R1	other
+FND-021010	accepted	informational	R1	other
+FND-021015	refuted		R1	other
+FND-021034	accepted	informational	R1	other
+FND-021036	accepted	low	R1	other
+FND-021038	accepted	low	R1	other
+FND-021048	accepted	informational	R1	other
+FND-021062	accepted	informational	R1	other
+FND-021063	accepted	low	R1	other
+FND-021067	accepted	informational	R1	pin
+FND-021081	accepted	low	R1	other
+FND-021082	in-review		R1	other
+FND-021083	accepted	low	R1	other
+FND-021084	duplicate		R1	other
+FND-021095	duplicate		R1	other
+FND-021096	accepted	low	R1	other
+FND-021110	accepted	low	R1	other
+FND-021128	accepted	informational	R1	other
+FND-021132	accepted	informational	R1	other
+FND-021143	accepted	low	R1	other
+FND-021167	accepted	informational	R1	other
+FND-021172	accepted	informational	R1	pin
+FND-021196	refuted		R1	other
+FND-021197	refuted		R1	other
+FND-021198	refuted		R1	other
+FND-021204	accepted	low	R1	other
+FND-021210	refuted		R1	other
+FND-021223	refuted		R1	other
+FND-021267	accepted	low	R1	other
+FND-021269	accepted	low	R1	other
+FND-021272	in-review		R1	other
+FND-021287	accepted	low	R1	other
+FND-021291	accepted	low	R1	other
+FND-021298	accepted	informational	R1	other
+FND-021299	accepted	low	R1	other
+FND-021300	accepted	informational	R1	other
+FND-021318	accepted	low	R1	other
+FND-021323	accepted	informational	R1	pin
+FND-021343	accepted	low	R1	other
+FND-021373	accepted	low	R1	other
+FND-021374	accepted	low	R1	other
+FND-021384	duplicate		R1	other
+FND-021386	accepted	low	R1	other
+FND-021389	accepted	low	R1	other
+FND-021390	in-review		R1	other
+FND-021391	maintainer-decision		R1	other
+FND-021392	maintainer-decision		R1	other
+FND-021395	in-review		R1	other
+FND-021399	in-review		R1	other
+FND-021426	accepted	low	R1	other
+FND-021431	accepted	low	R1	other
+FND-021443	accepted	low	R1	other
+FND-021447	accepted	low	R1	other
+FND-021448	accepted	low	R1	other
+FND-021449	accepted	low	R1	other
+FND-021464	accepted	informational	R1	other
+FND-021477	in-review		R1	other
+FND-021484	accepted	informational	R1	pin
+FND-021487	refuted		R1	other
+FND-021499	accepted	low	R1	other
+FND-021500	accepted	low	R1	other
+FND-021501	accepted	low	R1	other
+FND-021502	accepted	low	R1	mention
+FND-021503	accepted	low	R1	other
+FND-021514	accepted	medium	R1	other
+FND-021522	accepted	low	R1	other
+FND-021527	in-review		R1	other
+FND-021533	accepted	low	R1	other
+FND-021534	accepted	low	R1	other
+FND-021541	accepted	low	R1	other
+FND-021555	accepted	low	R1	other
+FND-021558	refuted		R1	other
+FND-021573	accepted	informational	R1	other
+FND-021598	maintainer-decision		R1	other
+FND-021616	accepted	informational	R1	other
+FND-021619	accepted	low	R1	other
+FND-021621	accepted	informational	R1	other
+FND-021622	accepted	low	R1	other
+FND-021637	accepted	low	R1	other
+FND-021648	escalated-review		R1	other
+FND-021653	accepted	low	R1	other
+FND-021654	accepted	low	R1	other
+FND-021655	accepted	informational	R1	other
+FND-021660	refuted		R1	other
+FND-021666	accepted	informational	R1	other
+FND-021684	accepted	low	R1	other
+FND-021686	accepted	informational	R1	other
+FND-021689	in-review		R1	protocol
+FND-021690	accepted	low	R1	other
+FND-021691	in-review		R1	protocol
+FND-021695	in-review		R1	other
+FND-021698	accepted	low	R1	other
+FND-021700	accepted	low	R1	other
+FND-021701	accepted	low	R1	other
+FND-021702	accepted	low	R1	other
+FND-021733	accepted	informational	R1	pin
+FND-021734	in-review		R1	other
+FND-021736	in-review		R1	other
+FND-021737	maintainer-decision		R1	other
+FND-021755	in-review		R1	other
+FND-021758	accepted	low	R1	other
+FND-021759	accepted	informational	R1	other
+FND-021760	accepted	low	R1	other
+FND-021762	accepted	low	R1	other
+FND-021776	accepted	low	R1	other
+FND-021789	accepted	low	R1	other
+FND-021796	refuted		R1	other
+FND-021797	refuted		R1	other
+FND-021800	accepted	informational	R1	other
+FND-021801	accepted	low	R1	other
+FND-021802	accepted	low	R1	other
+FND-021803	accepted	low	R1	other
+FND-021804	accepted	low	R1	other
+FND-021805	accepted	low	R1	other
+FND-021844	accepted	informational	R1	pin
+FND-021845	refuted		R1	other
+FND-021846	in-review		R1	other
+FND-021850	accepted	low	R1	other
+FND-021864	accepted	low	R1	other
+FND-021865	accepted	informational	R1	other
+FND-021866	accepted	informational	R1	other
+FND-021872	accepted	informational	R1	other
+FND-021918	refuted		R1	other
+FND-021922	accepted	low	R1	other
+FND-021925	refuted		R1	other
+FND-021930	duplicate		R1	other
+FND-021931	duplicate		R1	other
+FND-021941	accepted	informational	R1	pin
+FND-021967	accepted	low	R1	other
+FND-021968	accepted	low	R1	other
+FND-021969	accepted	low	R1	other
+FND-021970	accepted	low	R1	other
+FND-021972	duplicate		R1	other
+FND-021989	refuted		R1	other
+FND-021996	accepted	low	R1	other
+FND-022009	refuted		R1	other
+FND-022010	accepted	low	R1	other
+FND-022011	accepted	low	R1	other
+FND-022012	accepted	low	R1	other
+FND-022013	refuted		R1	other
+FND-022021	refuted		R1	other
+FND-022027	accepted	low	R1	other
+FND-022028	accepted	low	R1	other
+FND-022029	accepted	low	R1	other
+FND-022030	accepted	low	R1	other
+FND-022036	maintainer-decision		R1	protocol
+FND-022041	refuted		R1	other
+FND-022051	refuted		R1	other
+FND-022053	accepted	low	R1	other
+FND-022062	in-review		R1	other
+FND-022063	refuted		R1	other
+FND-022066	accepted	low	R1	other
+FND-022067	accepted	low	R1	other
+FND-022068	accepted	low	R1	other
+FND-022069	accepted	low	R1	other
+FND-022081	refuted		R1	other
+FND-022083	escalated-review		R1	other
+FND-022094	accepted	low	R1	other
+FND-022103	accepted	informational	R1	pin
+FND-022106	refuted		R1	other
+FND-022113	duplicate		R1	other
+FND-022114	accepted	informational	R1	other
+FND-022120	accepted	informational	R1	other
+FND-022122	refuted		R1	other
+FND-022123	accepted	informational	R1	other
+FND-022124	accepted	low	R1	other
+FND-022125	accepted	low	R1	other
+FND-022128	accepted	low	R1	other
+FND-022129	accepted	low	R1	other
+FND-022130	refuted		R1	other
+FND-022131	accepted	low	R1	other
+FND-022132	refuted		R1	other
+FND-022133	maintainer-decision		R1	other
+FND-022139	maintainer-decision		R1	other
+FND-022145	accepted	low	R1	other
+FND-022146	accepted	low	R1	other
+FND-022148	accepted	informational	R1	other
+FND-022151	accepted	low	R1	other
+FND-022155	accepted	low	R1	other
+FND-022156	accepted	low	R1	other
+FND-022157	accepted	low	R1	other
+FND-022158	accepted	low	R1	other
+FND-022197	accepted	informational	R1	other
+FND-022198	accepted	low	R1	other
+FND-022199	accepted	low	R1	other
+FND-022200	accepted	informational	R1	other
+FND-022201	accepted	low	R1	other
+FND-022209	accepted	informational	R1	other
+FND-022219	duplicate		R1	other
+FND-022223	duplicate		R1	other
+FND-022230	accepted	low	R1	other
+FND-022232	escalated-review		R1	other
+FND-022236	accepted	low	R1	other
+FND-022237	accepted	low	R1	other
+FND-022238	accepted	low	R1	other
+FND-022239	accepted	low	R1	other
+FND-022242	accepted	informational	R1	pin
+FND-022262	accepted	low	R1	other
+FND-022267	accepted	low	R1	other
+FND-022268	accepted	low	R1	other
+FND-022269	accepted	low	R1	other
+FND-022270	accepted	low	R1	other
+FND-022308	accepted	low	R1	other
+FND-022316	accepted	low	R1	pin
+FND-022317	accepted	low	R1	pin
+FND-022340	accepted	low	R1	other
+FND-022380	accepted	low	R1	other
+FND-022381	accepted	low	R1	other
+FND-022393	accepted	low	R1	other
+FND-022394	accepted	low	R1	other
+FND-022395	accepted	low	R1	other
+FND-022412	accepted	low	R1	other
+FND-022468	accepted	low	R1	other
+FND-022470	accepted	informational	R1	pin
+FND-022471	accepted	informational	R1	pin
+FND-022474	accepted	informational	R1	other
+FND-022521	accepted	low	R1	other
+FND-022572	accepted	informational	R1	other
+FND-022627	accepted	low	R1	other
+FND-022631	accepted	low	R1	other
+FND-022633	accepted	low	R1	other
+FND-022635	accepted	informational	R1	other
+FND-022645	accepted	low	R1	other
+FND-022745	refuted		R1	protocol
+FND-022754	accepted	low	R1	other
+FND-022785	accepted	informational	R1	protocol
+FND-022786	accepted	informational	R1	protocol
+FND-022787	accepted	informational	R1	pin
+FND-022788	accepted	informational	R1	protocol
+FND-022789	duplicate		R1	other
+FND-022801	accepted	informational	R1	other
+FND-022817	accepted	low	R1	other
+FND-022875	accepted	low	R1	other
+FND-022876	in-review		R1	protocol
+FND-022877	accepted	informational	R1	other
+FND-022878	accepted	low	R1	other
+FND-022910	in-review		R1	pin
+FND-022919	in-review		R1	protocol
+FND-022977	accepted	informational	R1	other
+FND-023083	accepted	low	R1	other
+FND-023088	in-review		R1	protocol
+FND-023104	accepted	informational	R1	other
+FND-023121	in-review		R1	mention
+FND-023122	accepted	informational	R1	other
+FND-023123	accepted	informational	R1	other
+FND-023124	accepted	informational	R1	protocol
+FND-023150	accepted	informational	R1	pin
+FND-023166	in-review		R1	protocol
+FND-023167	accepted	informational	R1	other
+FND-023195	refuted		R1	other
+FND-023207	accepted	informational	R1	other
+FND-023239	accepted	low	R1	other
+FND-023247	accepted	low	R1	other
+FND-023248	accepted	informational	R1	other
+FND-023249	accepted	informational	R1	other
+FND-023250	accepted	low	R1	other
+FND-023256	accepted	low	R1	other
+FND-023262	accepted	informational	R1	other
+FND-023307	accepted	low	R1	other
+FND-023309	accepted	informational	R1	other
+FND-023310	accepted	informational	R1	other
+FND-023312	accepted	informational	R1	other
+FND-023345	accepted	low	R1	other
+FND-023361	in-review		R1	pin
+FND-023387	in-review		R1	protocol
+FND-023390	in-review		R1	protocol
+FND-023391	accepted	informational	R1	protocol
+FND-023392	accepted	informational	R1	protocol
+FND-023475	accepted	informational	R1	pin
+FND-023477	accepted	informational	R1	other
+FND-023478	in-review		R1	protocol
+FND-023479	accepted	low	R1	other
+FND-023627	in-review		R1	protocol
+FND-023628	accepted	informational	R1	protocol
+FND-023629	accepted	informational	R1	protocol
+FND-023631	accepted	informational	R1	other
+FND-023719	accepted	low	R1	other
+FND-023800	refuted		R1	other
+FND-023801	accepted	informational	R1	other
+FND-023936	in-review		R1	pin
+FND-023962	accepted	informational	R1	other
+FND-023991	in-review		R1	protocol
+FND-024015	accepted	low	R1	other
+FND-024148	refuted		R1	protocol
+FND-024151	in-review		R1	protocol
+FND-024153	maintainer-decision		R1	protocol
+FND-024155	in-review		R1	protocol
+FND-024229	accepted	informational	R1	other
+FND-024275	accepted	informational	R1	other
+FND-024291	refuted		R1	other
+FND-024354	in-review		R1	other
+FND-024355	refuted		R1	other
+FND-024356	accepted	low	R1	other
+FND-024357	accepted	low	R1	other
+FND-024376	accepted	low	R1	protocol
+FND-024378	in-review		R1	pin
+FND-024379	accepted	low	R1	protocol
+FND-024404	accepted	low	R1	other
+FND-024406	in-review		R1	other
+FND-024407	refuted		R1	other
+FND-024408	in-review		R1	other
+FND-024426	refuted		R1	other
+FND-024427	accepted	low	R1	other
+FND-024430	accepted	low	R1	other
+FND-024437	accepted	informational	R1	other
+FND-024446	accepted	informational	R1	other
+FND-024454	accepted	low	R1	other
+FND-024455	accepted	low	R1	other
+FND-024457	accepted	low	R1	other
+FND-024459	accepted	low	R1	other
+FND-024487	in-review		R1	pin
+FND-024504	accepted	informational	R1	pin
+FND-024623	accepted	low	R1	other
+FND-024625	in-review		R1	protocol
+FND-024658	accepted	informational	R1	other
+FND-024661	accepted	low	R1	other
+FND-024664	accepted	informational	R1	other
+FND-024679	accepted	informational	R1	other
+FND-024682	accepted	informational	R1	other
+FND-024760	accepted	informational	R1	other
+FND-024779	accepted	low	R1	other
+FND-024848	in-review		R1	protocol
+FND-024851	accepted	low	R1	other
+FND-024852	accepted	low	R1	other
+FND-024853	accepted	informational	R1	other
+FND-024920	accepted	informational	R1	other
+FND-024942	accepted	informational	R1	other
+FND-024950	in-review		R1	pin
+FND-024956	in-review		R1	protocol
+FND-024965	in-review		R1	protocol
+FND-024966	accepted	informational	R1	pin
+FND-025022	in-review		R1	pin
+FND-025023	in-review		R1	protocol
+FND-025024	accepted	informational	R1	protocol
+FND-025053	accepted	informational	R1	other
+FND-025104	accepted	informational	R1	other
+FND-025175	accepted	informational	R1	other
+FND-025192	accepted	low	R1	other
+FND-025193	accepted	informational	R1	other
+FND-025194	accepted	low	R1	other
+FND-025195	accepted	low	R1	other
+FND-025236	accepted	informational	R1	other
+FND-025241	accepted	low	R1	other
+FND-025249	accepted	informational	R1	other
+FND-025262	in-review		R1	protocol
+FND-025265	accepted	low	R1	mention
+FND-025266	accepted	low	R1	other
+FND-025382	duplicate		R1	other
+FND-025429	accepted	informational	R1	other
+FND-025435	accepted	informational	R1	other
+FND-025468	in-review		R1	pin
+FND-025472	accepted	informational	R1	other
+FND-025476	accepted	low	R1	other
+FND-025478	accepted	low	R1	other
+FND-025480	accepted	low	R1	other
+FND-025523	accepted	low	R1	pin
+FND-025712	refuted		R1	protocol
+FND-025713	in-review		R1	protocol
+FND-025714	in-review		R1	protocol
+FND-025716	accepted	informational	R1	protocol
+FND-025731	escalated-review		R1	protocol
+FND-025749	accepted	low	R1	other
+FND-025760	accepted	low	R1	mention
+FND-025761	accepted	low	R1	mention
+FND-025762	accepted	low	R1	other
+FND-025806	accepted	informational	R1	other
+FND-025807	accepted	low	R1	pin
+FND-025845	accepted	informational	R1	other
+FND-025858	accepted	low	R1	other
+FND-025859	accepted	low	R1	other
+FND-025860	accepted	low	R1	other
+FND-025870	accepted	low	R1	other
+FND-025871	accepted	low	R1	other
+FND-025890	accepted	informational	R1	other
+FND-025929	accepted	informational	R1	other
+FND-025932	accepted	informational	R1	other
+FND-025933	accepted	informational	R1	other
+FND-025934	accepted	low	R1	other
+FND-025935	accepted	low	R1	other
+FND-025937	in-review		R1	protocol
+FND-025981	in-review		R1	protocol
+FND-025982	in-review		R1	protocol
+FND-025983	accepted	informational	R1	pin
+FND-025986	in-review		R1	pin
+FND-025989	accepted	informational	R1	other
+FND-026022	duplicate		R1	pin
+FND-026028	accepted	low	R1	other
+FND-026084	accepted	informational	R1	other
+FND-026132	accepted	medium	R1	other
+FND-026133	accepted	low	R1	other
+FND-026134	accepted	low	R1	other
+FND-026136	accepted	low	R1	other
+FND-026142	accepted	low	R1	other
+FND-026163	accepted	informational	R1	pin
+FND-026168	refuted		R1	other
+FND-026169	accepted	medium	R1	other
+FND-026175	accepted	low	R1	other
+FND-026223	refuted		R1	other
+FND-026247	accepted	low	R1	other
+FND-026341	accepted	informational	R1	other
+FND-026361	accepted	informational	R1	other
+FND-026384	accepted	low	R1	other
+FND-026385	accepted	low	R1	other
+FND-026386	accepted	low	R1	other
+FND-026410	accepted	informational	R1	other
+FND-026449	accepted	informational	R1	other
+FND-026486	accepted	informational	R1	other
+FND-026498	accepted	informational	R1	other
+FND-026541	accepted	informational	R1	other
+FND-026552	accepted	low	R1	other
+FND-026559	accepted	low	R1	other
+FND-026561	refuted		R1	other
+FND-026570	accepted	low	R1	pin
+FND-026572	accepted	informational	R1	other
+FND-026612	accepted	informational	R1	other
+FND-026622	accepted	informational	R1	other
+FND-026635	accepted	informational	R1	other
+FND-026713	accepted	informational	R1	other
+FND-026718	in-review		R1	other
+FND-026741	withdrawn			other
+FND-026861	accepted	low	R1	other
+FND-026862	accepted	low	R1	other
+FND-026863	accepted	low	R1	other
+FND-026889	withdrawn			other
+FND-026893	accepted	informational	R1	other
+FND-026901	refuted		R1	pin
+FND-026943	accepted	low	R1	other
+FND-026944	accepted	medium	R1	other
+FND-026945	in-review		R1	protocol
+FND-026950	accepted	low	R1	other
+FND-026954	accepted	low	R1	other
+FND-026959	accepted	low	R1	other
+FND-026995	in-review		R1	pin
+FND-027005	accepted	informational	R1	pin
+FND-027173	accepted	low	R1	other
+FND-027175	accepted	low	R1	other
+FND-027176	accepted	low	R1	other
+FND-027178	accepted	informational	R1	other
+FND-027179	accepted	low	R1	other
+FND-027259	accepted	low	R1	other
+FND-027261	accepted	low	R1	other
+FND-027262	in-review		R1	other
+FND-027336	accepted	low	R1	other
+FND-027470	accepted	informational	R1	other
+FND-027579	accepted	informational	R1	other
+FND-027593	accepted	low	R1	other
+FND-027608	refuted		R1	other
+FND-027655	refuted		R1	other
+FND-027705	accepted	informational	R1	other
+FND-027736	accepted	informational	R1	other
+FND-027741	accepted	informational	R1	other
+FND-027747	accepted	informational	R1	other
+FND-027749	refuted		R1	other
+FND-027754	accepted	informational	R1	other
+FND-027762	accepted	informational	R1	other
+FND-027763	in-review		R1	protocol
+FND-027764	accepted	medium	R1	other
+FND-027766	accepted	informational	R1	other
+FND-027767	accepted	low	R1	other
+FND-027769	accepted	low	R1	other
+FND-027770	accepted	informational	R1	other
+FND-027772	in-review		R1	pin
+FND-027773	accepted	low	R1	other
+FND-027776	in-review		R1	other
+FND-027777	duplicate		R1	other
+FND-027778	in-review		R1	protocol
+FND-027799	accepted	low	R1	pin
+FND-027800	accepted	informational	R1	pin
+FND-027811	refuted		R1	other
+FND-027817	in-review		R1	protocol
+FND-027834	accepted	low	R1	other
+FND-027848	withdrawn			other
+FND-027857	in-review		R1	target
+FND-027864	accepted	informational	R1	pin
+FND-027949	in-review		R1	pin
+FND-027951	accepted	informational	R1	pin
+FND-027980	duplicate		R1	target
+FND-027985	in-review		R1	other
+FND-027988	duplicate		R1	pin
+FND-027993	accepted	informational	R1	other
+FND-028010	accepted	low	R1	other
+FND-028018	accepted	informational	R1	other
+FND-028036	accepted	low	R1	other
+FND-028041	in-review		R1	pin
+FND-028049	in-review		R1	other
+FND-028070	duplicate		R1	other
+FND-028077	accepted	informational	R1	other
+FND-028100	accepted	informational	R1	other
+FND-028122	accepted	low	R1	other
+FND-028156	accepted	informational	R1	other
+FND-028194	accepted	informational	R1	other
+FND-028301	accepted	informational	R1	other
+FND-028313	duplicate		R1	pin
+FND-028323	accepted	low	R1	pin
+FND-028328	accepted	informational	R1	pin
+FND-028331	accepted	informational	R1	pin
+FND-028359	accepted	informational	R1	other
+FND-028378	in-review		R1	other
+FND-028386	accepted	informational	R1	other
+FND-028392	refuted		R1	pin
+FND-028419	duplicate		R1	other
+FND-028430	accepted	informational	R1	pin
+FND-028431	refuted		R1	pin
+FND-028434	duplicate		R1	other
+FND-028449	accepted	informational	R1	target
+FND-028491	maintainer-decision		R1	target
+FND-028500	accepted	informational	R1	other
+FND-028511	in-review		R1	protocol
+FND-028512	duplicate		R1	other
+FND-028529	accepted	low	R1	pin
+FND-028537	accepted	low	R1	pin
+FND-028544	accepted	informational	R1	pin
+FND-028562	accepted	low	R1	pin
+FND-028574	accepted	informational	R1	other
+FND-028594	in-review		R1	protocol
+FND-028606	accepted	informational	R1	other
+FND-028622	accepted	low	R1	pin
+FND-028639	accepted	informational	R1	pin
+FND-028647	accepted	informational	R1	other
+FND-028664	accepted	low	R1	other
+FND-028669	accepted	informational	R1	pin
+FND-028697	refuted		R1	other
+FND-028698	accepted	informational	R1	pin
+FND-028707	in-review		R1	other
+FND-028731	accepted	informational	R1	other
+FND-028742	withdrawn			other
+FND-028743	withdrawn			other
+FND-028744	withdrawn			other
+FND-028767	refuted		R1	pin
+FND-028775	accepted	low	R1	pin
+FND-028805	accepted	informational	R1	pin
+FND-028843	duplicate		R1	other
+FND-028856	accepted	informational	R1	pin
+FND-028881	accepted	informational	R1	other
+FND-028889	refuted		R1	other
+FND-028893	refuted		R1	other
+FND-028897	accepted	informational	R1	pin
+FND-028911	accepted	informational	R1	other
+FND-028940	accepted	low	R1	pin
+FND-028945	accepted	informational	R1	other
+FND-028952	refuted		R1	other
+FND-028964	accepted	informational	R1	pin
+FND-028998	refuted		R1	other
+FND-029032	accepted	informational	R1	other
+FND-029033	duplicate		R1	pin
+FND-029047	accepted	informational	R1	other
+FND-029053	accepted	informational	R1	pin
+FND-029057	duplicate		R1	other
+FND-029089	accepted	informational	R1	pin
+FND-029090	duplicate		R1	other
+FND-029099	accepted	informational	R1	other
+FND-029110	accepted	informational	R1	other
+FND-029129	refuted		R1	other
+FND-029160	accepted	informational	R1	other
+FND-029197	accepted	low	R1	other
+FND-029211	accepted	informational	R1	other
+FND-029213	accepted	informational	R1	other
+FND-029222	accepted	low	R1	other
+FND-029231	accepted	informational	R1	protocol
+FND-029253	accepted	informational	R1	other
+FND-029272	accepted	medium	R1	other
+FND-029279	refuted		R1	other
+FND-029289	accepted	informational	R1	other
+FND-029290	duplicate		R1	other
+FND-029317	refuted		R1	other
+FND-029325	accepted	informational	R1	other
+FND-029328	in-review		R1	pin
+FND-029343	duplicate		R1	other
+FND-029346	refuted		R1	other
+FND-029361	duplicate		R1	other
+FND-029371	accepted	low	R1	other
+FND-029442	in-review		R1	protocol
+FND-029445	duplicate		R1	other
+FND-029458	accepted	informational	R1	other
+FND-029476	accepted	low	R1	other
+FND-029491	accepted	informational	R1	other
+FND-029496	withdrawn			other
+FND-029498	accepted	informational	R1	other
+FND-029518	accepted	informational	R1	other
+FND-029520	accepted	informational	R1	other
+FND-029537	in-review		R1	pin
+FND-029569	accepted	low	R1	other
+FND-029590	accepted	informational	R1	other
+FND-029612	in-review		R1	other
+FND-029649	refuted		R1	other
+FND-029674	accepted	informational	R1	pin
+FND-029681	duplicate		R1	pin
+FND-029708	accepted	informational	R1	pin
+FND-029743	accepted	low	R1	other
+FND-029756	accepted	informational	R1	pin
+FND-029761	maintainer-decision		R1	other
+FND-029806	accepted	medium	R1	other
+FND-029816	accepted	informational	R1	target
+FND-029829	accepted	informational	R1	other
+FND-029862	accepted	informational	R1	other
+FND-029865	accepted	low	R1	pin
+FND-029867	accepted	informational	R1	other
+FND-029875	accepted	informational	R1	other
+FND-029876	accepted	informational	R1	other
+FND-029891	accepted	informational	R1	other
+FND-029896	accepted	informational	R1	other
+FND-029897	accepted	low	R1	other
+FND-029900	withdrawn			other
+FND-029903	accepted	low	R1	other
+FND-029916	accepted	informational	R1	other
+FND-029921	accepted	low	R1	other
+FND-029932	accepted	low	R1	other
+FND-029966	accepted	informational	R1	other
+FND-029993	accepted	low	R1	other
+FND-030043	refuted		R1	other
+FND-030066	in-review		R1	protocol
+FND-030083	accepted	informational	R1	pin
+FND-030105	in-review		R1	other
+FND-030107	accepted	medium	R1	other
+FND-030108	accepted	low	R1	other
+FND-030109	accepted	low	R1	other
+FND-030121	accepted	low	R1	other
+FND-030130	escalated-review		R1	other
+FND-030133	in-review		R1	pin
+FND-030173	accepted	informational	R1	other
+FND-030189	accepted	low	R1	other
+FND-030211	refuted		R1	other
+FND-030212	accepted	informational	R1	pin
+FND-030223	accepted	informational	R1	other
+FND-030254	in-review		R1	other
+FND-030255	accepted	low	R1	other
+FND-030270	accepted	low	R1	other
+FND-030319	in-review		R1	other
+FND-030362	in-review		R1	other
+FND-030366	maintainer-decision		R1	protocol
+FND-030412	accepted	informational	R1	other
+FND-030430	duplicate		R1	other
+FND-030445	in-review		R1	protocol
+FND-030451	accepted	informational	R1	other
+FND-030484	accepted	low	R1	other
+FND-030485	in-review		R1	other
+FND-030501	accepted	low	R1	other
+FND-030502	in-review		R1	other
+FND-030503	refuted		R1	pin
+FND-030538	accepted	informational	R1	other
+FND-030542	accepted	low	R1	other
+FND-030551	accepted	low	R1	other
+FND-030552	in-review		R1	other
+FND-030553	in-review		R1	other
+FND-030554	in-review		R1	other
+FND-030564	accepted	informational	R1	other
+FND-030570	in-review		R1	other
+FND-030577	accepted	informational	R1	other
+FND-030588	in-review		R1	protocol
+FND-030610	refuted		R1	pin
+FND-030620	accepted	low	R1	other
+FND-030621	refuted		R1	other
+FND-030647	duplicate		R1	pin
+FND-030670	accepted	informational	R1	pin
+FND-030679	refuted		R1	pin
+FND-030713	in-review		R1	other
+FND-030722	accepted	low	R1	other
+FND-030744	accepted	low	R1	other
+FND-030751	accepted	medium	R1	other
+FND-030760	in-review		R1	pin
+FND-030761	refuted		R1	other
+FND-030770	accepted	low	R1	other
+FND-030775	in-review		R1	other
+FND-030776	accepted	low	R1	other
+FND-030807	accepted	low	R1	other
+FND-030810	accepted	informational	R1	other
+FND-030829	accepted	medium	R1	other
+FND-030831	in-review		R1	pin
+FND-030873	accepted	informational	R1	other
+FND-030874	accepted	informational	R1	other
+FND-030875	accepted	informational	R1	other
+FND-030876	accepted	informational	R1	other
+FND-030910	in-review		R1	other
+FND-030914	accepted	low	R1	other
+FND-030929	duplicate		R1	other
+FND-030935	in-review		R1	pin
+FND-030937	in-review		R1	other
+FND-030965	accepted	informational	R1	other
+FND-030976	duplicate		R1	other
+FND-031041	duplicate		R2	other
+FND-031053	accepted	low	R1	target
+FND-031078	in-review		R1	pin
+FND-031083	accepted	informational	R1	other
+FND-031088	duplicate		R1	other
+FND-031091	refuted		R1	mention
+FND-031094	accepted	low	R2	other
+FND-031101	accepted	informational	R1	other
+FND-031102	accepted	informational	R1	other
+FND-031103	accepted	informational	R1	other
+FND-031121	in-review		R2	pin
+FND-031124	accepted	low	R1	other
+FND-031127	refuted		R2	other
+FND-031141	in-review		R1	other
+FND-031142	accepted	informational	R1	target
+FND-031147	accepted	informational	R1	other
+FND-031152	accepted	informational	R1	other
+FND-031166	accepted	low	R1	other
+FND-031175	in-review		R2	protocol
+FND-031180	in-review		R1	other
+FND-031187	refuted		R2	other
+FND-031194	duplicate		R1	other
+FND-031201	in-review		R2	other
+FND-031206	accepted	low	R1	other
+FND-031212	accepted	informational	R1	pin
+FND-031218	accepted	low	R2	other
+FND-031228	refuted		R2	other
+FND-031230	in-review		R1	other
+FND-031231	in-review		R1	other
+FND-031237	accepted	medium	R1	other
+FND-031238	in-review		R1	mention
+FND-031240	accepted	low	R2	other
+FND-031245	accepted	low	R1	other
+FND-031247	accepted	informational	R1	other
+FND-031249	accepted	low	R2	other
+FND-031257	accepted	medium	R1	other
+FND-031259	duplicate		R2	other
+FND-031282	refuted		R1	pin
+FND-031291	accepted	low	R1	other
+FND-031300	accepted	low	R1	other
+FND-031304	accepted	low	R1	other
+FND-031306	duplicate		R3	target
+FND-031312	accepted	low	R3	target
+FND-031315	duplicate		R3	other
+FND-031316	duplicate		R2	other
+FND-031318	in-review		R3	other
+FND-031319	duplicate		R3	target
+FND-031322	in-review		R3	target
+FND-031323	refuted		R2	other
+FND-031331	accepted	low	R3	other
+FND-031334	in-review		R1	target
+FND-031335	accepted	low	R2	other
+FND-031341	accepted	informational	R1	other
+FND-031342	accepted	informational	R1	other
+FND-031343	accepted	informational	R1	other
+FND-031344	in-review		R1	protocol
+FND-031346	duplicate		R1	other
+FND-031349	withdrawn			other
+FND-031362	refuted		R2	other
+FND-031367	in-review		R1	other
+FND-031368	accepted	low	R1	other
+FND-031379	refuted		R2	other
+FND-031381	accepted	low	R2	other
+FND-031390	accepted	low	R2	other
+FND-031391	duplicate		R1	other
+FND-031392	duplicate		R3	other
+FND-031406	in-review		R2	other
+FND-031408	refuted		R1	other
+FND-031413	duplicate		R2	other
+FND-031417	accepted	informational	R1	other
+FND-031419	accepted	informational	R1	other
+FND-031420	accepted	informational	R1	other
+FND-031421	accepted	informational	R1	other
+FND-031424	withdrawn			other
+FND-031431	accepted	low	R2	other
+FND-031434	accepted	low	R1	other
+FND-031437	duplicate		R3	other
+FND-031442	in-review		R2	target
+FND-031443	refuted		R1	other
+FND-031447	refuted		R1	other
+FND-031451	withdrawn			other
+FND-031462	accepted	low	R3	pin
+FND-031476	refuted		R2	other
+FND-031478	accepted	informational	R3	other
+FND-031484	accepted	informational	R3	pin
+FND-031486	withdrawn			other
+FND-031490	maintainer-decision		R1	other
+FND-031526	refuted		R1	other
+FND-031550	in-review		R1	pin
+FND-031566	duplicate		R3	target
+FND-031567	accepted	low	R3	other
+FND-031568	in-review		R3	other
+FND-031569	accepted	low	R3	other
+FND-031570	accepted	low	R3	other
+FND-031571	accepted	low	R3	other
+FND-031575	refuted		R3	other
+FND-031576	accepted	low	R3	other
+FND-031577	accepted	low	R3	other
+FND-031579	accepted	low	R3	other
+FND-031580	duplicate		R3	other
+FND-031581	refuted		R3	other
+FND-031584	refuted		R1	other
+FND-031595	withdrawn			other
+FND-031605	in-review		R3	other
+FND-031609	in-review		R3	other
+FND-031611	duplicate		R3	other
+FND-031613	in-review		R3	other
+FND-031615	accepted	low	R3	other
+FND-031617	in-review		R3	other
+FND-031624	duplicate		R3	other
+FND-031625	accepted	informational	R3	other
+FND-031627	refuted		R3	other
+FND-031631	refuted		R3	other
+FND-031634	accepted	low	R3	other
+FND-031636	duplicate		R3	other
+FND-031639	refuted		R3	other
+FND-031647	refuted		R3	target
+FND-031676	accepted	low	R3	other
+FND-031690	accepted	low	R3	other
+FND-031692	refuted		R3	other
+FND-031694	accepted	low	R3	other
+FND-031696	refuted		R3	other
+FND-031699	in-review		R3	other
+FND-031702	in-review		R3	other
+FND-031707	in-review		R3	other
+FND-031708	accepted	low	R3	other
+FND-031709	accepted	low	R3	other
+FND-031710	accepted	low	R3	other
+FND-031711	refuted		R3	other
+FND-031712	in-review		R3	other
+FND-031728	accepted	informational	R3	other
+FND-031729	duplicate		R3	other
+FND-031730	accepted	informational	R3	other
+FND-031731	in-review		R3	other
+FND-031732	refuted		R3	other
+FND-031733	accepted	low	R3	other
+FND-031734	accepted	low	R3	other
+FND-031735	escalated-review		R3	other
+FND-031747	maintainer-decision		R1	other
+FND-031758	accepted	low	R3	other
+FND-031761	in-review		R3	other
+FND-031763	refuted		R3	other
+FND-031764	refuted		R3	other
+FND-031765	refuted		R3	other
+FND-031770	in-review		R3	other
+FND-031853	withdrawn			other
+FND-031858	in-review		R3	other
+FND-031881	refuted		R3	other
+FND-031884	accepted	low	R3	other
+FND-031886	accepted	medium	R3	other
+FND-031889	accepted	low	R3	other
+FND-031892	maintainer-decision		R3	other
+FND-031895	in-review		R3	other
+FND-031899	accepted	informational	R3	other
+FND-031911	accepted	informational	R1	other
+FND-031932	in-review		R1	pin
+FND-031973	accepted	informational	R3	protocol
+FND-031982	in-review		R3	other
+FND-031986	in-review		R3	other
+FND-031988	in-review		R3	other
+FND-031990	accepted	informational	R3	other
+FND-031992	refuted		R3	other
+FND-031997	accepted	low	R3	other
+FND-032011	accepted	informational	R3	pin
+FND-032018	duplicate		R3	other
+FND-032040	accepted	informational	R1	pin
+FND-032041	accepted	low	R1	other
+FND-032046	refuted		R3	other
+FND-032047	refuted		R3	other
+FND-032049	refuted		R3	other
+FND-032052	in-review		R3	other
+FND-032056	refuted		R3	other
+FND-032059	refuted		R3	other
+FND-032083	maintainer-decision		R3	other
+FND-032085	refuted		R3	other
+FND-032087	in-review		R3	other
+FND-032088	in-review		R3	other
+FND-032090	accepted	low	R3	other
+FND-032092	maintainer-decision		R3	other
+FND-032107	accepted	low	R3	other
+FND-032110	in-review		R3	other
+FND-032119	accepted	informational	R3	other
+FND-032139	refuted		R1	other
+FND-032143	in-review		R3	other
+FND-032145	refuted		R3	other
+FND-032147	in-review		R3	other
+FND-032150	in-review		R3	other
+FND-032151	accepted	low	R1	other
+FND-032153	accepted	low	R3	other
+FND-032156	in-review		R3	other
+FND-032197	accepted	informational	R1	other
+FND-032214	duplicate		R1	other
+FND-032216	in-review		R4	other
+FND-032250	in-review		R4	protocol
+FND-032264	refuted		R3	other
+FND-032268	in-review		R3	other
+FND-032272	accepted	low	R3	other
+FND-032278	in-review		R3	other
+FND-032281	accepted	low	R3	other
+FND-032285	refuted		R3	other
+FND-032298	in-review		R3	other
+FND-032306	accepted	low	R3	other
+FND-032307	accepted	low	R3	other
+FND-032311	accepted	low	R3	other
+FND-032313	in-review		R3	other
+FND-032315	accepted	low	R3	other
+FND-032332	refuted		R1	other
+FND-032370	duplicate		R3	other
+FND-032371	duplicate		R3	other
+FND-032374	accepted	low	R3	other
+FND-032375	refuted		R3	other
+FND-032377	in-review		R3	other
+FND-032380	accepted	low	R3	other
+FND-032402	refuted		R3	other
+FND-032422	refuted		R3	other
+FND-032424	refuted		R3	other
+FND-032432	accepted	low	R3	other
+FND-032434	accepted	low	R3	other
+FND-032439	refuted		R3	other
+FND-032444	duplicate		R3	other
+FND-032476	accepted	low	R4	protocol
+FND-032487	in-review		R4	pin
+FND-032507	accepted	low	R3	other
+FND-032509	accepted	low	R3	other
+FND-032513	accepted	low	R3	other
+FND-032514	refuted		R3	other
+FND-032515	refuted		R3	other
+FND-032516	in-review		R3	other
+FND-032517	in-review		R4	protocol
+FND-032520	in-review		R4	pin
+FND-032524	duplicate		R1	pin
+FND-032525	in-review		R4	protocol
+FND-032533	accepted	low	R3	other
+FND-032534	accepted	low	R3	other
+FND-032536	refuted		R3	other
+FND-032538	in-review		R3	other
+FND-032539	accepted	low	R3	other
+FND-032543	duplicate		R3	other
+FND-032547	in-review		R4	protocol
+FND-032586	accepted	low	R4	other
+FND-032616	in-review		R1	other
+FND-032623	duplicate		R3	other
+FND-032626	accepted	low	R3	other
+FND-032628	accepted	low	R3	other
+FND-032631	accepted	low	R3	other
+FND-032633	accepted	low	R3	other
+FND-032640	accepted	low	R3	other
+FND-032673	refuted		R3	other
+FND-032678	refuted		R3	other
+FND-032688	in-review		R3	other
+FND-032693	accepted	low	R3	other
+FND-032695	accepted	low	R3	other
+FND-032697	refuted		R3	other
+FND-032703	accepted	informational	R1	other
+FND-032742	in-review		R4	protocol
+FND-032772	accepted	informational	R1	other
+FND-032815	accepted	low	R3	other
+FND-032818	accepted	informational	R4	other
+FND-032819	accepted	low	R3	other
+FND-032821	accepted	low	R3	other
+FND-032824	refuted		R3	other
+FND-032827	accepted	low	R3	other
+FND-032830	accepted	low	R3	other
+FND-032879	duplicate		R3	other
+FND-032880	duplicate		R3	other
+FND-032883	refuted		R3	other
+FND-032884	refuted		R3	other
+FND-032889	accepted	low	R3	other
+FND-032890	refuted		R1	other
+FND-032891	in-review		R3	other
+FND-032950	accepted	medium	R4	other
+FND-032973	in-review		R4	pin
+FND-032975	in-review		R4	pin
+FND-032982	accepted	low	R4	protocol
+FND-032986	in-review		R4	protocol
+FND-032993	in-review		R4	protocol
+FND-032996	accepted	low	R4	other
+FND-033001	refuted		R4	other
+FND-033008	accepted	low	R3	other
+FND-033012	accepted	low	R3	other
+FND-033025	accepted	low	R3	other
+FND-033029	in-review		R4	protocol
+FND-033032	accepted	low	R3	other
+FND-033035	accepted	low	R3	other
+FND-033038	accepted	low	R3	other
+FND-033050	accepted	informational	R4	other
+FND-033084	in-review		R4	protocol
+FND-033141	refuted		R3	other
+FND-033145	accepted	low	R3	other
+FND-033147	refuted		R3	other
+FND-033149	accepted	low	R3	other
+FND-033152	in-review		R3	other
+FND-033153	in-review		R3	other
+FND-033200	accepted	low	R4	target
+FND-033225	accepted	low	R3	other
+FND-033228	accepted	low	R3	other
+FND-033231	accepted	low	R3	other
+FND-033234	refuted		R3	other
+FND-033239	in-review		R3	other
+FND-033241	maintainer-decision		R3	other
+FND-033282	refuted		R3	other
+FND-033283	refuted		R3	other
+FND-033285	accepted	low	R3	other
+FND-033288	refuted		R3	other
+FND-033292	refuted		R3	other
+FND-033295	refuted		R3	other
+FND-033333	refuted		R3	other
+FND-033335	accepted	low	R3	other
+FND-033337	refuted		R3	other
+FND-033338	in-review		R4	protocol
+FND-033339	in-review		R4	protocol
+FND-033342	accepted	low	R3	other
+FND-033343	refuted		R3	other
+FND-033344	in-review		R3	other
+FND-033355	in-review		R4	protocol
+FND-033357	refuted		R3	other
+FND-033358	accepted	low	R3	other
+FND-033359	in-review		R3	other
+FND-033361	refuted		R3	other
+FND-033362	refuted		R3	other
+FND-033363	accepted	low	R3	other
+FND-033402	refuted		R4	other
+FND-033407	refuted		R4	other
+FND-033410	in-review		R4	other
+FND-033411	refuted		R4	other
+FND-033415	accepted	low	R4	other
+FND-033421	refuted		R4	other
+FND-033422	accepted	low	R1	other
+FND-033431	accepted	low	R4	other
+FND-033435	refuted		R3	other
+FND-033436	maintainer-decision		R4	protocol
+FND-033440	in-review		R4	protocol
+FND-033441	refuted		R3	other
+FND-033443	refuted		R4	protocol
+FND-033445	accepted	low	R3	other
+FND-033447	accepted	informational	R4	pin
+FND-033449	refuted		R3	other
+FND-033450	maintainer-decision		R4	protocol
+FND-033452	refuted		R3	other
+FND-033453	in-review		R3	other
+FND-033461	refuted		R3	other
+FND-033464	accepted	low	R3	other
+FND-033467	refuted		R3	other
+FND-033468	in-review		R3	other
+FND-033470	refuted		R3	other
+FND-033473	refuted		R3	other
+FND-033475	in-review		R4	protocol
+FND-033478	in-review		R4	protocol
+FND-033479	in-review		R4	protocol
+FND-033480	in-review		R4	protocol
+FND-033493	accepted	informational	R4	other
+FND-033501	refuted		R3	other
+FND-033503	refuted		R3	other
+FND-033504	accepted	low	R3	other
+FND-033505	refuted		R3	other
+FND-033506	refuted		R3	other
+FND-033508	refuted		R3	other
+FND-033526	in-review		R4	pin
+FND-033532	in-review		R4	protocol
+FND-033534	in-review		R4	protocol
+FND-033535	in-review		R4	pin
+FND-033537	maintainer-decision		R4	protocol
+FND-033538	in-review		R4	protocol
+FND-033539	in-review		R4	protocol
+FND-033541	accepted	informational	R1	pin
+FND-033555	accepted	low	R3	other
+FND-033558	in-review		R3	other
+FND-033559	refuted		R3	other
+FND-033560	refuted		R3	other
+FND-033561	refuted		R3	other
+FND-033563	refuted		R3	other
+FND-033565	duplicate		R4	other
+FND-033582	maintainer-decision		R4	protocol
+FND-033601	accepted	low	R4	other
+FND-033605	refuted		R3	other
+FND-033606	refuted		R3	other
+FND-033608	accepted	low	R3	other
+FND-033609	refuted		R3	other
+FND-033611	duplicate		R3	other
+FND-033612	refuted		R3	other
+FND-033615	duplicate		R3	other
+FND-033616	accepted	low	R3	other
+FND-033618	accepted	low	R3	other
+FND-033620	maintainer-decision		R3	other
+FND-033624	accepted	low	R3	other
+FND-033628	refuted		R3	other
+FND-033645	in-review		R4	protocol
+FND-033646	maintainer-decision		R4	protocol
+FND-033709	accepted	low	R3	other
+FND-033712	accepted	low	R3	other
+FND-033718	accepted	low	R1	other
+FND-033783	refuted		R4	other
+FND-033785	accepted	low	R4	other
+FND-033788	accepted	low	R4	other
+FND-033789	accepted	low	R4	other
+FND-033790	accepted	low	R4	other
+FND-033792	accepted	low	R4	other
+FND-033793	accepted	low	R4	other
+FND-033794	in-review		R4	other
+FND-033797	accepted	low	R4	other
+FND-033798	accepted	low	R4	other
+FND-033919	in-review		R4	protocol
+FND-033921	in-review		R4	protocol
+FND-033923	withdrawn			other
+FND-033925	duplicate		R4	other
+FND-033926	duplicate		R4	other
+FND-033927	duplicate		R4	other
+FND-033928	duplicate		R4	other
+FND-033929	withdrawn			other
+FND-033930	withdrawn			other
+FND-033931	withdrawn			other
+FND-033932	in-review		R4	protocol
+FND-033933	withdrawn			other
+FND-034017	accepted	low	R4	pin
+FND-034021	accepted	low	R4	other
+FND-034100	refuted		R4	other
+FND-034150	refuted		R4	other
+FND-034152	accepted	low	R4	other
+FND-034179	duplicate		R1	other
+FND-034204	accepted	informational	R1	pin
+FND-034225	in-review		R4	protocol
+FND-034235	in-review		R4	other
+FND-034277	accepted	informational	R1	pin
+FND-034303	duplicate		R1	other
+FND-034421	accepted	low	R4	other
+FND-034425	refuted		R4	other
+FND-034429	accepted	low	R4	other
+FND-034474	accepted	low	R3	other
+FND-034480	in-review		R4	other
+FND-034633	maintainer-decision		R1	other
+FND-034696	accepted	low	R1	pin
+FND-034842	in-review		R4	other
+FND-035161	in-review		R4	other
+FND-035264	in-review		R1	other
+FND-035270	in-review		R1	other
+FND-035310	accepted	informational	R4	other
+FND-035359	accepted	low	R4	other
+FND-035393	in-review		R4	protocol
+FND-035484	in-review		R4	protocol
+FND-035606	duplicate		R1	pin
+FND-035616	in-review		R4	protocol
+FND-035745	in-review		R4	protocol
+FND-035992	in-review		R1	pin
+FND-036070	in-review		R4	pin
+FND-036133	maintainer-decision		R1	other
+FND-036170	in-review		R4	protocol
+FND-036220	duplicate		R1	other
+FND-036255	in-review		R4	other
+FND-036376	in-review		R4	pin
+FND-036456	maintainer-decision		R4	pin
+FND-036469	in-review		R1	pin
+FND-036579	in-review		R4	pin
+FND-036665	in-review		R4	pin
+FND-036778	in-review		R4	pin
+FND-036870	in-review		R4	other
+FND-036945	in-review		R4	pin
+FND-037047	in-review		R4	other
+FND-037233	in-review		R4	pin
+FND-037253	in-review		R4	pin
+FND-037255	in-review		R4	other
+FND-037332	in-review		R4	pin
+FND-037373	withdrawn			other
+FND-037490	in-review		R1	pin
+FND-037800	in-review		R4	pin
+FND-038166	in-review		R1	protocol
+FND-038455	in-review		R4	protocol
+FND-038816	in-review		R4	protocol
+FND-038821	in-review		R4	protocol
+FND-038822	in-review		R4	other
+FND-038830	in-review		R4	other
+FND-038834	accepted	low	R4	other
+FND-038903	in-review		R4	protocol
+FND-039401	in-review		R4	other
+FND-039446	in-review		R4	protocol
+FND-039465	in-review		R4	other
+FND-039468	accepted	low	R4	other
+FND-039694	in-review		R4	protocol
+FND-039719	maintainer-decision		R4	protocol
+FND-039724	in-review		R4	protocol
+FND-039725	accepted	low	R4	other
+FND-039728	in-review		R4	protocol
+FND-039735	in-review		R4	pin
+FND-039783	in-review		R4	protocol
+FND-039926	duplicate		R4	other
+FND-040352	accepted	medium	R4	other
+FND-040449	in-review		R4	protocol
+FND-040468	in-review		R4	target
+FND-040535	in-review		R1	other
+FND-040551	in-review		R4	pin
+FND-040565	accepted	informational	R1	other
+FND-040635	intake			other
+FND-040666	in-review		R4	protocol
+FND-040887	withdrawn			other
+FND-040935	accepted	low	R4	other
+FND-040940	accepted	low	R4	other
+FND-040944	intake			other
+FND-041406	in-review		R1	pin
+FND-041461	in-review		R4	other
+FND-041496	in-review		R1	target
+FND-041577	in-review		R4	other
+FND-041666	accepted	low	R4	other
+FND-041667	accepted	low	R4	other
+FND-041740	accepted	informational	R4	other
+FND-041825	accepted	low	R4	other
+FND-041854	accepted	low	R1	other
+FND-041898	in-review		R1	pin
+FND-041953	refuted		R4	mention
+FND-041982	in-review		R1	pin
+FND-042020	in-review		R1	other
+FND-042179	accepted	low	R4	other
+FND-042300	in-review		R1	pin
+FND-042350	accepted	low	R4	other
+FND-042592	accepted	informational	R4	pin
+FND-042796	in-review		R4	other
+FND-042837	duplicate		R4	other
+FND-042839	in-review		R4	mention
+FND-042842	accepted	low	R4	other
+FND-042896	in-review		R4	protocol
+FND-042902	in-review		R4	protocol
+FND-042970	in-review		R4	other
+FND-043171	accepted	informational	R4	other
+FND-043235	maintainer-decision		R4	other
+FND-043236	in-review		R4	other
+FND-043329	accepted	low	R4	other
+FND-043390	in-review		R4	protocol
+FND-043411	in-review		R4	protocol
+FND-043435	in-review		R4	protocol
+FND-043620	accepted	informational	R4	protocol
+FND-043713	accepted	medium	R4	other
+FND-043716	in-review		R4	other
+FND-043800	withdrawn			other
+FND-043822	withdrawn			other
+FND-044002	accepted	informational	R1	other
+FND-044107	accepted	low	R4	other
+FND-044157	accepted	low	R4	other
+FND-044161	withdrawn			mention
+FND-044167	accepted	low	R4	other
+FND-044188	accepted	informational	R1	other
+FND-044531	accepted	informational	R4	other
+FND-044729	accepted	low	R4	protocol
+FND-044786	in-review		R4	protocol
+FND-044787	accepted	low	R4	other
+FND-044788	accepted	low	R4	other
+FND-044878	in-review		R4	protocol
+FND-045209	in-review		R4	pin
+FND-045919	accepted	informational	R1	pin
+FND-045924	accepted	low	R4	other
+FND-046299	accepted	low	R4	pin
+FND-046465	accepted	low	R4	other
+FND-046596	accepted	low	R4	other
+FND-046636	accepted	low	R4	other
+FND-046646	accepted	low	R4	other
+FND-046713	accepted	low	R4	pin
+FND-046743	refuted		R1	other
+FND-046761	accepted	informational	R4	other
+FND-047138	accepted	informational	R4	protocol
+FND-047231	accepted	low	R4	other
+FND-047243	accepted	low	R4	other
+FND-047541	refuted		R4	other
+FND-047551	accepted	low	R4	other
+FND-047554	accepted	low	R4	other
+FND-047575	accepted	low	R4	other
+FND-047589	accepted	low	R4	other
+FND-047646	accepted	low	R4	pin
+FND-047663	escalated-review		R4	pin
+FND-047672	accepted	informational	R4	other
+FND-047708	accepted	informational	R4	other
+FND-047844	maintainer-decision		R4	pin
+FND-047858	in-review		R4	protocol
+FND-047915	accepted	low	R1	other
+FND-047991	intake			other
+FND-048053	in-review		R4	other
+FND-048354	in-review		R4	protocol
+FND-048357	in-review		R4	protocol
+FND-048367	in-review		R4	other
+FND-048485	in-review		R4	other
+FND-048562	in-review		R4	other
+FND-048720	intake			other

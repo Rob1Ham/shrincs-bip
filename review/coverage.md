@@ -50,6 +50,8 @@ Outside the 47 blocks, [conversion tests](https://github.com/Rob1Ham/shrincs-bip
 
 ## V6 · Which rejections can a shared vector establish?
 
+The [length controls](vectors/controls.md) pair two positive examples with 12 expected rejections. The [separate root check](vectors/roots.md) reconstructs all seven supplemental positives using public inputs. [Issue 21](https://github.com/Rob1Ham/shrincs-bip/issues/21) asks what evidence should count toward completion.
+
 - [ ] Pair a valid control with an expected result and the exact rule being checked. Record whether the key comes from key generation or is an arbitrary candidate supplied to verification. Distinguish a signer error from a verifier’s `False` and respect the [declared input domains](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/SHRINCS.md#L508-L544).
 - [ ] T1 proposes checks for [context length](https://shrincs.review/findings/FND-015832/) and [public-key length](https://shrincs.review/findings/FND-005935/). A changed context also changes the signed input. Rejection alone cannot identify the length check.
 - [ ] Assess the [leaf-index bound](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/shrincs.py#L1941-L1955) separately [FND-028897](https://shrincs.review/findings/FND-028897/). Only partial-byte depths below 32 leave unused high bits. At greater depths the wire field remains four bytes. An honest-key round trip cannot settle the rule for every candidate key [FND-033541](https://shrincs.review/findings/FND-033541/). A portable case isolating that rule remains open.

@@ -1,6 +1,6 @@
 # Security claims and wording
 
-[Overview](README.md)
+[Overview](README.md) · [Decisions](decisions.md) · [Cited changes](changes.md) · [Evidence](evidence.md)
 
 Review the two signing paths independently. The fault guidance in F1 and F2 needs a stated fault model. The remaining questions concern what readers can infer from the examples, tables and version history.
 

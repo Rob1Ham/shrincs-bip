@@ -72,27 +72,27 @@ def generate(s, call):
     require(md == digest[:17], "FORS digest")
 
     # Recover the forest key and compare it with ten directly computed roots.
-    position = (public, 0, tree, leaf)
+    sl_position = (public, 0, tree, leaf)
     first = call(s.base_2b, md, 13, 10)[0]
-    preimage = call(s.fors_sk_gen, secret, *position, first)
-    node = call(s.fors_node, secret, first, 0, *position)
+    preimage = call(s.fors_sk_gen, secret, *sl_position, first)
+    node = call(s.fors_node, secret, first, 0, *sl_position)
     require(node == call(s.F, public, s.ForsTree(0, tree, leaf, 0, first), preimage), "FORS leaf")
-    fs = call(s.fors_sign, md, secret, *position)
+    fs = call(s.fors_sign, md, secret, *sl_position)
     require(fs[:16] == preimage, "FORS selection")
-    key = call(s.fors_pubkey_from_sig, fs, md, *position)
-    roots = b"".join(s.fors_node(secret, j, 13, *position) for j in range(10))
+    key = call(s.fors_pubkey_from_sig, fs, md, *sl_position)
+    roots = b"".join(s.fors_node(secret, j, 13, *sl_position) for j in range(10))
     require(key == call(s.T_k, public, s.ForsRoots(0, tree, leaf), roots), "FORS recovery")
 
     # Use the same first-layer message and address throughout the hypertree trace.
     digits = call(s.wots_tw_message_to_indexes, key)
     require(digits == call(s.wots_tw_message_to_indexes_alt, key), "WOTS-TW mapping")
-    tw = call(s.wots_tw_sign, key, secret, *position)
-    first_tip = call(s.wots_tw_chain_iter, tw[:16], digits[0], 15, *position, 0)
+    tw = call(s.wots_tw_sign, key, secret, *sl_position)
+    first_tip = call(s.wots_tw_chain_iter, tw[:16], digits[0], 15, *sl_position, 0)
     tips = first_tip + b"".join(s.wots_tw_chain_iter(tw[16*j:16*(j+1)], digits[j], 15,
-                                                   *position, j) for j in range(1, 35))
+                                                   *sl_position, j) for j in range(1, 35))
     tw_key = call(s.T_sl, public, s.WotsTwPk(0, tree, leaf), tips)
-    require(tw_key == call(s.wots_tw_pubkey_gen, secret, *position), "WOTS-TW key")
-    require(tw_key == call(s.wots_tw_pubkey_from_sig, tw, key, *position), "WOTS-TW recovery")
+    require(tw_key == call(s.wots_tw_pubkey_gen, secret, *sl_position), "WOTS-TW key")
+    require(tw_key == call(s.wots_tw_pubkey_from_sig, tw, key, *sl_position), "WOTS-TW recovery")
     require(tw_key == call(s.xmss_node, secret, leaf, 0, public, 0, tree), "XMSS leaf")
     xmss = call(s.xmss_sign, key, secret, leaf, public, 0, tree)
     call(s.xmss_pubkey_from_sig, leaf, xmss, key, public, 0, tree)
@@ -110,8 +110,9 @@ def main():
     args = parser.parse_args()
     source = Path("impl/shrincs.py").read_bytes()
     require(sha256(source).hexdigest() == SOURCE, "Run in the pinned fork root")
-    sys.path.insert(0, str(Path("impl").resolve()))
-    import shrincs as s
+    require(Path("impl/__init__.py").read_bytes() == b"", "Expected empty initializer")
+    sys.path.insert(0, str(Path.cwd()))
+    from impl import shrincs as s
 
     names = re.findall(r"^<!-- DOC START (\w+) -->$", Path("SHRINCS.md").read_text(), re.M)
     defs = {d.name: d for d in ast.parse(source).body if isinstance(d, ast.FunctionDef)}
@@ -121,8 +122,13 @@ def main():
 
     def encode(value):
         if isinstance(value, s.Address):
+            serialize = getattr(value, "serialize", None)
+            if not callable(serialize):
+                raise ValueError(f"Expected a concrete address, received {type(value).__name__}")
+            encoded = serialize()
+            require(isinstance(encoded, bytes) and len(encoded) == 22, "Address encoding")
             return dict(address=type(value).__name__, fields=asdict(value),
-                        bytes_hex=value.serialize().hex())
+                        bytes_hex=encoded.hex())
         if isinstance(value, bytes):
             return dict(bytes_hex=value.hex())
         if isinstance(value, tuple):
@@ -140,6 +146,8 @@ def main():
         name = fn.__name__
         require(name in names and name not in records, name)
         spec = defs[name]
+        if spec.returns is None:
+            raise ValueError(f"Missing return annotation for {name}")
         params = {a.arg: encode(x) for a, x in zip(spec.args.args, inputs, strict=True)}
         result = fn(*inputs)
         require(result is not None and result is not False and not isinstance(result, s.Err), name)

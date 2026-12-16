@@ -1,0 +1,405 @@
+finding	group	edition	state	severity	source	locations	reviews	duplicate_of	link
+FND-000004	K1	R0	accepted	low	source	5	5		https://shrincs.review/findings/FND-000004/
+FND-000005	X6	R0	accepted	medium	source	2	2		https://shrincs.review/findings/FND-000005/
+FND-000006	X6	R0	accepted	medium	source	1	3		https://shrincs.review/findings/FND-000006/
+FND-000009	X6	R0	accepted	medium	source	1	2		https://shrincs.review/findings/FND-000009/
+FND-000010	S3	R0	accepted	medium	source	3	2		https://shrincs.review/findings/FND-000010/
+FND-000014	F5	R0	accepted	informational	source	2	4		https://shrincs.review/findings/FND-000014/
+FND-000018	K1	R0	accepted	medium	source	4	0		https://shrincs.review/findings/FND-000018/
+FND-000020	X1	R0	accepted	medium	source	3	0		https://shrincs.review/findings/FND-000020/
+FND-000021	X6	R0	accepted	medium	source	1	0		https://shrincs.review/findings/FND-000021/
+FND-000030	X1	R0	accepted	medium	source	3	1		https://shrincs.review/findings/FND-000030/
+FND-000116	E8	R0	accepted	informational	source	1	0		https://shrincs.review/findings/FND-000116/
+FND-000126	E6	R0	accepted	informational	source	1	1		https://shrincs.review/findings/FND-000126/
+FND-000132	K5	R0	accepted	medium	source	2	1		https://shrincs.review/findings/FND-000132/
+FND-000154	V5	R1	accepted	informational	source	1	0		https://shrincs.review/findings/FND-000154/
+FND-000186		R1	in-review		source	5	2		https://shrincs.review/findings/FND-000186/
+FND-000187		R1	in-review		source	1	2		https://shrincs.review/findings/FND-000187/
+FND-000205		R1	refuted		source	3	0		https://shrincs.review/findings/FND-000205/
+FND-000221	E5	R1	accepted	informational	source	2	0		https://shrincs.review/findings/FND-000221/
+FND-000224	E4	R1	accepted	informational	source	3	0		https://shrincs.review/findings/FND-000224/
+FND-000231	E5	R1	accepted	informational	source	5	0		https://shrincs.review/findings/FND-000231/
+FND-000238	X5	R1	accepted	informational	source	6	0		https://shrincs.review/findings/FND-000238/
+FND-000245	X5	R1	accepted	informational	source	8	0		https://shrincs.review/findings/FND-000245/
+FND-000249	X5	R1	accepted	informational	source	10	0		https://shrincs.review/findings/FND-000249/
+FND-000252	X6	R1	accepted	low	source	2	0		https://shrincs.review/findings/FND-000252/
+FND-000256	K3	R1	accepted	low	source	5	0		https://shrincs.review/findings/FND-000256/
+FND-000264	X6	R1	accepted	medium	source	2	0		https://shrincs.review/findings/FND-000264/
+FND-000268	X5	R1	accepted	informational	source	9	0		https://shrincs.review/findings/FND-000268/
+FND-000272	X5	R1	accepted	informational	source	15	0		https://shrincs.review/findings/FND-000272/
+FND-000289	X6	R1	accepted	low	source	2	0		https://shrincs.review/findings/FND-000289/
+FND-000299	X5	R1	accepted	informational	source	18	0		https://shrincs.review/findings/FND-000299/
+FND-000301	X4	R1	accepted	informational	source	5	0		https://shrincs.review/findings/FND-000301/
+FND-000325	X5	R1	accepted	informational	source	12	0		https://shrincs.review/findings/FND-000325/
+FND-000331		R1	in-review		source	5	0		https://shrincs.review/findings/FND-000331/
+FND-000347	X6	R1	accepted	low	source	1	0		https://shrincs.review/findings/FND-000347/
+FND-000407	K3	R1	accepted	low	source	6	0		https://shrincs.review/findings/FND-000407/
+FND-000412	X6	R1	accepted	informational	source	2	0		https://shrincs.review/findings/FND-000412/
+FND-000422	X3	R1	accepted	informational	source	3	3		https://shrincs.review/findings/FND-000422/
+FND-000443		R1	duplicate		source	8	0	FND-000331	https://shrincs.review/findings/FND-000443/
+FND-000457	E3	R1	accepted	informational	source	4	0		https://shrincs.review/findings/FND-000457/
+FND-000505	F1	R1	accepted	low	source	4	0		https://shrincs.review/findings/FND-000505/
+FND-000561	K4	R1	accepted	low	source	10	0		https://shrincs.review/findings/FND-000561/
+FND-000620		R1	in-review		source	11	3		https://shrincs.review/findings/FND-000620/
+FND-000676	X4	R1	accepted	informational	source	8	0		https://shrincs.review/findings/FND-000676/
+FND-000745		R1	in-review		source	2	3		https://shrincs.review/findings/FND-000745/
+FND-000788	X6	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-000788/
+FND-000801	X6	R1	accepted	medium	source	1	4		https://shrincs.review/findings/FND-000801/
+FND-000825	K6	R1	accepted	medium	source	5	0		https://shrincs.review/findings/FND-000825/
+FND-000841	F1	R1	accepted	low	source	5	3		https://shrincs.review/findings/FND-000841/
+FND-000842	F2	R1	accepted	medium	source	4	3		https://shrincs.review/findings/FND-000842/
+FND-000851	X2	R1	accepted	low	source	7	0		https://shrincs.review/findings/FND-000851/
+FND-000853		R1	in-review		source	5	3		https://shrincs.review/findings/FND-000853/
+FND-000964	X6	R1	accepted	medium	source	1	0		https://shrincs.review/findings/FND-000964/
+FND-001047	X6	R1	accepted	low	source	3	0		https://shrincs.review/findings/FND-001047/
+FND-001105	X6	R1	accepted	medium	source	1	0		https://shrincs.review/findings/FND-001105/
+FND-001208		R1	duplicate		source	2	0	FND-000964	https://shrincs.review/findings/FND-001208/
+FND-001258	F2	R1	accepted	low	source	6	0		https://shrincs.review/findings/FND-001258/
+FND-001315	X6	R1	accepted	medium	source	2	0		https://shrincs.review/findings/FND-001315/
+FND-001349	V4	R1	accepted	informational	source	6	0		https://shrincs.review/findings/FND-001349/
+FND-001472		R1	duplicate		source	8	0	FND-001258	https://shrincs.review/findings/FND-001472/
+FND-001562	X6	R1	accepted	medium	source	2	0		https://shrincs.review/findings/FND-001562/
+FND-001619	F2	R1	accepted	medium	source	3	0		https://shrincs.review/findings/FND-001619/
+FND-001739	X6	R1	accepted	low	source	1	0		https://shrincs.review/findings/FND-001739/
+FND-001757		R1	refuted		source	1	0		https://shrincs.review/findings/FND-001757/
+FND-001971	V4	R1	accepted	informational	source	8	0		https://shrincs.review/findings/FND-001971/
+FND-001990	X6	R1	accepted	low	source	1	1		https://shrincs.review/findings/FND-001990/
+FND-002164	V4	R1	accepted	informational	source	3	0		https://shrincs.review/findings/FND-002164/
+FND-002184	X6	R1	accepted	low	source	2	3		https://shrincs.review/findings/FND-002184/
+FND-002215	F3	R1	accepted	medium	source	6	4		https://shrincs.review/findings/FND-002215/
+FND-002239	X6	R1	accepted	medium	source	1	0		https://shrincs.review/findings/FND-002239/
+FND-002294	P2	R1	accepted	low	source	7	0		https://shrincs.review/findings/FND-002294/
+FND-002461	E4	R1	accepted	informational	source	1	1		https://shrincs.review/findings/FND-002461/
+FND-002517	V3	R1	accepted	informational	source	7	3		https://shrincs.review/findings/FND-002517/
+FND-002786		R1	in-review		source	3	3		https://shrincs.review/findings/FND-002786/
+FND-002790	V5	R1	accepted	informational	source	8	1		https://shrincs.review/findings/FND-002790/
+FND-002809	F1	R1	accepted	medium	source	4	0		https://shrincs.review/findings/FND-002809/
+FND-002860	X6	R1	accepted	medium	source	1	3		https://shrincs.review/findings/FND-002860/
+FND-002877		R1	in-review		source	7	3		https://shrincs.review/findings/FND-002877/
+FND-003121	X6	R1	accepted	informational	source	2	0		https://shrincs.review/findings/FND-003121/
+FND-003228	X6	R1	accepted	informational	source	1	0		https://shrincs.review/findings/FND-003228/
+FND-003257	S6	R1	accepted	low	source	3	2		https://shrincs.review/findings/FND-003257/
+FND-003329	K4	R1	accepted	low	source	4	0		https://shrincs.review/findings/FND-003329/
+FND-003820		R1	in-review		source	3	4		https://shrincs.review/findings/FND-003820/
+FND-003964		R1	in-review		source	8	3		https://shrincs.review/findings/FND-003964/
+FND-003985	X6	R1	accepted	low	source	2	0		https://shrincs.review/findings/FND-003985/
+FND-003993	K2	R1	accepted	low	source	17	0		https://shrincs.review/findings/FND-003993/
+FND-004002	X6	R1	accepted	low	source	3	0		https://shrincs.review/findings/FND-004002/
+FND-004006	X6	R1	accepted	low	source	3	0		https://shrincs.review/findings/FND-004006/
+FND-004139	X6	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-004139/
+FND-004150	X6	R1	accepted	informational	source	1	0		https://shrincs.review/findings/FND-004150/
+FND-004163		R1	in-review		source	2	3		https://shrincs.review/findings/FND-004163/
+FND-004209	K2	R1	accepted	low	source	10	0		https://shrincs.review/findings/FND-004209/
+FND-004223	X6	R1	accepted	low	source	3	3		https://shrincs.review/findings/FND-004223/
+FND-004272	X6	R1	accepted	low	source	2	0		https://shrincs.review/findings/FND-004272/
+FND-004383	F1	R1	accepted	low	source	11	0		https://shrincs.review/findings/FND-004383/
+FND-004402	X6	R1	accepted	informational	source	4	0		https://shrincs.review/findings/FND-004402/
+FND-004473	V4	R1	accepted	informational	source	7	0		https://shrincs.review/findings/FND-004473/
+FND-004483	X6	R1	accepted	medium	source	2	0		https://shrincs.review/findings/FND-004483/
+FND-004499	X6	R1	accepted	informational	source	1	0		https://shrincs.review/findings/FND-004499/
+FND-004647	V5	R1	accepted	informational	source	13	0		https://shrincs.review/findings/FND-004647/
+FND-004665	X6	R1	accepted	low	source	4	0		https://shrincs.review/findings/FND-004665/
+FND-004667	X6	R1	accepted	low	source	4	0		https://shrincs.review/findings/FND-004667/
+FND-004694		R1	in-review		source	1	4		https://shrincs.review/findings/FND-004694/
+FND-004776	X5	R1	accepted	informational	source	12	0		https://shrincs.review/findings/FND-004776/
+FND-004860	X5	R1	accepted	informational	source	13	0		https://shrincs.review/findings/FND-004860/
+FND-004916	X6	R1	accepted	low	source	2	0		https://shrincs.review/findings/FND-004916/
+FND-004982	X4	R1	accepted	informational	source	11	1		https://shrincs.review/findings/FND-004982/
+FND-005109	X5	R1	accepted	informational	source	15	3		https://shrincs.review/findings/FND-005109/
+FND-005212	X6	R1	accepted	informational	source	1	2		https://shrincs.review/findings/FND-005212/
+FND-005421	X6	R1	accepted	informational	source	3	2		https://shrincs.review/findings/FND-005421/
+FND-005764	X6	R1	accepted	informational	source	2	4		https://shrincs.review/findings/FND-005764/
+FND-005871	X4	R1	accepted	informational	source	13	0		https://shrincs.review/findings/FND-005871/
+FND-005913	S1	R1	accepted	medium	both	5	4		https://shrincs.review/findings/FND-005913/
+FND-005935	T1	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-005935/
+FND-005936	X5	R1	accepted	informational	source	19	3		https://shrincs.review/findings/FND-005936/
+FND-005942	S4	R1	accepted	medium	source	3	0		https://shrincs.review/findings/FND-005942/
+FND-005953	X6	R1	accepted	low	source	1	0		https://shrincs.review/findings/FND-005953/
+FND-005955	X1	R1	accepted	medium	source	3	0		https://shrincs.review/findings/FND-005955/
+FND-005956	S3	R1	accepted	medium	source	3	0		https://shrincs.review/findings/FND-005956/
+FND-005972	X5	R1	accepted	informational	source	7	0		https://shrincs.review/findings/FND-005972/
+FND-005987	X5	R1	accepted	informational	source	16	0		https://shrincs.review/findings/FND-005987/
+FND-005988	X4	R1	accepted	informational	source	11	3		https://shrincs.review/findings/FND-005988/
+FND-005997	X5	R1	accepted	informational	source	11	0		https://shrincs.review/findings/FND-005997/
+FND-006004	X4	R1	accepted	informational	source	18	0		https://shrincs.review/findings/FND-006004/
+FND-006009	X6	R1	accepted	informational	source	1	0		https://shrincs.review/findings/FND-006009/
+FND-006014	V5	R1	accepted	informational	source	13	0		https://shrincs.review/findings/FND-006014/
+FND-006024	X6	R1	accepted	informational	source	1	4		https://shrincs.review/findings/FND-006024/
+FND-006025		R1	refuted		source	1	4		https://shrincs.review/findings/FND-006025/
+FND-006028	X5	R1	accepted	informational	source	14	0		https://shrincs.review/findings/FND-006028/
+FND-006104	B3	R1	accepted	informational	source	1	0		https://shrincs.review/findings/FND-006104/
+FND-006120	X6	R1	accepted	informational	source	1	0		https://shrincs.review/findings/FND-006120/
+FND-006137	B2	R1	accepted	informational	source	1	0		https://shrincs.review/findings/FND-006137/
+FND-006247		R1	maintainer-decision		source	2	5		https://shrincs.review/findings/FND-006247/
+FND-006477		R1	in-review		source	1	3		https://shrincs.review/findings/FND-006477/
+FND-006507	P2	R1	accepted	informational	source	2	0		https://shrincs.review/findings/FND-006507/
+FND-006529	X5	R1	accepted	informational	source	12	0		https://shrincs.review/findings/FND-006529/
+FND-006715	X6	R1	accepted	low	source	1	0		https://shrincs.review/findings/FND-006715/
+FND-006741		R1	refuted		source	7	0		https://shrincs.review/findings/FND-006741/
+FND-006973	X5	R1	accepted	informational	source	8	0		https://shrincs.review/findings/FND-006973/
+FND-006975		R1	duplicate		source	2	0	FND-006120	https://shrincs.review/findings/FND-006975/
+FND-007109	B4	R1	accepted	informational	source	5	0		https://shrincs.review/findings/FND-007109/
+FND-007123	X4	R1	accepted	informational	source	5	3		https://shrincs.review/findings/FND-007123/
+FND-007149	X4	R1	accepted	informational	source	12	0		https://shrincs.review/findings/FND-007149/
+FND-007208	B4	R1	accepted	informational	source	7	0		https://shrincs.review/findings/FND-007208/
+FND-007259	X5	R1	accepted	informational	source	18	3		https://shrincs.review/findings/FND-007259/
+FND-007406	X4	R1	accepted	informational	source	11	0		https://shrincs.review/findings/FND-007406/
+FND-007578	X5	R1	accepted	informational	source	11	0		https://shrincs.review/findings/FND-007578/
+FND-007622	X4	R1	accepted	informational	source	4	0		https://shrincs.review/findings/FND-007622/
+FND-007677	X4	R1	accepted	informational	source	4	0		https://shrincs.review/findings/FND-007677/
+FND-007762	X6	R1	accepted	low	source	4	0		https://shrincs.review/findings/FND-007762/
+FND-007941	B4	R1	accepted	informational	source	2	0		https://shrincs.review/findings/FND-007941/
+FND-007977	X4	R1	accepted	informational	source	14	0		https://shrincs.review/findings/FND-007977/
+FND-008175		R1	refuted		source	2	0		https://shrincs.review/findings/FND-008175/
+FND-008391	X6	R1	accepted	medium	source	1	0		https://shrincs.review/findings/FND-008391/
+FND-008719	X6	R1	accepted	low	source	1	0		https://shrincs.review/findings/FND-008719/
+FND-009184	X4	R1	accepted	informational	source	10	3		https://shrincs.review/findings/FND-009184/
+FND-009500	X6	R1	accepted	low	source	3	0		https://shrincs.review/findings/FND-009500/
+FND-009505	X6	R1	accepted	low	source	1	0		https://shrincs.review/findings/FND-009505/
+FND-009726	X5	R1	accepted	informational	source	12	0		https://shrincs.review/findings/FND-009726/
+FND-010096		R1	duplicate		source	1	0	FND-009478	https://shrincs.review/findings/FND-010096/
+FND-010148	X6	R1	accepted	medium	source	3	3		https://shrincs.review/findings/FND-010148/
+FND-010152	X4	R1	accepted	informational	source	10	0		https://shrincs.review/findings/FND-010152/
+FND-010170	X6	R1	accepted	low	source	2	0		https://shrincs.review/findings/FND-010170/
+FND-010299	X4	R1	accepted	informational	source	18	0		https://shrincs.review/findings/FND-010299/
+FND-010457	X4	R1	accepted	informational	source	3	0		https://shrincs.review/findings/FND-010457/
+FND-010513	X6	R1	accepted	low	source	1	5		https://shrincs.review/findings/FND-010513/
+FND-010567		R1	duplicate		source	1	0	FND-008044	https://shrincs.review/findings/FND-010567/
+FND-010720	X5	R1	accepted	informational	source	10	0		https://shrincs.review/findings/FND-010720/
+FND-010836	X6	R1	accepted	medium	source	3	0		https://shrincs.review/findings/FND-010836/
+FND-010854		R1	duplicate		source	4	0	FND-005956	https://shrincs.review/findings/FND-010854/
+FND-010856		R1	duplicate		source	3	5	FND-005942	https://shrincs.review/findings/FND-010856/
+FND-010878	X5	R1	accepted	informational	source	13	0		https://shrincs.review/findings/FND-010878/
+FND-010978	X4	R1	accepted	informational	source	13	3		https://shrincs.review/findings/FND-010978/
+FND-011088	X5	R1	accepted	informational	source	16	0		https://shrincs.review/findings/FND-011088/
+FND-011228	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-011228/
+FND-011481	X5	R1	accepted	informational	source	13	3		https://shrincs.review/findings/FND-011481/
+FND-011486	X4	R1	accepted	informational	source	9	0		https://shrincs.review/findings/FND-011486/
+FND-011732	X4	R1	accepted	informational	source	12	0		https://shrincs.review/findings/FND-011732/
+FND-011770	X6	R1	accepted	low	source	2	3		https://shrincs.review/findings/FND-011770/
+FND-011887	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-011887/
+FND-011926	X4	R1	accepted	informational	source	13	3		https://shrincs.review/findings/FND-011926/
+FND-011981	X4	R1	accepted	informational	source	15	0		https://shrincs.review/findings/FND-011981/
+FND-012191	X4	R1	accepted	informational	source	12	3		https://shrincs.review/findings/FND-012191/
+FND-012499		R1	in-review		source	21	3		https://shrincs.review/findings/FND-012499/
+FND-012662	X2	R1	accepted	informational	source	7	3		https://shrincs.review/findings/FND-012662/
+FND-012698		R1	in-review		source	22	3		https://shrincs.review/findings/FND-012698/
+FND-012931		R1	in-review		source	23	3		https://shrincs.review/findings/FND-012931/
+FND-012992	P2	R1	accepted	low	source	6	3		https://shrincs.review/findings/FND-012992/
+FND-013062	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-013062/
+FND-013088	X4	R1	accepted	informational	source	7	3		https://shrincs.review/findings/FND-013088/
+FND-013230	X5	R1	accepted	informational	source	16	3		https://shrincs.review/findings/FND-013230/
+FND-013263	X6	R1	accepted	low	source	2	3		https://shrincs.review/findings/FND-013263/
+FND-013308	X4	R1	accepted	informational	source	27	0		https://shrincs.review/findings/FND-013308/
+FND-013443	S6	R1	accepted	low	source	4	5		https://shrincs.review/findings/FND-013443/
+FND-013490		R1	in-review		source	24	3		https://shrincs.review/findings/FND-013490/
+FND-013679		R1	in-review		source	22	3		https://shrincs.review/findings/FND-013679/
+FND-013718	X4	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-013718/
+FND-013888	X5	R1	accepted	informational	source	7	3		https://shrincs.review/findings/FND-013888/
+FND-013940		R1	refuted		source	3	0		https://shrincs.review/findings/FND-013940/
+FND-014130	X5	R1	accepted	informational	source	15	3		https://shrincs.review/findings/FND-014130/
+FND-014161	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-014161/
+FND-014163	X6	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-014163/
+FND-014268	X4	R1	accepted	informational	source	7	3		https://shrincs.review/findings/FND-014268/
+FND-014305	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-014305/
+FND-014431	X5	R1	accepted	informational	source	10	3		https://shrincs.review/findings/FND-014431/
+FND-014608	X4	R1	accepted	informational	source	20	3		https://shrincs.review/findings/FND-014608/
+FND-014754	X5	R1	accepted	informational	source	10	4		https://shrincs.review/findings/FND-014754/
+FND-014768	T2	R1	accepted	informational	source	4	3		https://shrincs.review/findings/FND-014768/
+FND-014840	X5	R1	accepted	informational	source	9	3		https://shrincs.review/findings/FND-014840/
+FND-014919	X5	R1	accepted	informational	source	12	3		https://shrincs.review/findings/FND-014919/
+FND-015020	X5	R1	accepted	informational	source	9	3		https://shrincs.review/findings/FND-015020/
+FND-015026	X6	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-015026/
+FND-015028	X5	R1	accepted	informational	source	12	3		https://shrincs.review/findings/FND-015028/
+FND-015092	X5	R1	accepted	informational	source	14	4		https://shrincs.review/findings/FND-015092/
+FND-015120	X4	R1	accepted	informational	source	13	4		https://shrincs.review/findings/FND-015120/
+FND-015154	X2	R1	accepted	informational	source	7	3		https://shrincs.review/findings/FND-015154/
+FND-015155		R1	duplicate		source	1	5	FND-010170	https://shrincs.review/findings/FND-015155/
+FND-015217	B4	R1	accepted	informational	source	3	3		https://shrincs.review/findings/FND-015217/
+FND-015224	X5	R1	accepted	informational	source	10	2		https://shrincs.review/findings/FND-015224/
+FND-015244	T3	R1	accepted	informational	source	4	4		https://shrincs.review/findings/FND-015244/
+FND-015335	X5	R1	accepted	informational	source	15	3		https://shrincs.review/findings/FND-015335/
+FND-015662	E5	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-015662/
+FND-015733	X4	R1	accepted	informational	source	12	2		https://shrincs.review/findings/FND-015733/
+FND-015832	T1	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-015832/
+FND-015848		R1	duplicate		source	2	5	FND-005913	https://shrincs.review/findings/FND-015848/
+FND-015904	X5	R1	accepted	informational	source	13	3		https://shrincs.review/findings/FND-015904/
+FND-016068	X5	R1	accepted	informational	source	14	3		https://shrincs.review/findings/FND-016068/
+FND-016266	X5	R1	accepted	informational	source	15	3		https://shrincs.review/findings/FND-016266/
+FND-016446	X5	R1	accepted	informational	source	17	3		https://shrincs.review/findings/FND-016446/
+FND-016537	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-016537/
+FND-016615	X5	R1	accepted	informational	source	5	3		https://shrincs.review/findings/FND-016615/
+FND-016917	X6	R1	accepted	informational	source	7	3		https://shrincs.review/findings/FND-016917/
+FND-017177	X5	R1	accepted	informational	source	10	3		https://shrincs.review/findings/FND-017177/
+FND-017358	X4	R1	accepted	informational	source	6	3		https://shrincs.review/findings/FND-017358/
+FND-017393	X6	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-017393/
+FND-017455	E1	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-017455/
+FND-017511	X4	R1	accepted	informational	source	9	3		https://shrincs.review/findings/FND-017511/
+FND-017674		R1	in-review		source	11	3		https://shrincs.review/findings/FND-017674/
+FND-017745		R1	in-review		source	2	3		https://shrincs.review/findings/FND-017745/
+FND-017838		R1	in-review		source	9	5		https://shrincs.review/findings/FND-017838/
+FND-017981		R1	in-review		source	9	3		https://shrincs.review/findings/FND-017981/
+FND-018143	X4	R1	accepted	informational	source	13	3		https://shrincs.review/findings/FND-018143/
+FND-018456		R1	in-review		source	19	1		https://shrincs.review/findings/FND-018456/
+FND-018655	X4	R1	accepted	informational	source	12	3		https://shrincs.review/findings/FND-018655/
+FND-018761		R1	in-review		source	16	3		https://shrincs.review/findings/FND-018761/
+FND-018798		R1	in-review		source	9	3		https://shrincs.review/findings/FND-018798/
+FND-018834	P1	R1	accepted	low	source	8	3		https://shrincs.review/findings/FND-018834/
+FND-018896		R1	in-review		source	12	3		https://shrincs.review/findings/FND-018896/
+FND-019156		R1	in-review		source	12	3		https://shrincs.review/findings/FND-019156/
+FND-019372	B1	R1	accepted	informational	source	8	3		https://shrincs.review/findings/FND-019372/
+FND-019411		R1	in-review		source	22	3		https://shrincs.review/findings/FND-019411/
+FND-019777	X5	R1	accepted	informational	source	16	3		https://shrincs.review/findings/FND-019777/
+FND-019831	B1	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-019831/
+FND-020105		R1	in-review		source	3	3		https://shrincs.review/findings/FND-020105/
+FND-020106	X5	R1	accepted	informational	source	9	3		https://shrincs.review/findings/FND-020106/
+FND-020176	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-020176/
+FND-020246		R1	in-review		source	3	3		https://shrincs.review/findings/FND-020246/
+FND-020380	X5	R1	accepted	informational	source	13	3		https://shrincs.review/findings/FND-020380/
+FND-020483	X6	R1	accepted	low	source	2	3		https://shrincs.review/findings/FND-020483/
+FND-020583		R1	refuted		source	2	5		https://shrincs.review/findings/FND-020583/
+FND-020594	B1	R1	accepted	informational	source	3	3		https://shrincs.review/findings/FND-020594/
+FND-020644	X5	R1	accepted	informational	source	11	3		https://shrincs.review/findings/FND-020644/
+FND-020904	X6	R1	accepted	low	source	1	2		https://shrincs.review/findings/FND-020904/
+FND-020919	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-020919/
+FND-020936		R1	duplicate		source	1	3	FND-020919	https://shrincs.review/findings/FND-020936/
+FND-020958		R1	in-review		source	22	3		https://shrincs.review/findings/FND-020958/
+FND-021067	X5	R1	accepted	informational	source	12	2		https://shrincs.review/findings/FND-021067/
+FND-021172	X5	R1	accepted	informational	source	18	3		https://shrincs.review/findings/FND-021172/
+FND-021323	X4	R1	accepted	informational	source	10	3		https://shrincs.review/findings/FND-021323/
+FND-021484	X5	R1	accepted	informational	source	8	2		https://shrincs.review/findings/FND-021484/
+FND-021733	X2	R1	accepted	informational	source	5	3		https://shrincs.review/findings/FND-021733/
+FND-021844	X5	R1	accepted	informational	source	9	2		https://shrincs.review/findings/FND-021844/
+FND-021941	X5	R1	accepted	informational	source	13	2		https://shrincs.review/findings/FND-021941/
+FND-022103	X6	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-022103/
+FND-022242	X5	R1	accepted	informational	source	10	3		https://shrincs.review/findings/FND-022242/
+FND-022316	X6	R1	accepted	low	source	2	3		https://shrincs.review/findings/FND-022316/
+FND-022317	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-022317/
+FND-022470	X6	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-022470/
+FND-022471	X6	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-022471/
+FND-022787	X3	R1	accepted	informational	source	5	3		https://shrincs.review/findings/FND-022787/
+FND-022910		R1	in-review		source	1	3		https://shrincs.review/findings/FND-022910/
+FND-023150	X5	R1	accepted	informational	source	9	3		https://shrincs.review/findings/FND-023150/
+FND-023361		R1	in-review		source	1	3		https://shrincs.review/findings/FND-023361/
+FND-023475	B4	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-023475/
+FND-023936		R1	in-review		source	1	2		https://shrincs.review/findings/FND-023936/
+FND-024378		R1	in-review		source	2	3		https://shrincs.review/findings/FND-024378/
+FND-024487		R1	in-review		source	1	3		https://shrincs.review/findings/FND-024487/
+FND-024504	X6	R1	accepted	informational	source	11	3		https://shrincs.review/findings/FND-024504/
+FND-024950		R1	in-review		source	1	3		https://shrincs.review/findings/FND-024950/
+FND-024966	B4	R1	accepted	informational	source	3	3		https://shrincs.review/findings/FND-024966/
+FND-025022		R1	in-review		both	2	3		https://shrincs.review/findings/FND-025022/
+FND-025468		R1	in-review		source	1	3		https://shrincs.review/findings/FND-025468/
+FND-025523	X6	R1	accepted	low	source	3	4		https://shrincs.review/findings/FND-025523/
+FND-025807	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-025807/
+FND-025983	P3	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-025983/
+FND-025986		R1	in-review		source	1	3		https://shrincs.review/findings/FND-025986/
+FND-026022		R1	duplicate		source	2	3	FND-025983	https://shrincs.review/findings/FND-026022/
+FND-026163	E6	R1	accepted	informational	source	4	3		https://shrincs.review/findings/FND-026163/
+FND-026570	K5	R1	accepted	low	source	10	3		https://shrincs.review/findings/FND-026570/
+FND-026901		R1	refuted		source	6	2		https://shrincs.review/findings/FND-026901/
+FND-026995		R1	in-review		source	2	2		https://shrincs.review/findings/FND-026995/
+FND-027005	T4	R1	accepted	informational	source	4	3		https://shrincs.review/findings/FND-027005/
+FND-027772		R1	in-review		source	1	1		https://shrincs.review/findings/FND-027772/
+FND-027799	S5	R1	accepted	low	source	2	2		https://shrincs.review/findings/FND-027799/
+FND-027800	F4	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-027800/
+FND-027864	S1	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-027864/
+FND-027949		R1	in-review		source	3	5		https://shrincs.review/findings/FND-027949/
+FND-027951	X5	R1	accepted	informational	source	5	3		https://shrincs.review/findings/FND-027951/
+FND-027988		R1	duplicate		source	7	3	FND-003329	https://shrincs.review/findings/FND-027988/
+FND-028041		R1	in-review		source	3	3		https://shrincs.review/findings/FND-028041/
+FND-028313		R1	duplicate		source	1	3	FND-004006	https://shrincs.review/findings/FND-028313/
+FND-028323	E9	R1	accepted	low	source	4	3		https://shrincs.review/findings/FND-028323/
+FND-028328	E9	R1	accepted	informational	source	3	3		https://shrincs.review/findings/FND-028328/
+FND-028331	E9	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-028331/
+FND-028392		R1	refuted		source	3	3		https://shrincs.review/findings/FND-028392/
+FND-028430	V4	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-028430/
+FND-028431		R1	refuted		source	5	3		https://shrincs.review/findings/FND-028431/
+FND-028529	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-028529/
+FND-028537	K7	R1	accepted	low	source	3	3		https://shrincs.review/findings/FND-028537/
+FND-028544	X6	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-028544/
+FND-028562	K1	R1	accepted	low	source	4	3		https://shrincs.review/findings/FND-028562/
+FND-028622	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-028622/
+FND-028639	X6	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-028639/
+FND-028669	X5	R1	accepted	informational	source	4	2		https://shrincs.review/findings/FND-028669/
+FND-028698	F2	R1	accepted	informational	source	5	3		https://shrincs.review/findings/FND-028698/
+FND-028767		R1	refuted		source	2	3		https://shrincs.review/findings/FND-028767/
+FND-028775	K6	R1	accepted	low	source	3	3		https://shrincs.review/findings/FND-028775/
+FND-028805	E9	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-028805/
+FND-028856	E9	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-028856/
+FND-028897	V6	R1	accepted	informational	source	3	3		https://shrincs.review/findings/FND-028897/
+FND-028940	F1	R1	accepted	low	source	4	3		https://shrincs.review/findings/FND-028940/
+FND-028964	V2	R1	accepted	informational	source	1	2		https://shrincs.review/findings/FND-028964/
+FND-029033		R1	duplicate		source	1	3	FND-003985	https://shrincs.review/findings/FND-029033/
+FND-029053	X6	R1	accepted	informational	source	1	4		https://shrincs.review/findings/FND-029053/
+FND-029089	V2	R1	accepted	informational	source	5	3		https://shrincs.review/findings/FND-029089/
+FND-029328		R1	in-review		source	1	3		https://shrincs.review/findings/FND-029328/
+FND-029537		R1	in-review		source	5	3		https://shrincs.review/findings/FND-029537/
+FND-029674	V1	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-029674/
+FND-029681		R1	duplicate		source	2	3	FND-015832	https://shrincs.review/findings/FND-029681/
+FND-029708	X2	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-029708/
+FND-029756	E7	R1	accepted	informational	source	3	5		https://shrincs.review/findings/FND-029756/
+FND-029865	F2	R1	accepted	low	source	4	3		https://shrincs.review/findings/FND-029865/
+FND-030083	P4	R1	accepted	informational	source	3	3		https://shrincs.review/findings/FND-030083/
+FND-030133		R1	in-review		source	1	3		https://shrincs.review/findings/FND-030133/
+FND-030212	X6	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-030212/
+FND-030503		R1	refuted		source	3	3		https://shrincs.review/findings/FND-030503/
+FND-030610		R1	refuted		source	1	3		https://shrincs.review/findings/FND-030610/
+FND-030647		R1	duplicate		source	6	5	FND-003993	https://shrincs.review/findings/FND-030647/
+FND-030670	X6	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-030670/
+FND-030679		R1	refuted		source	3	3		https://shrincs.review/findings/FND-030679/
+FND-030760		R1	in-review		source	15	3		https://shrincs.review/findings/FND-030760/
+FND-030831		R1	in-review		source	8	3		https://shrincs.review/findings/FND-030831/
+FND-030935		R1	in-review		source	9	3		https://shrincs.review/findings/FND-030935/
+FND-031078		R1	in-review		source	8	4		https://shrincs.review/findings/FND-031078/
+FND-031121		R2	in-review		source	1	2		https://shrincs.review/findings/FND-031121/
+FND-031212	V5	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-031212/
+FND-031282		R1	refuted		source	1	4		https://shrincs.review/findings/FND-031282/
+FND-031462	E2	R3	accepted	low	package	4	2		https://shrincs.review/findings/FND-031462/
+FND-031484	K2	R3	accepted	informational	package	4	3		https://shrincs.review/findings/FND-031484/
+FND-031550		R1	in-review		source	1	2		https://shrincs.review/findings/FND-031550/
+FND-031932		R1	in-review		source	4	5		https://shrincs.review/findings/FND-031932/
+FND-032011	X6	R3	accepted	informational	source	2	3		https://shrincs.review/findings/FND-032011/
+FND-032040	X6	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-032040/
+FND-032487		R4	in-review		package	2	3		https://shrincs.review/findings/FND-032487/
+FND-032520		R4	in-review		package	2	3		https://shrincs.review/findings/FND-032520/
+FND-032524		R1	duplicate		source	1	3	FND-005913	https://shrincs.review/findings/FND-032524/
+FND-032973		R4	in-review		package	1	3		https://shrincs.review/findings/FND-032973/
+FND-032975		R4	in-review		both	5	2		https://shrincs.review/findings/FND-032975/
+FND-033447	E2	R4	accepted	informational	package	3	3		https://shrincs.review/findings/FND-033447/
+FND-033526		R4	in-review		package	1	3		https://shrincs.review/findings/FND-033526/
+FND-033535		R4	in-review		package	1	3		https://shrincs.review/findings/FND-033535/
+FND-033541	V6	R1	accepted	informational	source	6	3		https://shrincs.review/findings/FND-033541/
+FND-034017	X6	R4	accepted	low	source	1	2		https://shrincs.review/findings/FND-034017/
+FND-034204	B1	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-034204/
+FND-034277	S2	R1	accepted	informational	source	1	3		https://shrincs.review/findings/FND-034277/
+FND-034696	X6	R1	accepted	low	source	1	3		https://shrincs.review/findings/FND-034696/
+FND-035606		R1	duplicate		source	2	4	FND-024354	https://shrincs.review/findings/FND-035606/
+FND-035992		R1	in-review		source	15	3		https://shrincs.review/findings/FND-035992/
+FND-036070		R4	in-review		both	3	3		https://shrincs.review/findings/FND-036070/
+FND-036376		R4	in-review		both	7	3		https://shrincs.review/findings/FND-036376/
+FND-036456		R4	maintainer-decision		package	1	5		https://shrincs.review/findings/FND-036456/
+FND-036469		R1	in-review		source	6	3		https://shrincs.review/findings/FND-036469/
+FND-036579		R4	in-review		both	15	3		https://shrincs.review/findings/FND-036579/
+FND-036665		R4	in-review		both	10	3		https://shrincs.review/findings/FND-036665/
+FND-036778		R4	in-review		both	9	3		https://shrincs.review/findings/FND-036778/
+FND-036945		R4	in-review		both	10	3		https://shrincs.review/findings/FND-036945/
+FND-037233		R4	in-review		package	3	3		https://shrincs.review/findings/FND-037233/
+FND-037253		R4	in-review		package	1	3		https://shrincs.review/findings/FND-037253/
+FND-037332		R4	in-review		package	7	3		https://shrincs.review/findings/FND-037332/
+FND-037490		R1	in-review		source	2	3		https://shrincs.review/findings/FND-037490/
+FND-037800		R4	in-review		source	2	3		https://shrincs.review/findings/FND-037800/
+FND-039735		R4	in-review		package	1	3		https://shrincs.review/findings/FND-039735/
+FND-040551		R4	in-review		package	1	3		https://shrincs.review/findings/FND-040551/
+FND-041406		R1	in-review		source	1	3		https://shrincs.review/findings/FND-041406/
+FND-041898		R1	in-review		source	3	2		https://shrincs.review/findings/FND-041898/
+FND-041982		R1	in-review		source	2	3		https://shrincs.review/findings/FND-041982/
+FND-042300		R1	in-review		source	6	3		https://shrincs.review/findings/FND-042300/
+FND-042592	X6	R4	accepted	informational	both	5	4		https://shrincs.review/findings/FND-042592/
+FND-045209		R4	in-review		package	1	3		https://shrincs.review/findings/FND-045209/
+FND-045919	X3	R1	accepted	informational	source	5	3		https://shrincs.review/findings/FND-045919/
+FND-046299	X6	R4	accepted	low	package	6	3		https://shrincs.review/findings/FND-046299/
+FND-046713	X6	R4	accepted	low	package	3	2		https://shrincs.review/findings/FND-046713/
+FND-047646	X6	R4	accepted	low	package	1	3		https://shrincs.review/findings/FND-047646/
+FND-047663		R4	escalated-review		package	2	2		https://shrincs.review/findings/FND-047663/
+FND-047844		R4	maintainer-decision		package	1	5		https://shrincs.review/findings/FND-047844/

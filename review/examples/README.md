@@ -24,7 +24,7 @@ All key material is public test data. The seed is the first 48 bytes of SHA-512 
 
 ## Reproduce offline
 
-Run from the root of the report branch. The [reviewed revision](https://github.com/Rob1Ham/shrincs-bip/tree/c0cccc61c02ab0973f7e33aa88db2a12091b5439) and this report use identical Python reference code. The script needs only that file, the specification and Python’s standard library.
+Run from the root of the report branch. The [reviewed revision](https://github.com/Rob1Ham/shrincs-bip/tree/c0cccc61c02ab0973f7e33aa88db2a12091b5439) and this report use identical Python reference code. The script checks the reference file and its empty package initializer before import. It reads the specification and uses Python’s standard library.
 
 ```sh
 python3.13 -B -I -S review/examples/check.py
