@@ -2,7 +2,12 @@
 
 [Overview](README.md) · [Evidence index](evidence.md)
 
-These briefs describe possible changes against [the reviewed commit](https://github.com/Rob1Ham/shrincs-bip/tree/c0cccc61c02ab0973f7e33aa88db2a12091b5439). The line notes point to the original text. Neither change has been implemented. Each can be declined, narrowed or reviewed independently.
+These notes compare [the reviewed commit](https://github.com/Rob1Ham/shrincs-bip/tree/c0cccc61c02ab0973f7e33aa88db2a12091b5439) with two independent drafts. The tables refer to the **original** lines. The notes on the new lines are linked below.
+
+| Fork draft | Inline evidence on the proposed change |
+| --- | --- |
+| [2 · Storage sizing](https://github.com/Rob1Ham/shrincs-bip/pull/2) | [Full range](https://github.com/Rob1Ham/shrincs-bip/pull/2#discussion_r4940273074) · [Packing](https://github.com/Rob1Ham/shrincs-bip/pull/2#discussion_r4940273082) · [Four slots](https://github.com/Rob1Ham/shrincs-bip/pull/2#discussion_r4940273088) |
+| [3 · Input boundaries](https://github.com/Rob1Ham/shrincs-bip/pull/3) | [Error type](https://github.com/Rob1Ham/shrincs-bip/pull/3#discussion_r4940282203) · [255 bytes](https://github.com/Rob1Ham/shrincs-bip/pull/3#discussion_r4940282209) · [256 bytes](https://github.com/Rob1Ham/shrincs-bip/pull/3#discussion_r4940282213) · [Key length](https://github.com/Rob1Ham/shrincs-bip/pull/3#discussion_r4940282219) |
 
 ## S1
 
@@ -29,7 +34,7 @@ Let `N` count usable positions after applying both [tree capacity](https://githu
 | [Packing, lines 112–127](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/docs/state.md#L112-L127) | The 27 hashes still follow from 32 records per leaf and 2³² keys. Thirty-two nine-bit fields need 36 bytes before overhead. For a 32-byte packet, 32 self-contained one-byte fields work if each key has at most 255 usable positions. Make the assumption explicit or retain a purely illustrative rate. See [FND-027864](https://shrincs.review/findings/FND-027864/), [REV-004698](https://shrincs.review/findings/FND-027864/#REV-004698) and [FND-005913](https://shrincs.review/findings/FND-005913/). |
 | [Four uses, lines 186–187](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/docs/state.md#L186-L187) | The states are 0, 1, 2, 3 and exhausted. Preserve the surrounding address-use advice. See [FND-005913](https://shrincs.review/findings/FND-005913/) and [REV-001264](https://shrincs.review/findings/FND-005913/#REV-001264). [FND-015848](https://shrincs.review/findings/FND-015848/) and [FND-032524](https://shrincs.review/findings/FND-032524/) are duplicates. |
 
-**Review check.** Trace the last two reservations and a restart immediately after the final durable write. Compare with the [persistence rule](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/SHRINCS.md#L3015-L3023). If the packing example is clear enough as written, drop that edit. A future patch should change only `docs/state.md`. Check the rendered guide and its packaged copy.
+**Review check.** Trace the last two reservations and a restart immediately after the final durable write. Compare with the [persistence rule](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/SHRINCS.md#L3015-L3023). If the packing example is clear enough as written, drop that edit. The draft changes only `docs/state.md`. The packaged guide matched it byte for byte.
 
 ## T1
 
@@ -39,10 +44,10 @@ Let `N` count usable positions after applying both [tree capacity](https://githu
 
 ### T1 line notes
 
-| Proposed test location | Expected observation and rationale |
+| Related tests at the base | Expected observation and rationale |
 | --- | --- |
 | [Near the paired integration cases, lines 335–361](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tests/integration/test_sign_verify.py#L335-L361) | On each path, verify a valid signature with its 48-byte key first. Truncate one byte, then separately append one byte to the original key. Both variants must fail. The 49-byte case keeps the entire valid key as a prefix. See [FND-005935](https://shrincs.review/findings/FND-005935/) and the [key contract](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/shrincs.py#L1906-L1919). |
 | [Context binding, lines 364–381](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tests/integration/test_sign_verify.py#L364-L381) | Sign and verify with a matching 255-byte context on both paths. This detects rejecting the last legal length. See [FND-015832](https://shrincs.review/findings/FND-015832/) and the [signing check](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/shrincs.py#L1832-L1833). |
 | [Same test, first invalid length](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tests/integration/test_sign_verify.py#L364-L381) | At 256 bytes expect `Err(ContextTooLong())` when signing and `False` when verifying. A changed context can itself explain rejection. This negative control alone cannot isolate the [verifier guard](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/shrincs.py#L1915-L1916). See [FND-015832](https://shrincs.review/findings/FND-015832/). |
 
-**Review check.** Skip any case with an equivalent passing control already in the suite. Use separate test fixtures or fresh stateful positions for distinct signing inputs. Keep changes in the integration tests. A future patch should report focused and full test results, lint, runtime impact and any difference in generated files.
+**Review check.** Point out any equivalent passing control already in the suite. The draft uses separate stateful positions for distinct signing inputs. The focused tests, all 61 tests and lint passed. Both generated CSV files were unchanged. The test runs were not controlled timing comparisons.
