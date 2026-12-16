@@ -8,7 +8,7 @@ Many of the principles and techniques we use here extend to other use-cases wher
 ## Problems
 
 As a reminder, SHRINCS has a stateful signing component which uses FXMSS.
-Each SHRINCS key must track an accompanying *state counter* that is the number of signatures previously issued by that key.
+For each key using the stateful path, the *state counter* identifies the next slot to reserve.
 The counter or a record of exhaustion is stored in a persistent, durable, rollback-resistant and tamper-proof storage medium.
 The cryptographic interface of SHRINCS signer detailed in [the reference implementation](../impl/shrincs.py) does not provide any concrete state storage or management solution.
 This complexity is instead offloaded to the caller, which in the case of Bitcoin, would be wallet and SDK developers.
