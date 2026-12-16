@@ -1,0 +1,18 @@
+finding	pin	pinned_path	lines	compared	current_path	unchanged_lines	source_blob	checked_lines
+FND-055326	PIN-R4-bip	bip-XXXX.md		file only	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763	2305-2309
+FND-055596	PIN-R4-bip-vectors	tools/gen_test_vectors.py	26-33	same file	tools/gen_test_vectors.py	26-33	2dfbbec79496aa958a73889410961f10d1c263a5	26-33
+FND-055596	PIN-R4-bip-vectors	tools/gen_test_vectors.py	71-167	same file	tools/gen_test_vectors.py	71-167	2dfbbec79496aa958a73889410961f10d1c263a5	71-167
+FND-055596	PIN-R4-bip-vectors	vectors/signatures_valid.csv.fp	1	recheck	vectors/signatures_valid.csv.fp		c1401ce51e4cd6f9beed1f08954dfecf9602a181	1
+FND-055596	PIN-R4-bip	bip-XXXX.md	351-353	recheck	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763	361-363
+FND-055596	PIN-R4-bip	bip-XXXX.md	406-407	recheck	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763	432-433
+FND-055596	PIN-R4-bip	bip-XXXX.md	435-437	recheck	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763	461-463
+FND-055596	PIN-R4-bip	bip-XXXX.md	2272-2274	same lines	SHRINCS.md	2298-2300	1269d9fabe800d835f1cec0a09066c6c3a4cb763	2298-2300
+FND-055596	PIN-R4-bip	bip-XXXX.md	2404	same lines	SHRINCS.md	2428	1269d9fabe800d835f1cec0a09066c6c3a4cb763	2428
+FND-055596	PIN-R4-bip	bip-XXXX.md	3234-3235	same lines	SHRINCS.md	3258-3259	1269d9fabe800d835f1cec0a09066c6c3a4cb763	3258-3259
+FND-055752	PIN-R4-bip	bip-XXXX.md		file only	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763	458-459
+FND-056284	PIN-R4-bip-vectors	tools/gen_test_vectors.py	26-53	same file	tools/gen_test_vectors.py	26-53	2dfbbec79496aa958a73889410961f10d1c263a5	26-53
+FND-056284	PIN-R4-bip-vectors	vectors/keygen.csv.fp	1	same file	vectors/keygen.csv.fp	1	b60cb27aa990692acf250ded00cc9eac8ac2995c	1
+FND-056284	PIN-R4-bip	bip-XXXX.md	2244-2246	same lines	SHRINCS.md	2270-2272	1269d9fabe800d835f1cec0a09066c6c3a4cb763	2270-2272
+FND-056284	PIN-R4-bip	bip-XXXX.md	2272-2275	same lines	SHRINCS.md	2298-2301	1269d9fabe800d835f1cec0a09066c6c3a4cb763	2298-2301
+FND-056284	PIN-R4-bip	bip-XXXX.md	3047-3067	same lines	SHRINCS.md	3072-3092	1269d9fabe800d835f1cec0a09066c6c3a4cb763	3072-3092
+FND-056284	PIN-R4-bip-impl	impl/shrincs.py	1206-1244	recheck	impl/shrincs.py		414ed01cf03ab909cc4c3e1e248b890a33d9b04b	1206-1244

@@ -19,6 +19,8 @@ Byte strings use hexadecimal. Each key's `signatures` entries use decimal state 
 
 ## V4
 
+[Depth-one public keys and the balanced maximum](depth.md) add two key generation examples and a selector check. These are separate from the seven saved signatures.
+
 The existing [leaf tests](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tests/unit/test_leaf_selection.py#L9-L59) check the selector. These rows show what reaches the wire. Index bytes below are hexadecimal. The grinding count is decimal.
 
 | Key | State counter | Index bytes | Grind | Reason |

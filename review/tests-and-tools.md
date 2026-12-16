@@ -54,6 +54,8 @@ Compare the [signature examples](https://github.com/Rob1Ham/shrincs-bip/blob/c0c
 
 Check the [last unbalanced leaf](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tools/gen_test_vectors.py#L136-L167) [FND-001971](https://shrincs.review/findings/FND-001971/), [first and last balanced leaves](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tools/gen_test_vectors.py#L104-L118) [FND-028430](https://shrincs.review/findings/FND-028430/) and [first unavailable counter](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/shrincs.py#L1773-L1783) [FND-014268](https://shrincs.review/findings/FND-014268/). For the grinding counter, look for a signature with a nonzero upper byte [FND-004473](https://shrincs.review/findings/FND-004473/). [FND-014608](https://shrincs.review/findings/FND-014608/) suggests an adjacent boundary.
 
+The [later V4 examples](vectors/depth.md) add both minimum-depth keys. The maximum balanced selector is checked at the fork’s limit of 32. A full signature at that limit remains an open test design question.
+
 ## V5
 
 **Which stateless inputs distinguish different implementations?**
@@ -115,3 +117,11 @@ In a disposable output tree, compare [link rewriting](https://github.com/Rob1Ham
 Recompute the specified parameters before changing any table. Separate exploratory [WOTS+C calculations](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/meta/stateful_params.py#L34-L63) [FND-007109](https://shrincs.review/findings/FND-007109/) and [FND-007208](https://shrincs.review/findings/FND-007208/) from the [legacy estimate](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/meta/stateless_params.py#L283-L291) [FND-007941](https://shrincs.review/findings/FND-007941/). For [parameter validation](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/meta/stateless_params.py#L123-L156) [FND-015217](https://shrincs.review/findings/FND-015217/), apply the limits in [REV-001839](https://shrincs.review/findings/FND-015217/#REV-001839) and [REV-001845](https://shrincs.review/findings/FND-015217/#REV-001845).
 
 Compare [stateless accounting](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/meta/stateless_params.py#L195-L228) with standalone SLH-DSA framing [FND-024966](https://shrincs.review/findings/FND-024966/). [REV-003863](https://shrincs.review/findings/FND-023475/#REV-003863) narrows [FND-023475](https://shrincs.review/findings/FND-023475/) to precision at large heights. Keep these as research questions unless a supported result differs.
+
+## B5
+
+**Can a documentation rebuild silently omit code?**
+
+The [generator](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tools/pydoc_insert.py#L82-L101) discards whole lines when it removes a docstring or hides a library wrapper body. A shared line can contain the end of the signature or an executable statement. The [hook](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/tools/pre-commit#L11-L18) compares staged text against a second run of that generator. It can reproduce the same omission. See [FND-053029](https://shrincs.review/findings/FND-053029/), [REV-008400](https://shrincs.review/findings/FND-053029/#REV-008400), [REV-008401](https://shrincs.review/findings/FND-053029/#REV-008401) and [REV-008402](https://shrincs.review/findings/FND-053029/#REV-008402).
+
+None of the 47 documented functions uses the affected layouts. [Draft 22](https://github.com/Rob1Ham/shrincs-bip/pull/22) reports a function and line when extraction would lose code. The author can put the affected text on a separate line. Ordinary one-line bodies without docstrings still work. [The five notes](changes.md#b5) explain both checks and their controls. The [hook comparison](refresh.md#b5) separates these cases from [B2](#b2), which handles Markdown delimiters.

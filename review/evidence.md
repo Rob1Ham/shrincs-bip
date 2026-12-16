@@ -1,10 +1,10 @@
 # Evidence by question
 
-[Overview](README.md) · [Decision index](decisions.md) · [Changed citations](drift.md) · [All 845 review votes](data/reviews.tsv) · [Pilot briefs](pilots.md)
+[Overview](README.md) · [Decision index](decisions.md) · [Changed citations](drift.md) · [All 868 review votes](data/reviews.tsv) · [Pilot briefs](pilots.md)
 
 Each record appears once under its primary question. Open the question for current source lines and the record for the original claim, supporting material and full review history. The edition and severity are those recorded by SHRINCS Review at the [snapshot](README.md#how-the-evidence-was-selected). A later draft can supersede a valid observation.
 
-The final column links all 177 individual votes. **Narrower**, **Invalid** and **Duplicate** flag the 49 votes that qualify or dispute the original claim. The remaining 128 carry the site’s “valid” label. The site recorded no individual vote on 34 primary reports. Each verdict concerns a finding on a particular edition. It does not express a view on a proposed change here.
+The final column links all 180 individual votes. **Narrower**, **Invalid** and **Duplicate** flag the 49 votes that qualify or dispute the original claim. The remaining 131 carry the site’s “valid” label. The site recorded no individual vote on 34 primary reports. Each verdict concerns a finding on a particular edition. It does not express a view on a proposed change here.
 
 ## State and storage
 
@@ -139,3 +139,4 @@ The final column links all 177 individual votes. **Narrower**, **Invalid** and *
 | [B4](tests-and-tools.md#b4) | [FND-015217](https://shrincs.review/findings/FND-015217/) | R1 | informational | **Narrower** [REV-001839](https://shrincs.review/findings/FND-015217/#REV-001839), [REV-001845](https://shrincs.review/findings/FND-015217/#REV-001845)<br>Valid [REV-001841](https://shrincs.review/findings/FND-015217/#REV-001841) |
 | [B4](tests-and-tools.md#b4) | [FND-023475](https://shrincs.review/findings/FND-023475/) | R1 | informational | **Narrower** [REV-003863](https://shrincs.review/findings/FND-023475/#REV-003863)<br>Valid [REV-003855](https://shrincs.review/findings/FND-023475/#REV-003855), [REV-003864](https://shrincs.review/findings/FND-023475/#REV-003864) |
 | [B4](tests-and-tools.md#b4) | [FND-024966](https://shrincs.review/findings/FND-024966/) | R1 | informational | Valid [REV-004056](https://shrincs.review/findings/FND-024966/#REV-004056), [REV-004066](https://shrincs.review/findings/FND-024966/#REV-004066), [REV-004067](https://shrincs.review/findings/FND-024966/#REV-004067) |
+| [B5](tests-and-tools.md#b5) | [FND-053029](https://shrincs.review/findings/FND-053029/) | R4 | informational | Valid [REV-008400](https://shrincs.review/findings/FND-053029/#REV-008400), [REV-008401](https://shrincs.review/findings/FND-053029/#REV-008401), [REV-008402](https://shrincs.review/findings/FND-053029/#REV-008402) |

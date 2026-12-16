@@ -1,10 +1,12 @@
 # Sources on each proposed change
 
-[Report](README.md) · [All decisions](decisions.md) · [Test results](validation.md) · [Machine-readable ranges](data/changes.tsv) · [Saved note text](data/notes.json)
+[Report](README.md) · [All decisions](decisions.md) · [Test results](validation.md) · [Machine-readable ranges](data/changes.tsv) · [Saved descriptions](data/proposals.json) · [Saved notes](data/notes.json)
 
 Choose one draft. The first link in each row opens the exact proposed lines. **Note** opens the live inline explanation. Each source link goes to the finding or to a specific review on that finding. The body of each draft also preserves the reasoning and its limits. For older source locations see [changed citations](drift.md).
 
-[S1](#s1) · [T1](#t1) · [S2](#s2) · [K1](#k1) · [T2](#t2) · [T3](#t3) · [T4](#t4) · [E3](#e3) · [E4](#e4) · [E5](#e5) · [B1](#b1) · [B2](#b2) · [B3](#b3) · [V2](#v2) · [V3](#v3)
+The 16 descriptions cite 41 distinct findings and 37 individual votes directly. They include all 27 findings assigned to draft questions and all 13 votes that narrow those claims. The [evidence index](evidence.md) includes all 61 votes attached to those 27 findings. The [offline check](data/README.md#check-the-tables-offline) matches each of the 65 inline explanations to a source and a specific range in the corresponding description.
+
+[S1](#s1) · [T1](#t1) · [S2](#s2) · [K1](#k1) · [T2](#t2) · [T3](#t3) · [T4](#t4) · [E3](#e3) · [E4](#e4) · [E5](#e5) · [B1](#b1) · [B2](#b2) · [B3](#b3) · [V2](#v2) · [V3](#v3) · [B5](#b5)
 
 ## S1
 
@@ -180,3 +182,17 @@ GitHub highlights lines 30–35 for note 3 after a follow-up commit. Lines 30 an
 | --- | --- | --- |
 | [tools/gen_test_vectors.py · 33–34](https://github.com/Rob1Ham/shrincs-bip/blob/2109bb08fbb31246481696498f6637ddbce52447/tools/gen_test_vectors.py#L33-L34) | [Note 1](https://github.com/Rob1Ham/shrincs-bip/pull/16#discussion_r4940414275) | Append the distinct key shared by signing rows 1, 2 and 4. [FND-002517](https://shrincs.review/findings/FND-002517/) · [REV-000880](https://shrincs.review/findings/FND-002517/#REV-000880) · [REV-000882](https://shrincs.review/findings/FND-002517/#REV-000882). |
 | [vectors/keygen.csv.fp · 1](https://github.com/Rob1Ham/shrincs-bip/blob/2109bb08fbb31246481696498f6637ddbce52447/vectors/keygen.csv.fp#L1) | [Note 2](https://github.com/Rob1Ham/shrincs-bip/pull/16#discussion_r4940414278) | Pin the one intentional table change. [FND-002517](https://shrincs.review/findings/FND-002517/) · [REV-000881](https://shrincs.review/findings/FND-002517/#REV-000881). |
+
+## B5
+
+[22 · Reject function layouts that would omit code from the generated specification](https://github.com/Rob1Ham/shrincs-bip/pull/22) · [Question](tests-and-tools.md#b5) · [Revision `88b85c97`](https://github.com/Rob1Ham/shrincs-bip/tree/88b85c97a02a3ada8bf62f9f0077ed46c8432da5) · [Recorded votes](evidence.md#contributor-tools)
+
+| Proposed lines | Inline note | Reason and sources |
+| --- | --- | --- |
+| [tools/pydoc_insert.py · 85–91](https://github.com/Rob1Ham/shrincs-bip/blob/88b85c97a02a3ada8bf62f9f0077ed46c8432da5/tools/pydoc_insert.py#L85-L91) | [Note 1](https://github.com/Rob1Ham/shrincs-bip/pull/22#discussion_r4946565326) | Keep the end of a signature when omitting a docstring or a wrapper body. [FND-053029](https://shrincs.review/findings/FND-053029/) · [REV-008400](https://shrincs.review/findings/FND-053029/#REV-008400) · [REV-008401](https://shrincs.review/findings/FND-053029/#REV-008401). |
+| [tools/pydoc_insert.py · 93–96](https://github.com/Rob1Ham/shrincs-bip/blob/88b85c97a02a3ada8bf62f9f0077ed46c8432da5/tools/pydoc_insert.py#L93-L96) | [Note 2](https://github.com/Rob1Ham/shrincs-bip/pull/22#discussion_r4946565349) | Protect a statement on the final docstring line. [FND-053029](https://shrincs.review/findings/FND-053029/) · [REV-008400](https://shrincs.review/findings/FND-053029/#REV-008400). |
+| [tests/unit/test_doc_layout.py · 1–30](https://github.com/Rob1Ham/shrincs-bip/blob/88b85c97a02a3ada8bf62f9f0077ed46c8432da5/tests/unit/test_doc_layout.py#L1-L30) | [Note 3](https://github.com/Rob1Ham/shrincs-bip/pull/22#discussion_r4946565358) | Exercise the command on an isolated source file. [FND-053029](https://shrincs.review/findings/FND-053029/) · [REV-008402](https://shrincs.review/findings/FND-053029/#REV-008402). |
+| [tests/unit/test_doc_layout.py · 32–45](https://github.com/Rob1Ham/shrincs-bip/blob/88b85c97a02a3ada8bf62f9f0077ed46c8432da5/tests/unit/test_doc_layout.py#L32-L45) | [Note 4](https://github.com/Rob1Ham/shrincs-bip/pull/22#discussion_r4946565372) | Reject five lossy layouts in normal and preview runs. [FND-053029](https://shrincs.review/findings/FND-053029/) · [REV-008401](https://shrincs.review/findings/FND-053029/#REV-008401) · [REV-008402](https://shrincs.review/findings/FND-053029/#REV-008402). |
+| [tests/unit/test_doc_layout.py · 47–55](https://github.com/Rob1Ham/shrincs-bip/blob/88b85c97a02a3ada8bf62f9f0077ed46c8432da5/tests/unit/test_doc_layout.py#L47-L55) | [Note 5](https://github.com/Rob1Ham/shrincs-bip/pull/22#discussion_r4946565388) | Keep representable functions and the signature-only wrapper. [FND-053029](https://shrincs.review/findings/FND-053029/) · [REV-008401](https://shrincs.review/findings/FND-053029/#REV-008401). |
+
+The separate marker checks in [B2](#b2) address [FND-006137](https://shrincs.review/findings/FND-006137/). The [refresh notes](refresh.md#b5) explain why these changes can be assessed independently.

@@ -351,7 +351,7 @@ FND-030679		R1	refuted		source	3	3		https://shrincs.review/findings/FND-030679/
 FND-030760		R1	in-review		source	15	3		https://shrincs.review/findings/FND-030760/
 FND-030831		R1	in-review		source	8	3		https://shrincs.review/findings/FND-030831/
 FND-030935		R1	in-review		source	9	3		https://shrincs.review/findings/FND-030935/
-FND-031078		R1	in-review		source	8	4		https://shrincs.review/findings/FND-031078/
+FND-031078	X5	R1	accepted	informational	source	8	5		https://shrincs.review/findings/FND-031078/
 FND-031121		R2	in-review		source	1	2		https://shrincs.review/findings/FND-031121/
 FND-031212	V5	R1	accepted	informational	source	2	3		https://shrincs.review/findings/FND-031212/
 FND-031282		R1	refuted		source	1	4		https://shrincs.review/findings/FND-031282/
@@ -401,5 +401,13 @@ FND-045919	X3	R1	accepted	informational	source	5	3		https://shrincs.review/findi
 FND-046299	X6	R4	accepted	low	package	6	3		https://shrincs.review/findings/FND-046299/
 FND-046713	X6	R4	accepted	low	package	3	2		https://shrincs.review/findings/FND-046713/
 FND-047646	X6	R4	accepted	low	package	1	3		https://shrincs.review/findings/FND-047646/
-FND-047663		R4	escalated-review		package	2	2		https://shrincs.review/findings/FND-047663/
+FND-047647		R4	duplicate		package	1	3	FND-046646	https://shrincs.review/findings/FND-047647/
+FND-047663	X6	R4	accepted	low	package	2	4		https://shrincs.review/findings/FND-047663/
 FND-047844		R4	maintainer-decision		package	1	5		https://shrincs.review/findings/FND-047844/
+FND-051234		R4	escalated-review		package	4	4		https://shrincs.review/findings/FND-051234/
+FND-052015		R4	in-review		package	2	1		https://shrincs.review/findings/FND-052015/
+FND-052968		R4	refuted		both	3	2		https://shrincs.review/findings/FND-052968/
+FND-053029	B5	R4	accepted	informational	source	4	3		https://shrincs.review/findings/FND-053029/
+FND-053147		R4	in-review		source	1	4		https://shrincs.review/findings/FND-053147/
+FND-054614		R4	escalated-review		package	1	3		https://shrincs.review/findings/FND-054614/
+FND-054942		R4	in-review		source	1	0		https://shrincs.review/findings/FND-054942/

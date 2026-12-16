@@ -1,4 +1,4 @@
-"""Reconstruct the 15 drafts locally without changing refs or running the proposed code."""
+"""Reconstruct the 16 drafts locally without changing refs or running the proposed code."""
 
 import argparse
 from collections import defaultdict
@@ -14,7 +14,7 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 BASE = "c0cccc61c02ab0973f7e33aa88db2a12091b5439"
-MANIFEST = "9d865adfdd4d37078153e25af340dd8d499f365d3dbd06bfa6e61220178e95ce"
+MANIFEST = "09da08395031e9dc0d80ef6c51eda41c7311d35328a5c9d52068dec5cbf1cbd0"
 
 
 def git(*args):
@@ -40,7 +40,7 @@ def combine():
         pair = row["question"], row["head"]
         require(re.fullmatch("[a-f0-9]{40}", pair[1]), pair)
         require(heads.setdefault(int(row["draft"]), pair) == pair, pair)
-    require(set(heads) == set(range(2, 17)), "Draft numbers")
+    require(set(heads) == set(range(2, 17)) | {22}, "Draft numbers")
 
     versions = defaultdict(list)
     for number in sorted(heads):

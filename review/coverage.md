@@ -4,6 +4,8 @@
 
 The [fork’s Draft-to-Complete condition](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/SHRINCS.md#L3411-L3421) asks for vectors covering every algorithm. [FND-029674](https://shrincs.review/findings/FND-029674/) identifies the missing criteria. This inventory proposes a scope for review at `c0cccc61c02ab0973f7e33aa88db2a12091b5439`. It leaves the completeness decision open.
 
+For the later depth-one and depth-32 checks, see [the V4 appendix](vectors/depth.md). The [follow-up on the reference version](refresh.md#other-targets) explains which short-input and coverage claims still apply.
+
 ## V1 · What can another implementation reproduce?
 
 - [ ] For each family below, identify a portable input, expected bytes or result, parameter set and fixture location. A single worked example can cover several functions if it exposes their intermediate results.

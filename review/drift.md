@@ -2,7 +2,7 @@
 
 [Report](README.md) · [Evidence](evidence.md) · [Full location table](data/locations.tsv)
 
-A finding may cite a paragraph that moved, an older parameter or a whole file. This table covers every such citation in the 94 primary reports. Of 386 locations, 297 matched exactly. For the other 89, the middle column points to the passage that bears on the claim in the [reviewed fork](https://github.com/Rob1Ham/shrincs-bip/tree/c0cccc61c02ab0973f7e33aa88db2a12091b5439). It can be narrower than the old excerpt. The right column records the reason for using that passage or qualifying the claim.
+A finding may cite a paragraph that moved, an older parameter or a whole file. This table covers every such citation in the 95 primary reports. Of 390 locations, 300 matched exactly. For the other 90, the middle column points to the passage that bears on the claim in the [reviewed fork](https://github.com/Rob1Ham/shrincs-bip/tree/c0cccc61c02ab0973f7e33aa88db2a12091b5439). It can be narrower than the old excerpt. The right column records the reason for using that passage or qualifying the claim.
 
 The original file and line numbers refer to the source identified by the finding, including the packaged version where applicable. Follow the finding link for that edition. Every line reference in the middle column is to this fork before the proposed changes. See [how the comparison works](data/README.md#matching-source-lines).
 
@@ -311,3 +311,11 @@ The original file and line numbers refer to the source identified by the finding
 | [FND-007109](https://shrincs.review/findings/FND-007109/) · `impl/meta/stateful_params.py` · 15–93 | [impl/meta/stateful_params.py · 60–78](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/meta/stateful_params.py#L60-L78) | A new leaf-count helper shifted the lines. The calculator still divides before taking the logarithm, so rounding can erase rare successes at target 431. The specified target 240 is unaffected. |
 | [FND-007208](https://shrincs.review/findings/FND-007208/) · `impl/meta/stateful_params.py` · 8–160 | [impl/meta/stateful_params.py · 107–109](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/meta/stateful_params.py#L107-L109) | Index sizing changed elsewhere. The mean still assumes unlimited grinding attempts. The reported overestimate concerns experimental 16-bit chains and leaves the published four-bit figures unchanged. |
 | [FND-023475](https://shrincs.review/findings/FND-023475/) · `impl/meta/stateless_params.py` · whole file | [impl/meta/stateless_params.py · 169–210](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/impl/meta/stateless_params.py#L169-L210) | The file is unchanged. Rounding can affect experimental XMSS heights of 44 or more. SHRINCS uses height nine and its single outer hash takes the modeled two compressions. |
+
+## B5
+
+[Review question](tests-and-tools.md#b5) · 1 primary finding
+
+| Finding and original location | Relevant lines in this fork | What changed and what remains |
+| --- | --- | --- |
+| [FND-053029](https://shrincs.review/findings/FND-053029/) · `SHRINCS.md` · 1–40 | [SHRINCS.md · 883–894](https://github.com/Rob1Ham/shrincs-bip/blob/c0cccc61c02ab0973f7e33aa88db2a12091b5439/SHRINCS.md#L883-L894) | The cited opening now includes the assigned number and layer. It identifies the destination document. The generated wrapper block is the control for this claim. The generator and hook match the cited files. |

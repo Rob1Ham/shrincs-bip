@@ -1913,7 +1913,7 @@ FND-030965	accepted	informational	R1	other
 FND-030976	duplicate		R1	other
 FND-031041	duplicate		R2	other
 FND-031053	accepted	low	R1	target
-FND-031078	in-review		R1	pin
+FND-031078	accepted	informational	R1	pin
 FND-031083	accepted	informational	R1	other
 FND-031088	duplicate		R1	other
 FND-031091	refuted		R1	mention
@@ -2451,7 +2451,7 @@ FND-044167	accepted	low	R4	other
 FND-044188	accepted	informational	R1	other
 FND-044531	accepted	informational	R4	other
 FND-044729	accepted	low	R4	protocol
-FND-044786	in-review		R4	protocol
+FND-044786	accepted	informational	R4	protocol
 FND-044787	accepted	low	R4	other
 FND-044788	accepted	low	R4	other
 FND-044878	in-review		R4	protocol
@@ -2463,6 +2463,7 @@ FND-046465	accepted	low	R4	other
 FND-046596	accepted	low	R4	other
 FND-046636	accepted	low	R4	other
 FND-046646	accepted	low	R4	other
+FND-046668	refuted		R4	other
 FND-046713	accepted	low	R4	pin
 FND-046743	refuted		R1	other
 FND-046761	accepted	informational	R4	other
@@ -2475,17 +2476,95 @@ FND-047554	accepted	low	R4	other
 FND-047575	accepted	low	R4	other
 FND-047589	accepted	low	R4	other
 FND-047646	accepted	low	R4	pin
-FND-047663	escalated-review		R4	pin
+FND-047647	duplicate		R4	pin
+FND-047663	accepted	low	R4	pin
 FND-047672	accepted	informational	R4	other
 FND-047708	accepted	informational	R4	other
 FND-047844	maintainer-decision		R4	pin
-FND-047858	in-review		R4	protocol
+FND-047858	accepted	informational	R4	protocol
 FND-047915	accepted	low	R1	other
-FND-047991	intake			other
-FND-048053	in-review		R4	other
+FND-047991	accepted	low	R4	other
+FND-048031	accepted	informational	R1	other
+FND-048053	accepted	low	R4	other
 FND-048354	in-review		R4	protocol
 FND-048357	in-review		R4	protocol
-FND-048367	in-review		R4	other
-FND-048485	in-review		R4	other
-FND-048562	in-review		R4	other
-FND-048720	intake			other
+FND-048367	accepted	low	R4	other
+FND-048371	in-review		R4	protocol
+FND-048485	accepted	low	R4	other
+FND-048562	accepted	informational	R4	other
+FND-048677	accepted	low	R4	other
+FND-048720	accepted	informational	R4	protocol
+FND-049136	accepted	low	R4	other
+FND-049170	accepted	medium	R4	other
+FND-049173	accepted	medium	R4	other
+FND-049417	accepted	low	R4	other
+FND-049630	accepted	informational	R4	other
+FND-049768	accepted	low	R4	other
+FND-050023	accepted	low	R4	other
+FND-050028	accepted	low	R4	other
+FND-050113	duplicate		R4	other
+FND-050248	in-review		R4	protocol
+FND-050286	accepted	medium	R4	other
+FND-050289	accepted	medium	R4	other
+FND-050386	accepted	medium	R4	other
+FND-050451	accepted	low	R4	other
+FND-050454	accepted	low	R4	other
+FND-050456	in-review		R4	protocol
+FND-050524	in-review		R4	protocol
+FND-050535	in-review		R4	protocol
+FND-050552	accepted	low	R4	other
+FND-050612	accepted	medium	R4	other
+FND-050652	accepted	low	R4	other
+FND-050993	in-review		R4	protocol
+FND-051013	accepted	low	R4	other
+FND-051234	escalated-review		R4	pin
+FND-051593	in-review		R4	protocol
+FND-051664	in-review		R4	protocol
+FND-052015	in-review		R4	pin
+FND-052065	in-review		R4	protocol
+FND-052116	in-review		R4	protocol
+FND-052715	in-review		R4	protocol
+FND-052737	in-review		R4	protocol
+FND-052968	refuted		R4	pin
+FND-053029	accepted	informational	R4	pin
+FND-053147	in-review		R4	pin
+FND-053327	in-review		R4	protocol
+FND-053334	in-review		R4	protocol
+FND-053353	in-review		R4	protocol
+FND-053420	accepted	informational	R4	other
+FND-053593	in-review		R4	protocol
+FND-053651	accepted	low	R4	other
+FND-053662	accepted	low	R4	other
+FND-053663	accepted	low	R4	other
+FND-053677	accepted	low	R4	other
+FND-053864	in-review		R4	protocol
+FND-053901	accepted	informational	R1	other
+FND-054053	accepted	informational	R4	protocol
+FND-054118	accepted	informational	R4	other
+FND-054120	in-review		R4	other
+FND-054125	accepted	informational	R4	other
+FND-054233	accepted	low	R4	other
+FND-054241	accepted	informational	R4	other
+FND-054359	in-review		R4	other
+FND-054421	in-review		R4	protocol
+FND-054465	accepted	informational	R4	other
+FND-054469	accepted	informational	R4	other
+FND-054494	accepted	informational	R4	other
+FND-054533	in-review		R4	other
+FND-054550	accepted	informational	R4	other
+FND-054612	escalated-review		R4	other
+FND-054614	escalated-review		R4	pin
+FND-054617	refuted		R4	other
+FND-054634	accepted	informational	R4	other
+FND-054638	accepted	informational	R4	other
+FND-054837	in-review		R4	protocol
+FND-054864	in-review		R4	other
+FND-054889	escalated-review		R4	protocol
+FND-054942	in-review		R4	pin
+FND-054973	in-review		R4	protocol
+FND-054991	in-review		R4	other
+FND-055042	in-review		R4	other
+FND-055059	in-review		R4	protocol
+FND-055065	in-review		R4	protocol
+FND-055091	in-review		R4	target
+FND-055103	in-review		R4	target

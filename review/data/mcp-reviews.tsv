@@ -1,0 +1,24 @@
+finding	review	verdict	level	duplicate_of	round
+FND-051234	REV-008443	valid	low		1
+FND-054614	REV-008549	duplicate-of	informational	FND-007724	1
+FND-054614	REV-008566	duplicate-of	informational	FND-007724	1
+FND-054889	REV-008524	valid	informational		1
+FND-054889	REV-008544	valid-narrower	informational		1
+FND-054889	REV-008563	valid	informational		1
+FND-054942	REV-008535	valid	informational		1
+FND-054942	REV-008536	valid	informational		1
+FND-055091	REV-008547	valid	informational		1
+FND-055091	REV-008556	valid-narrower	informational		1
+FND-055103	REV-008548	invalid	informational		1
+FND-055103	REV-008562	valid-narrower	informational		1
+FND-055103	REV-008564	valid-narrower	informational		1
+FND-055103	REV-008568	valid	informational		1
+FND-055103	REV-008569	invalid	informational		1
+FND-055326	REV-008573	valid	informational		1
+FND-055326	REV-008574	valid	informational		1
+FND-055326	REV-008575	valid	informational		1
+FND-055596	REV-008579	valid	informational		1
+FND-055596	REV-008580	valid-narrower	informational		1
+FND-055596	REV-008582	invalid	informational		1
+FND-055596	REV-008594	valid	informational		1
+FND-055596	REV-008599	valid-narrower	informational		1

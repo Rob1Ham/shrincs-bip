@@ -1,8 +1,8 @@
-# Decisions for all 45 questions
+# Decisions for all 46 questions
 
 [Report](README.md) · [Inline sources](changes.md) · [Evidence index](evidence.md) · [Source comparison](drift.md)
 
-**The entries are recommendations from this AI-assisted fork review.** No maintainer decision is implied. The 15 drafts cover 15 questions with 26 primary records. Five issues group 11 questions with 25 primary records. The remaining 19 questions, covering 43 primary records, have a reason to retain the current text, a test example, a dependency or a specific condition for reconsideration. The counts assign each record to one question even where a proposal addresses only part of that question.
+**The entries are recommendations from this AI-assisted fork review.** No maintainer decision is implied. The 16 drafts cover 16 questions with 27 primary records. Five issues group 11 questions with 25 primary records. The remaining 19 questions, covering 43 primary records, have a reason to retain the current text, a test example, a dependency or a specific condition for reconsideration. The counts assign each record to one question even where a proposal addresses only part of that question.
 
 [Wallet state](#wallet-state) · [Keys and recovery](#keys-and-recovery) · [Security claims](#security-claims) · [Explanations and figures](#explanations-and-figures) · [Tests](#tests) · [Vectors](#vectors) · [Python contracts](#python-contracts) · [Contributor tools](#contributor-tools)
 
@@ -111,3 +111,4 @@ Each question link opens its base lines and scope. The finding links below are t
 ## Record a decision
 
 Use the [fork discussion](https://github.com/Rob1Ham/shrincs-bip/discussions/1) for general feedback. For a specific edit, use its inline note. For an assumption, use the corresponding issue. A useful response names the question, the disposition, a reason and the source line or test that changed the decision. For a partial acceptance, identify the part to keep and leave the rest open. Silence records no decision.
+| [B5](tests-and-tools.md#b5) | [Draft 22](https://github.com/Rob1Ham/shrincs-bip/pull/22) · [Notes](changes.md#b5) | Refuse a Python layout if removing whole lines would discard code. Current DOC blocks are unaffected. Review independently of marker parsing. | [FND-053029](https://shrincs.review/findings/FND-053029/) |

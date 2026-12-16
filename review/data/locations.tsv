@@ -2235,6 +2235,23 @@ FND-046713	PIN-R4-bip	bip-XXXX.md	2236-2241	same lines	SHRINCS.md	2262-2267	1269
 FND-046713	PIN-R4-bip	bip-XXXX.md	50-53	same lines	SHRINCS.md	51-54	1269d9fabe800d835f1cec0a09066c6c3a4cb763
 FND-046713	PIN-R4-bip	bip-XXXX/impl/shrincs.py	1876-1882	same lines	impl/shrincs.py	1874-1880	414ed01cf03ab909cc4c3e1e248b890a33d9b04b
 FND-047646	PIN-R4-bip	bip-XXXX.md	87-88	recheck	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763
+FND-047647	PIN-R4-bip	bip-XXXX.md	2979-2998	recheck	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763
 FND-047663	PIN-R4-bip	bip-XXXX.md	1011-1013	same lines	SHRINCS.md	1037-1039	1269d9fabe800d835f1cec0a09066c6c3a4cb763
 FND-047663	PIN-R4-bip	bip-XXXX/impl/shrincs.py	480-494	same lines	impl/shrincs.py	480-494	414ed01cf03ab909cc4c3e1e248b890a33d9b04b
 FND-047844	PIN-R4-bip	bip-XXXX.md	3154-3212	same lines	SHRINCS.md	3178-3236	1269d9fabe800d835f1cec0a09066c6c3a4cb763
+FND-051234	PIN-R4-bip	bip-XXXX/impl/shrincs.py	1765-1785	recheck	impl/shrincs.py		414ed01cf03ab909cc4c3e1e248b890a33d9b04b
+FND-051234	PIN-R4-bip	bip-XXXX/impl/shrincs.py	1844-1852	same lines	impl/shrincs.py	1842-1850	414ed01cf03ab909cc4c3e1e248b890a33d9b04b
+FND-051234	PIN-R4-bip	bip-XXXX.md	2309-2318	recheck	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763
+FND-051234	PIN-R4-bip	bip-XXXX.md	3110-3135	recheck	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763
+FND-052015	PIN-R4-bip	bip-XXXX.md	2960-2963	same lines	SHRINCS.md	2984-2987	1269d9fabe800d835f1cec0a09066c6c3a4cb763
+FND-052015	PIN-R4-bip	bip-XXXX/impl/shrincs.py	1714-1870	recheck	impl/shrincs.py		414ed01cf03ab909cc4c3e1e248b890a33d9b04b
+FND-052968	PIN-R4-bip	bip-XXXX.md	1023-1141	recheck	SHRINCS.md		1269d9fabe800d835f1cec0a09066c6c3a4cb763
+FND-052968	PIN-R4-bip-impl	impl/shrincs.py	383-395	same lines	impl/shrincs.py	383-395	414ed01cf03ab909cc4c3e1e248b890a33d9b04b
+FND-052968	PIN-R4-bip-impl	impl/shrincs.py	497-606	recheck	impl/shrincs.py		414ed01cf03ab909cc4c3e1e248b890a33d9b04b
+FND-053029	PIN-R4-bip-src	tools/pydoc_insert.py	74-102	same file	tools/pydoc_insert.py	74-102	78fdf4d698f7ee45ad49d9829e5e59ee345be67c
+FND-053029	PIN-R4-bip-src	tools/pre-commit	11-18	same file	tools/pre-commit	11-18	1ae171a555d70b9159fc346019b607dd4167da10
+FND-053029	PIN-R4-bip-src	SHRINCS.md	1-40	recheck	SHRINCS.md		63d6e69c432cb5bc8dff6589069e332be7ff48c8
+FND-053029	PIN-R4-bip-impl	impl/shrincs.py	372-382	same lines	impl/shrincs.py	372-382	414ed01cf03ab909cc4c3e1e248b890a33d9b04b
+FND-053147	PIN-R4-bip-impl	impl/shrincs.py		file only	impl/shrincs.py		414ed01cf03ab909cc4c3e1e248b890a33d9b04b
+FND-054614	PIN-R4-bip	bip-XXXX.md	536-556	same lines	SHRINCS.md	562-582	1269d9fabe800d835f1cec0a09066c6c3a4cb763
+FND-054942	PIN-R4-bip-impl	impl/shrincs.py	651-684	same lines	impl/shrincs.py	651-684	414ed01cf03ab909cc4c3e1e248b890a33d9b04b

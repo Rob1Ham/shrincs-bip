@@ -88,3 +88,4 @@ FND-006104	PIN-R1-bip	tools/rewrite_bip_links.py	1-29	tools/rewrite_bip_links.py
 FND-007109	PIN-R1-bip-impl	impl/meta/stateful_params.py	15-93	impl/meta/stateful_params.py	60	78	B4
 FND-007208	PIN-R1-bip-impl	impl/meta/stateful_params.py	8-160	impl/meta/stateful_params.py	107	109	B4
 FND-023475	PIN-R1-bip-impl	impl/meta/stateless_params.py		impl/meta/stateless_params.py	169	210	B4
+FND-053029	PIN-R4-bip-src	SHRINCS.md	1-40	SHRINCS.md	883	894	B5
